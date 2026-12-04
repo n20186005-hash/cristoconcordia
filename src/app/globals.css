@@ -2043,3 +2043,28 @@ body {
     padding: 1.1rem 1.25rem;
   }
 }
+
+.nearby-header { background: #182329; color: white; }
+.nearby-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  max-width: 1100px;
+  margin: auto;
+  padding: 1rem 2rem;
+}
+.nearby-bar > a { font-family: var(--font-display); font-size: 1.35rem; }
+.nearby-main { padding-top: 3rem; }
+.nearby-main h2 { font-family: var(--font-display); font-size: 1.65rem; color: var(--color-deep); }
+.nearby-main section { margin-block: 1.75rem; }
+.nearby-main p, .nearby-main li, .nearby-main dd { line-height: 1.65; }
+.nearby-main a:not(.google-maps-btn), .nearby-list a { text-decoration: underline; text-underline-offset: 0.2em; }
+.nearby-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 0.85rem 1.5rem; }
+.nearby-figure { margin-block: 1.5rem; max-width: 840px; }
+.nearby-figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+.nearby-figure figcaption { font-size: 0.875rem; margin-top: 0.4rem; }
+.nearby-facts th, .nearby-facts td { text-align: start; padding: 0.4rem 0.8rem 0.4rem 0; vertical-align: top; }
+.nearby-main dt { font-weight: 600; margin-top: 1rem; }
+.nearby-main ol { list-style: decimal; padding-inline-start: 1.5rem; }

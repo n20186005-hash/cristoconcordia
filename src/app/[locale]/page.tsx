@@ -8,6 +8,7 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { WeatherSection } from "@/components/WeatherSection";
 import { StructuredData } from "@/components/StructuredData";
 import galleryImagesData from "@/gallery-data.json";
+import { nearbyCopy, nearbyLocale, nearbyPath } from "@/lib/nearby-navigation";
 import { ENTITY } from "@/lib/site-config";
 
 // Temporary: using minimal translations for build
@@ -1184,6 +1185,15 @@ export default function Home(props: { params: Promise<{ locale: string }> }) {
       <FAQ />
       <Location />
       <SourcesSection />
+      <main>
+        <section className="section" aria-labelledby="nearby-heading">
+          <h2 className="section-title" id="nearby-heading">{nearbyCopy[nearbyLocale(params.locale)].title}</h2>
+          <p className="about-text">{nearbyCopy[nearbyLocale(params.locale)].intro}</p>
+          <Link className="google-maps-btn" href={nearbyPath(params.locale)}>
+            {nearbyCopy[nearbyLocale(params.locale)].more}
+          </Link>
+        </section>
+      </main>
       <Footer />
     </LangProvider>
   );

@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { nearbyAlternates, nearbyLocales, nearbyPath, nearbyPlaces, siteOrigin } from '@/lib/nearby';
 
 export const dynamic = 'force-static';
 
@@ -12,7 +13,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     qu: `${baseUrl}/qu`,
   };
 
+  const nearby = [undefined, ...nearbyPlaces.map((place) => place.slug)].flatMap((slug) =>
+    nearbyLocales.map((locale) => ({
+      url: siteOrigin + nearbyPath(locale, slug),
+      alternates: { languages: nearbyAlternates(slug) },
+    })),
+  );
+
   return [
+    ...nearby,
     {
       url: `${baseUrl}/es`,
       lastModified: new Date(),
