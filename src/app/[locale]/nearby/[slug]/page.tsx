@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import NearbyFrame from "@/components/NearbyFrame";
+import { visitCopy } from "@/lib/nearby-visit";
 import { nearbyAlternates, nearbyCopy, nearbyLocale, nearbyPath, nearbyPlaces, placeMap, siteOrigin } from "@/lib/nearby";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -32,17 +33,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function NearbyDetail({ params }: Props) {
   const { locale, place, t, copy } = await getDetails(params);
   const map = placeMap(place);
+  const v = visitCopy[locale];
+  const kind = place.kind as keyof typeof v.types;
+  const stayArea = place.stayArea as keyof typeof v.stay;
+  const score = place.rating;
   const url = siteOrigin + nearbyPath(locale, place.slug);
   const schema = {
     "@context": "https://schema.org", "@type": "TouristAttraction", "@id": `${url}#attraction`,
     name: copy.title, alternateName: place.name, description: copy.intro, url, hasMap: map,
-    address: { "@type": "PostalAddress", addressLocality: place.area, addressRegion: "Cochabamba", addressCountry: "BO" },
+    address: { "@type": "PostalAddress", streetAddress: place.address, addressLocality: place.area, addressRegion: "Cochabamba", addressCountry: "BO" },
     ...(place.photo && { image: new URL(place.photo, siteOrigin).href }),
   };
   const related = nearbyPlaces.filter((item) => item.slug !== place.slug);
   const sameArea = related.filter((item) => item.area === place.area);
   const linked = [...sameArea, ...related.filter((item) => item.area !== place.area)].slice(0, 4);
-  const faqAnswers = [place.address, copy.duration, copy.travel, copy.photo, `${copy.hours} ${copy.tickets}`, copy.highlight];
+  const faq = [
+    ...[place.address, copy.duration, copy.travel, copy.photo, `${copy.hours} ${copy.tickets}`, copy.highlight]
+      .map((answer, index) => ({ question: [...t.questions, t.firstVisit][index], answer })),
+    { question: copy.localQuestion, answer: copy.localAnswer },
+    { question: v.noticeQuestion, answer: v.rules[kind] },
+  ];
+  const ratingLabel = score && `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1 }).format(Number(score.score))}/5 · ${score.count} ${v.reviews}`;
   const mapLabel = locale === "zh" ? `${t.directions}${copy.title}` : `${t.directions} ${copy.title}`;
   return (
     <NearbyFrame locale={locale} slug={place.slug}>
@@ -50,45 +61,64 @@ export default async function NearbyDetail({ params }: Props) {
         __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
       }} />
       <nav><a href={nearbyPath(locale)}>{t.title}</a></nav>
-      <h1 className="section-title">{copy.title}</h1>
-      <p className="about-text">{copy.intro}</p>
-      <p>{copy.hours} · {place.area}</p>
-      <a className="google-maps-btn" href={map}>{mapLabel}</a>
-      <p><a href={map}>{t.reviews}</a></p>
+      <header className="nearby-detail-hero">
+        <h1 className="section-title">{copy.title}</h1>
+        <p className="about-text">{copy.intro}</p>
+        <p>{copy.hours} · {place.area}</p>
+        {score ? <p><a href={score.url}>{ratingLabel} · Tripadvisor</a></p> : <p><a href={map}>{t.reviews}</a></p>}
+        <a className="google-maps-btn" href={map}>{mapLabel}</a>
+      </header>
+      <section>
+        <h2>{v.explore}</h2>
+        <p>{copy.about}</p>
+      </section>
+      <section><h2>{t.advice}</h2><p>{copy.advice}</p></section>
+      <section><h2>{v.features}</h2><p>{copy.highlight}</p></section>
       <section className="nearby-management">
         <h2>{locale === "zh" ? `${t.aboutName}${copy.title}` : `${t.aboutName} ${copy.title}`}</h2>
         <p>{copy.management || t.contact}</p>
-        <p>{copy.about}</p>
         {place.managementSource && <a href={place.managementSource}>{t.management}</a>}
       </section>
       {place.photo && (
         <figure className="nearby-figure">
-          {/* The local file is pre-sized before being added to the static export. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={place.photo} alt={`${copy.title} · ${place.area}`} width="960" height="540" />
           <figcaption><a href={place.photoSource}>{t.photography} · Wikimedia Commons</a></figcaption>
         </figure>
       )}
-      <section><h2>{t.highlights}</h2><p>{copy.highlight}</p></section>
-      <section><h2>{t.advice}</h2><p>{copy.advice}</p></section>
       <section>
         <h2>{t.facts}</h2>
         <table className="nearby-facts"><tbody>
-          <tr><th scope="row">{t.location}</th><td>{place.address || place.area}</td></tr>
+          <tr><th scope="row">{v.name}</th><td lang="es">{place.name}</td></tr>
+          <tr><th scope="row">{v.kind}</th><td>{v.types[kind]}</td></tr>
+          <tr><th scope="row">{v.municipality}</th><td>{place.area}</td></tr>
+          <tr><th scope="row">{v.region}</th><td>Cochabamba · {v.country}</td></tr>
+          <tr><th scope="row">{t.location}</th><td>{place.address}</td></tr>
           <tr><th scope="row">{t.duration}</th><td>{copy.duration}</td></tr>
-          <tr><th scope="row">{t.hours}</th><td>{copy.hours}</td></tr>
-          <tr><th scope="row">{t.tickets}</th><td>{copy.tickets}</td></tr>
+          <tr><th scope="row">{v.management}</th><td>{place.operator}</td></tr>
         </tbody></table>
       </section>
+      <section>
+        <h2>{t.hours}</h2>
+        <p>{copy.hours}</p>
+        {place.visitSource && <a href={place.visitSource}>{v.visitSource}</a>}
+      </section>
+      <section><h2>{t.tickets}</h2><p>{copy.tickets}</p></section>
       <section><h2>{t.transport}</h2><p>{copy.travel}</p></section>
+      <section><h2>{t.highlights}</h2><p>{copy.localAnswer}</p></section>
       <section><h2>{t.route}</h2><ol>{copy.route.map((step) => <li key={step}>{step}</li>)}</ol></section>
+      <section><h2>{v.notice}</h2><p>{v.rules[kind]}</p></section>
       <section><h2>{t.photo}</h2><p>{copy.photo}</p></section>
-      <section><h2>{t.stay}</h2><p>{t.stayText}</p></section>
-      <section><h2>{t.faq}</h2><dl>{[...t.questions, t.firstVisit].map((question, index) => (
-        <div key={question}><dt>{question}</dt><dd>{faqAnswers[index]}</dd></div>
-      ))}</dl></section>
-      <section><h2>{t.reviewHeading}</h2><a href={map}>{t.reviews}</a></section>
+      <section><h2>{t.stay}</h2><p>{v.stay[stayArea]}</p></section>
+      <section>
+        <h2>{t.reviewHeading}</h2>
+        {score && <p><strong>{ratingLabel}</strong> · <a href={score.url}>{v.ratingSource}</a> · <time dateTime="2026-12-04">{v.snapshot}</time></p>}
+        <p><a href={map}>{t.reviews}</a></p>
+      </section>
       <section><h2>{t.location}</h2><p>{place.address}</p><a href={map}>{mapLabel}</a></section>
+      <section><h2>{t.faq}</h2><dl>{faq.map(({ question, answer }) => (
+        <div key={question}><dt>{question}</dt><dd>{answer}</dd></div>
+      ))}</dl></section>
       <section><h2>{t.guide}</h2><a href={place.source}>{place.sourceName}</a></section>
       <section><h2>{t.more}</h2><ul className="nearby-list">{linked.map((item) => (
         <li key={item.slug}><a href={nearbyPath(locale, item.slug)}>{item.content[locale].title}</a></li>
