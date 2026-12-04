@@ -17,12 +17,16 @@
         "hours": "Paseo exterior durante el día",
         "tickets": "Acceso libre al espacio público",
         "duration": "20–40 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Plaza 14 de Septiembre, casco histórico» como referencia para el tramo final.",
         "route": [
           "Empieza por el borde de la plaza o calle para orientar el paseo.",
-          "Cruza desde la esquina de la Catedral hacia el centro de la plaza; luego mira los portales desde el lado opuesto."
+          "Cruza desde la esquina de la Catedral hacia el centro de la plaza; luego mira los portales desde el lado opuesto.",
+          "Orienta la foto desde el sendero central para incluir la fuente y el ritmo de los arcos de los portales."
         ],
-        "photo": "Enmarca los edificios desde el espacio peatonal de enfrente."
+        "photo": "Orienta la foto desde el sendero central para incluir la fuente y el ritmo de los arcos de los portales.",
+        "highlight": "La plaza ordena el casco histórico.",
+        "advice": "Empieza por el borde de la plaza o calle para orientar el paseo.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "September 14 Square",
@@ -31,12 +35,16 @@
         "hours": "Outdoor walk during daylight",
         "tickets": "Free access to the public space",
         "duration": "20–40 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Plaza 14 de Septiembre, casco histórico” as your waypoint for the final stretch.",
         "route": [
           "Start at the edge of the square or street to get your bearings.",
-          "Cross from the cathedral corner to the middle of the square, then look back at the arcades from the opposite side."
+          "Cross from the cathedral corner to the middle of the square, then look back at the arcades from the opposite side.",
+          "Shoot from the central path to line up the fountain with the repeating arches of the arcades."
         ],
-        "photo": "Frame the buildings from the pedestrian space opposite."
+        "photo": "Shoot from the central path to line up the fountain with the repeating arches of the arcades.",
+        "highlight": "The civic square anchors the old town.",
+        "advice": "Start at the edge of the square or street to get your bearings.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "9月14日广场",
@@ -45,12 +53,16 @@
         "hours": "白天适合步行",
         "tickets": "公共空间免费通行",
         "duration": "20–40 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Plaza 14 de Septiembre, casco histórico」为到达参照。",
         "route": [
           "先从广场或街道边缘辨认方向。",
-          "从主教座堂旁走到广场中央，再去对侧回看拱廊。"
+          "从主教座堂旁走到广场中央，再去对侧回看拱廊。",
+          "站在广场中央步道，用喷泉作前景、拱廊作背景，把市政广场的格局一并拍下来。"
         ],
-        "photo": "可从对面的步行空间把建筑一并拍进去。"
+        "photo": "站在广场中央步道，用喷泉作前景、拱廊作背景，把市政广场的格局一并拍下来。",
+        "highlight": "这里是老城辨认方向的起点。",
+        "advice": "先从广场或街道边缘辨认方向。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "14 de Septiembre pampa",
@@ -59,20 +71,25 @@
         "hours": "P’unchawpi hawa ñanta puriy",
         "tickets": "Llaqtapa pampanman qullqimanta yaykuy",
         "duration": "20–40 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Plaza 14 de Septiembre, casco histórico» kitita maskay.",
         "route": [
           "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
-          "Hatun iglesiapa k’uchunmanta pampapa chawpinman puriy, chaymanta huk manyamanta punkukunata qhaway."
+          "Hatun iglesiapa k’uchunmanta pampapa chawpinman puriy, chaymanta huk manyamanta punkukunata qhaway.",
+          "Chawpi ñanmanta pukyuta ñawpaqman, punkukunata qhipaman churay, rikch’ata hurquy."
         ],
-        "photo": "Chimpa purina kitimanta wasikunapa rikch’anta hurquy."
+        "photo": "Chawpi ñanmanta pukyuta ñawpaqman, punkukunata qhipaman churay, rikch’ata hurquy.",
+        "highlight": "Kay pampa ñawpa llaqtapa chawpinmi.",
+        "advice": "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "catedral-metropolitana",
     "name": "Catedral Metropolitana de San Sebastián",
     "area": "Cochabamba",
-    "address": "Plaza 14 de Septiembre",
+    "address": "Plaza 14 de Septiembre, casco histórico",
     "operator": "Arquidiócesis de Cochabamba",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
@@ -86,12 +103,16 @@
         "hours": "Exterior durante el día. Consulta el acceso al templo antes de entrar.",
         "tickets": "Pregunta en el acceso por recorridos especiales.",
         "duration": "20–35 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Plaza 14 de Septiembre, casco histórico» como referencia para el tramo final.",
         "route": [
           "Deja libre la entrada durante los oficios.",
-          "Mira la portada desde la plaza y, si hay acceso, entra por el pórtico para recorrer la nave con calma."
+          "Mira la portada desde la plaza y, si hay acceso, entra por el pórtico para recorrer la nave con calma.",
+          "Desde el lado sur se distingue el volumen de la torre; al acercarte, mira la piedra labrada alrededor del portal."
         ],
-        "photo": "Fotografía la fachada desde el lado opuesto, sin bloquear la puerta."
+        "photo": "Desde el lado sur se distingue el volumen de la torre; al acercarte, mira la piedra labrada alrededor del portal.",
+        "highlight": "La iglesia matriz domina el frente de la plaza.",
+        "advice": "Deja libre la entrada durante los oficios.",
+        "management": "La gestión del lugar está a cargo de Arquidiócesis de Cochabamba."
       },
       "en": {
         "title": "Metropolitan Cathedral of San Sebastián",
@@ -100,12 +121,16 @@
         "hours": "See the exterior in daylight and check church access at the entrance.",
         "tickets": "Ask at the entrance about special tours.",
         "duration": "20–35 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Plaza 14 de Septiembre, casco histórico” as your waypoint for the final stretch.",
         "route": [
           "Keep the entrance clear during services.",
-          "Look at the façade from the square, then use the main portal to see the nave if visitors are being admitted."
+          "Look at the façade from the square, then use the main portal to see the nave if visitors are being admitted.",
+          "Look at the tower from the south side, then walk closer to see the stonework around the portal."
         ],
-        "photo": "Photograph the façade from across the street, clear of the doorway."
+        "photo": "Look at the tower from the south side, then walk closer to see the stonework around the portal.",
+        "highlight": "The cathedral dominates one side of the main square.",
+        "advice": "Keep the entrance clear during services.",
+        "management": "Arquidiócesis de Cochabamba manages this site."
       },
       "zh": {
         "title": "圣塞瓦斯蒂安主教座堂",
@@ -114,12 +139,16 @@
         "hours": "白天可看外观，入内时间看教堂入口的安排。",
         "tickets": "特别导览可在入口询问。",
         "duration": "20–35 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Plaza 14 de Septiembre, casco histórico」为到达参照。",
         "route": [
           "礼拜时留出门口通道。",
-          "先从广场看正门。开放参观时，从门廊进入，沿中殿慢慢看。"
+          "先从广场看正门。开放参观时，从门廊进入，沿中殿慢慢看。",
+          "从广场南侧观察钟楼与教堂主体的比例，走近后再看正门周围的石雕。"
         ],
-        "photo": "在街对面拍立面，留出门前的进出空间。"
+        "photo": "从广场南侧观察钟楼与教堂主体的比例，走近后再看正门周围的石雕。",
+        "highlight": "主教座堂占据主广场的一侧。",
+        "advice": "礼拜时留出门口通道。",
+        "management": "这里由 天主教科恰班巴总教区 管理。"
       },
       "qu": {
         "title": "San Sebastián hatun iglesia",
@@ -128,21 +157,26 @@
         "hours": "P’unchawpi hawanta qhaway. Yaykuymanta punkupi tapuy.",
         "tickets": "Sapaq puriykunamanta punkupi tapuy.",
         "duration": "20–35 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Plaza 14 de Septiembre, casco histórico» kitita maskay.",
         "route": [
           "Misa kachkaptin punkuta kachariy.",
-          "Pampamanta hatun punkuta qhaway. Yaykuyta saqtinku chayqa, ukhunta allillamanta puriy."
+          "Pampamanta hatun punkuta qhaway. Yaykuyta saqtinku chayqa, ukhunta allillamanta puriy.",
+          "Uray manyamanta torreta qhaway, chaymanta qayllaykuspa punkupa ruminta qhaway."
         ],
-        "photo": "Kallipa chimpanmanta wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Uray manyamanta torreta qhaway, chaymanta qayllaykuspa punkupa ruminta qhaway.",
+        "highlight": "Hatun iglesia pampapa huk manyanpi kachkan.",
+        "advice": "Misa kachkaptin punkuta kachariy.",
+        "management": "Kay kitita Arquidiócesis de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "santa-teresa",
     "name": "Convento Museo Santa Teresa",
     "area": "Cochabamba",
-    "address": "Calle Baptista y Ecuador",
-    "operator": "",
+    "address": "Calle Baptista entre Ecuador y Mayor Rocha",
+    "operator": "Carmelitas Descalzas",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
     "photo": "/nearby/santa-teresa.jpg",
@@ -155,12 +189,16 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle Baptista entre Ecuador y Mayor Rocha» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Ubica la entrada en Baptista, pregunta por el recorrido e incluye el patio antes de volver hacia la plaza."
+          "Ubica la entrada en Baptista, pregunta por el recorrido e incluye el patio antes de volver hacia la plaza.",
+          "Desde el patio mira cómo la cúpula y las galerías del claustro reúnen la parte religiosa y las dependencias de la comunidad."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "Desde el patio mira cómo la cúpula y las galerías del claustro reúnen la parte religiosa y las dependencias de la comunidad.",
+        "highlight": "El convento nació en el siglo XVIII.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "El convento pertenece a las Carmelitas Descalzas. El equipo del museo atiende las visitas."
       },
       "en": {
         "title": "Santa Teresa Convent Museum",
@@ -169,12 +207,16 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle Baptista entre Ecuador y Mayor Rocha” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Find the entrance on Baptista, ask about the tour, and include the courtyard before heading back to the square."
+          "Find the entrance on Baptista, ask about the tour, and include the courtyard before heading back to the square.",
+          "From the courtyard, look up at the dome and along the galleries to see how worship and communal life shared the site."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "From the courtyard, look up at the dome and along the galleries to see how worship and communal life shared the site.",
+        "highlight": "The convent dates to the eighteenth century.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "The convent belongs to the Carmelitas Descalzas. The museum team handles visits."
       },
       "zh": {
         "title": "圣特雷莎修道院博物馆",
@@ -183,12 +225,16 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle Baptista entre Ecuador y Mayor Rocha」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "从巴蒂斯塔街找入口，询问参观路线，在返回主广场前留时间看庭院。"
+          "从巴蒂斯塔街找入口，询问参观路线，在返回主广场前留时间看庭院。",
+          "走到庭院里，抬头看穹顶，再沿着回廊望进去，能看出礼拜与共同起居的空间如何相连。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "走到庭院里，抬头看穹顶，再沿着回廊望进去，能看出礼拜与共同起居的空间如何相连。",
+        "highlight": "修道院始建于18世纪。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "修道院归 Carmelitas Descalzas（赤足加尔默罗会修女团）所有，参观由博物馆团队接待。"
       },
       "qu": {
         "title": "Santa Teresa museo",
@@ -197,14 +243,19 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle Baptista entre Ecuador y Mayor Rocha» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Baptista kallipi punkuta maskay, purina ñanmanta tapuy, pampaman kutinayki ñawpaq patiota qhaway."
+          "Baptista kallipi punkuta maskay, purina ñanmanta tapuy, pampaman kutinayki ñawpaq patiota qhaway.",
+          "Patiomanta umantawan muyuriq ñankunata qhaway, misa kitiwan kawsana kitita riqsiy."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Patiomanta umantawan muyuriq ñankunata qhaway, misa kitiwan kawsana kitita riqsiy.",
+        "highlight": "Kunbintu chunka pusaq ñiqin pachapi qallarisqa.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kunbintuqa Carmelitas Descalzas warmikunapa. Museopi llamk’aqkuna watukuqkunata chaskinku."
       }
-    }
+    },
+    "managementSource": "https://www.findglocal.com/XX/Unknown/348316411687902/Convento-Museo-Santa-Teresa-Cbba"
   },
   {
     "slug": "palacio-portales",
@@ -224,12 +275,16 @@
         "hours": "Visitas guiadas: martes a viernes 15:00–18:00, sábado y domingo 10:00–12:00.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Av. Potosí 1450» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Entra por avenida Potosí, pregunta por las visitas al interior y busca en el jardín un ángulo que incluya toda la fachada."
+          "Entra por avenida Potosí, pregunta por las visitas al interior y busca en el jardín un ángulo que incluya toda la fachada.",
+          "Desde el jardín busca captar la torre y la fachada principal en la misma imagen; en el interior, compara la decoración entre salas."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "Desde el jardín busca captar la torre y la fachada principal en la misma imagen; en el interior, compara la decoración entre salas.",
+        "highlight": "El palacio de principios del siglo XX combina referencias europeas.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "La gestión del lugar está a cargo de Fundación Simón I. Patiño."
       },
       "en": {
         "title": "Portales Palace",
@@ -238,12 +293,16 @@
         "hours": "Guided tours: Tue–Fri 15:00–18:00, Sat–Sun 10:00–12:00.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Av. Potosí 1450” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Enter from Avenida Potosí, ask about interior tours, and look for a garden angle that frames the whole façade."
+          "Enter from Avenida Potosí, ask about interior tours, and look for a garden angle that frames the whole façade.",
+          "From the garden, frame its tower and main façade together, then compare the decoration of the rooms inside."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "From the garden, frame its tower and main façade together, then compare the decoration of the rooms inside.",
+        "highlight": "The early twentieth-century palace combines European influences.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "Fundación Simón I. Patiño manages this site."
       },
       "zh": {
         "title": "波塔莱斯宫",
@@ -252,12 +311,16 @@
         "hours": "导览时间为周二至周五 15:00–18:00，周六、周日 10:00–12:00。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Av. Potosí 1450」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "从波托西大道进门，询问室内导览，再在花园里找能拍下完整立面的角度。"
+          "从波托西大道进门，询问室内导览，再在花园里找能拍下完整立面的角度。",
+          "从花园可把塔楼和主立面放入同一画面，参加室内导览时再比较不同厅室的装饰。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "从花园可把塔楼和主立面放入同一画面，参加室内导览时再比较不同厅室的装饰。",
+        "highlight": "这座20世纪初的宅邸把多种欧洲建筑元素融入一处。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "这里由 西蒙·帕蒂尼奥基金会 管理。"
       },
       "qu": {
         "title": "Portales palacio",
@@ -266,14 +329,19 @@
         "hours": "Pusarisqa watukuy: atipachawmanta ch’askachawkama 15:00–18:00, samachaw inti chaypi 10:00–12:00.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Av. Potosí 1450» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Potosí hatun kallimanta yaykuy, wasi ukhu puriymanta tapuy, sach’a muyumanta wasipa ñawpaqta qhaway."
+          "Potosí hatun kallimanta yaykuy, wasi ukhu puriymanta tapuy, sach’a muyumanta wasipa ñawpaqta qhaway.",
+          "Muyu patamanta torreta wasi ñawpaqta kuskata qhaway, ukhupi salonkunata tupachiy."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Muyu patamanta torreta wasi ñawpaqta kuskata qhaway, ukhupi salonkunata tupachiy.",
+        "highlight": "Iskay chunka ñiqin pachapa qallariyninpi kay palacioqa Europa ruwaykunata huñun.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kay kitita Fundación Simón I. Patiño kamachin."
       }
-    }
+    },
+    "managementSource": "https://patino.org/es/lugares/palacio-portales/"
   },
   {
     "slug": "laguna-alalay",
@@ -293,12 +361,16 @@
         "hours": "Organiza el paseo con luz de día y revisa el acceso elegido.",
         "tickets": "Consulta en la entrada los servicios o actividades de pago.",
         "duration": "30–60 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Laguna Alalay, zona sur» como referencia para el tramo final.",
         "route": [
           "Sigue el camino habilitado más cercano a tu acceso.",
-          "Elige un tramo de orilla visible desde la vía pública y lleva prismáticos para observar las aves desde el sendero."
+          "Elige un tramo de orilla visible desde la vía pública y lleva prismáticos para observar las aves desde el sendero.",
+          "Desde la orilla, usa las montañas como fondo y cambia de orientación si el reflejo del agua oculta las aves."
         ],
-        "photo": "Busca un encuadre amplio desde el sendero en vez de salir de él."
+        "photo": "Desde la orilla, usa las montañas como fondo y cambia de orientación si el reflejo del agua oculta las aves.",
+        "highlight": "La laguna es un humedal dentro de la ciudad.",
+        "advice": "Sigue el camino habilitado más cercano a tu acceso.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Alalay Lagoon",
@@ -307,12 +379,16 @@
         "hours": "Plan a daylight visit and check your chosen access point.",
         "tickets": "Ask at the entrance about any paid services or activities.",
         "duration": "30–60 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Laguna Alalay, zona sur” as your waypoint for the final stretch.",
         "route": [
           "Stay on the marked path nearest the point where you arrived.",
-          "Choose a stretch of shore visible from the public route and take binoculars to watch birds from the path."
+          "Choose a stretch of shore visible from the public route and take binoculars to watch birds from the path.",
+          "Use the mountains as a backdrop from the shore and change your angle if reflected light hides the birds."
         ],
-        "photo": "Use a wide angle from the path and keep to the trail."
+        "photo": "Use the mountains as a backdrop from the shore and change your angle if reflected light hides the birds.",
+        "highlight": "The lagoon is an urban wetland.",
+        "advice": "Stay on the marked path nearest the point where you arrived.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "阿拉莱湖",
@@ -321,12 +397,16 @@
         "hours": "把散步安排在白天，出发前看好入口。",
         "tickets": "收费活动和服务可在入口询问。",
         "duration": "30–60 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Laguna Alalay, zona sur」为到达参照。",
         "route": [
           "从入口附近开放的步道开始。",
-          "选一段公共道路旁视野开阔的岸线，带望远镜从步道观察鸟类。"
+          "选一段公共道路旁视野开阔的岸线，带望远镜从步道观察鸟类。",
+          "从岸边可以用远山作背景；逆光看不清水鸟时，沿公开步道换一个角度。"
         ],
-        "photo": "在现有步道上找宽阔的取景角度。"
+        "photo": "从岸边可以用远山作背景；逆光看不清水鸟时，沿公开步道换一个角度。",
+        "highlight": "阿拉莱湖是市区湿地。",
+        "advice": "从入口附近开放的步道开始。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Alalay qucha",
@@ -335,21 +415,26 @@
         "hours": "P’unchawpi riy, yaykuna kitita ñawpaqta maskay.",
         "tickets": "Pukllaykunapa chaninta punkupi tapuy.",
         "duration": "30–60 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Laguna Alalay, zona sur» kitita maskay.",
         "route": [
           "Yaykunaykipa qayllanpi ñanta katiy.",
-          "Runakunap ñanninta akllay, pisqukunata karumanta qhawanaykipaq binocularta apay."
+          "Runakunap ñanninta akllay, pisqukunata karumanta qhawanaykipaq binocularta apay.",
+          "Patamanta urqukunata qhipaman churay, yaku k’anchay pisqukunata pakaptin huk k’itiman puriy."
         ],
-        "photo": "Purina ñanmanta hatun rikch’ata hurquy."
+        "photo": "Patamanta urqukunata qhipaman churay, yaku k’anchay pisqukunata pakaptin huk k’itiman puriy.",
+        "highlight": "Kay qucha llaqta ukhupi kachkan.",
+        "advice": "Yaykunaykipa qayllanpi ñanta katiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://conocebolivia.produccion.gob.bo/wp-content/uploads/2025/06/EDTP-TOTORA_compressed_compressed.pdf#page=9"
   },
   {
     "slug": "coronilla",
     "name": "Colina de San Sebastián (La Coronilla)",
     "area": "Cochabamba",
     "address": "Colina de San Sebastián, zona sur",
-    "operator": "",
+    "operator": "Gobierno Autónomo Municipal de Cochabamba",
     "sourceName": "Viceministerio de Turismo",
     "source": "https://www.turismo.produccion.gob.bo/?page_id=3774",
     "photo": "/nearby/coronilla.jpg",
@@ -362,12 +447,16 @@
         "hours": "Organiza el paseo con luz de día y revisa el acceso elegido.",
         "tickets": "Consulta en la entrada los servicios o actividades de pago.",
         "duration": "30–60 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Colina de San Sebastián, zona sur» como referencia para el tramo final.",
         "route": [
           "Sigue el camino habilitado más cercano a tu acceso.",
-          "Sube hasta el monumento de día y busca en la explanada la vista hacia el casco antiguo."
+          "Sube hasta el monumento de día y busca en la explanada la vista hacia el casco antiguo.",
+          "Desde la plataforma puedes encuadrar el grupo escultórico y leer su posición sobre la ciudad."
         ],
-        "photo": "Busca un encuadre amplio desde el sendero en vez de salir de él."
+        "photo": "Desde la plataforma puedes encuadrar el grupo escultórico y leer su posición sobre la ciudad.",
+        "highlight": "El monumento recuerda la resistencia de las mujeres de Cochabamba en 1812.",
+        "advice": "Sigue el camino habilitado más cercano a tu acceso.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba tiene atribuciones de conservación de la colina y sus monumentos, junto con la autoridad departamental."
       },
       "en": {
         "title": "San Sebastián Hill and La Coronilla",
@@ -376,12 +465,16 @@
         "hours": "Plan a daylight visit and check your chosen access point.",
         "tickets": "Ask at the entrance about any paid services or activities.",
         "duration": "30–60 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Colina de San Sebastián, zona sur” as your waypoint for the final stretch.",
         "route": [
           "Stay on the marked path nearest the point where you arrived.",
-          "Go up to the monument during daylight and look back toward the old town from the open platform."
+          "Go up to the monument during daylight and look back toward the old town from the open platform.",
+          "Use the platform to frame the figures and see how the memorial sits above the city."
         ],
-        "photo": "Use a wide angle from the path and keep to the trail."
+        "photo": "Use the platform to frame the figures and see how the memorial sits above the city.",
+        "highlight": "The memorial recalls the resistance of Cochabamba’s women in 1812.",
+        "advice": "Stay on the marked path nearest the point where you arrived.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba shares conservation responsibilities for the hill and its monuments with the departmental authority."
       },
       "zh": {
         "title": "圣塞瓦斯蒂安山（科罗尼利亚）",
@@ -390,12 +483,16 @@
         "hours": "把散步安排在白天，出发前看好入口。",
         "tickets": "收费活动和服务可在入口询问。",
         "duration": "30–60 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Colina de San Sebastián, zona sur」为到达参照。",
         "route": [
           "从入口附近开放的步道开始。",
-          "白天上山到纪念碑，从平台回望老城区。"
+          "白天上山到纪念碑，从平台回望老城区。",
+          "站在山顶平台可拍雕像群，也能看清这座纪念地与山下老城的关系。"
         ],
-        "photo": "在现有步道上找宽阔的取景角度。"
+        "photo": "站在山顶平台可拍雕像群，也能看清这座纪念地与山下老城的关系。",
+        "highlight": "纪念雕像群记述科恰班巴女性在1812年的抵抗。",
+        "advice": "从入口附近开放的步道开始。",
+        "management": "科恰班巴市政府 与省级机构共同承担圣塞瓦斯蒂安山及其纪念设施的保护职责。"
       },
       "qu": {
         "title": "San Sebastián urqu",
@@ -404,14 +501,19 @@
         "hours": "P’unchawpi riy, yaykuna kitita ñawpaqta maskay.",
         "tickets": "Pukllaykunapa chaninta punkupi tapuy.",
         "duration": "30–60 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Colina de San Sebastián, zona sur» kitita maskay.",
         "route": [
           "Yaykunaykipa qayllanpi ñanta katiy.",
-          "P’unchawpi monumentoman wichay, chay pampamanta ñawpa llaqtata qhaway."
+          "P’unchawpi monumentoman wichay, chay pampamanta ñawpa llaqtata qhaway.",
+          "Patamanta rumi runakunata llaqtatawan qhaway."
         ],
-        "photo": "Purina ñanmanta hatun rikch’ata hurquy."
+        "photo": "Patamanta rumi runakunata llaqtatawan qhaway.",
+        "highlight": "Kay monumento 1812 watapi Quchapampa warmikunapa maqanakusqanta yuyarichin.",
+        "advice": "Yaykunaykipa qayllanpi ñanta katiy.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba suyupa kamachiqninwan urquta monumentokunatawan waqaychanku."
       }
-    }
+    },
+    "managementSource": "https://gacetaoficialdebolivia.gob.bo/normas/descargarPdf/8462"
   },
   {
     "slug": "museo-arqueologico-umss",
@@ -431,12 +533,16 @@
         "hours": "Lunes a viernes 08:00–16:00 (último ingreso 15:30). Sábado 08:30–12:30 (último ingreso 12:00).",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle Jordán E-199, Cochabamba» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Empieza por los paneles cronológicos y compara la forma y decoración de dos vasijas antes de pasar a la siguiente sala."
+          "Empieza por los paneles cronológicos y compara la forma y decoración de dos vasijas antes de pasar a la siguiente sala.",
+          "La forma y la procedencia suelen contar historias distintas."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "La forma y la procedencia suelen contar historias distintas.",
+        "highlight": "En las salas permanentes, compara una pieza arqueológica con su ficha antes de pasar a etnografía.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "La gestión del lugar está a cargo de Universidad Mayor de San Simón."
       },
       "en": {
         "title": "UMSS Archaeology Museum",
@@ -445,12 +551,16 @@
         "hours": "Mon–Fri 08:00–16:00 (last entry 15:30), Sat 08:30–12:30 (last entry 12:00).",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle Jordán E-199, Cochabamba” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Start with the timeline and compare the shapes and decoration of two vessels before moving to the next gallery."
+          "Start with the timeline and compare the shapes and decoration of two vessels before moving to the next gallery.",
+          "Shape and provenance can tell different stories."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "Shape and provenance can tell different stories.",
+        "highlight": "In the permanent displays, read the label beside an archaeological piece before moving to ethnography.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "Universidad Mayor de San Simón manages this site."
       },
       "zh": {
         "title": "圣西蒙大学考古博物馆",
@@ -459,12 +569,16 @@
         "hours": "周一至周五 08:00–16:00（15:30 停止入场），周六 08:30–12:30（12:00 停止入场）。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle Jordán E-199, Cochabamba」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "先读年代导览，对比两件陶器的造型与纹饰，再去下一间展厅。"
+          "先读年代导览，对比两件陶器的造型与纹饰，再去下一间展厅。",
+          ""
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "",
+        "highlight": "常设展中，挑一件出土器物，先看它的形状，再读展签上的出土地，最后到民族志展区对照日常用品。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "这里由 圣西蒙大学 管理。"
       },
       "qu": {
         "title": "UMSS ñawpa kausay museo",
@@ -473,21 +587,26 @@
         "hours": "Killachawmanta ch’askachawkama 08:00–16:00 (qhipa yaykuy 15:30), samachaw 08:30–12:30 (qhipa yaykuy 12:00).",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle Jordán E-199, Cochabamba» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Ñawpa pachakunapa qillqanta ñawiriy, iskay mankata qhawarispa huk salonman riy."
+          "Ñawpa pachakunapa qillqanta ñawiriy, iskay mankata qhawarispa huk salonman riy.",
+          "Chaymanta runakunapa kawsaynin salonman riy."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Chaymanta runakunapa kawsaynin salonman riy.",
+        "highlight": "Ñawpa imata akllay, imayna kasqanta qhaway, maymanta apamusqanta ñawiriy.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kay kitita Universidad Mayor de San Simón kamachin."
       }
-    }
+    },
+    "managementSource": "https://museo.umss.edu.bo/"
   },
   {
     "slug": "museo-alcide-dorbigny",
     "name": "Museo de Historia Natural Alcide d’Orbigny",
     "area": "Cochabamba",
     "address": "Queru Queru, zona del Palacio Portales",
-    "operator": "",
+    "operator": "Gobierno Autónomo Municipal de Cochabamba · Universidad Mayor de San Simón · Fundación para las Ciencias",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
     "photo": "/nearby/museo-alcide-dorbigny.jpg",
@@ -500,12 +619,16 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Queru Queru, zona del Palacio Portales» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Busca en los paneles de cada sala de qué ambiente viene cada animal y consulta en recepción las reglas de fotografía."
+          "Busca en los paneles de cada sala de qué ambiente viene cada animal y consulta en recepción las reglas de fotografía.",
+          "En las vitrinas, fíjate en la procedencia del ejemplar antes de comparar tamaño y forma."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "En las vitrinas, fíjate en la procedencia del ejemplar antes de comparar tamaño y forma.",
+        "highlight": "Las colecciones remiten a especies, fósiles y minerales de Bolivia.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "La gestión del museo se organiza mediante un convenio entre Gobierno Autónomo Municipal de Cochabamba · Universidad Mayor de San Simón · Fundación para las Ciencias."
       },
       "en": {
         "title": "Alcide d’Orbigny Natural History Museum",
@@ -514,12 +637,16 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Queru Queru, zona del Palacio Portales” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Use the labels to see which habitats the animals come from and ask at reception about photography."
+          "Use the labels to see which habitats the animals come from and ask at reception about photography.",
+          "At the case, check where a specimen came from before comparing its size and shape."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "At the case, check where a specimen came from before comparing its size and shape.",
+        "highlight": "The collections introduce Bolivian species, fossils and minerals.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "The museum is run under an agreement between Gobierno Autónomo Municipal de Cochabamba · Universidad Mayor de San Simón · Fundación para las Ciencias."
       },
       "zh": {
         "title": "多尔比尼自然历史博物馆",
@@ -528,12 +655,16 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Queru Queru, zona del Palacio Portales」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "通过展签看看动物原来生活在哪里，并在接待处询问拍照规定。"
+          "通过展签看看动物原来生活在哪里，并在接待处询问拍照规定。",
+          "选一个展柜，先看标本来自哪里，再比较同柜标本的尺寸与形状。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "选一个展柜，先看标本来自哪里，再比较同柜标本的尺寸与形状。",
+        "highlight": "馆藏涵盖玻利维亚的动植物、化石与矿物。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "博物馆由以下三方按协议共同管理：科恰班巴市政府、圣西蒙大学和科学基金会。"
       },
       "qu": {
         "title": "Alcide d’Orbigny kausay museo",
@@ -542,14 +673,19 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Queru Queru, zona del Palacio Portales» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Sapa uywa maypi kawsasqanta qillqakunapi maskay, rikch’a hurquymanta punkupi tapuy."
+          "Sapa uywa maypi kawsasqanta qillqakunapi maskay, rikch’a hurquymanta punkupi tapuy.",
+          "Rikuchina qayllanpi maymanta apamusqata qhaway, sayayta tupachiy."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Rikuchina qayllanpi maymanta apamusqata qhaway, sayayta tupachiy.",
+        "highlight": "Museopi Bolivia suyupa uywankuna, ñawpa tullunkuna, ruminkunapas kachkan.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kay museota Gobierno Autónomo Municipal de Cochabamba · Universidad Mayor de San Simón · Fundación para las Ciencias rimanakuspa kamachinku."
       }
-    }
+    },
+    "managementSource": "https://www.umss.edu.bo/wp-content/uploads/2023/03/Bionautas-2023.pdf#page=10"
   },
   {
     "slug": "casona-santivanez",
@@ -569,12 +705,16 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle Santiváñez» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "En la entrada consulta qué salas están abiertas y mira cómo se ordenan los ambientes alrededor del patio."
+          "En la entrada consulta qué salas están abiertas y mira cómo se ordenan los ambientes alrededor del patio.",
+          "Desde la entrada, mira cómo cambia la luz entre calle, zaguán y patio."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "Desde la entrada, mira cómo cambia la luz entre calle, zaguán y patio.",
+        "highlight": "La casa del centro conserva un frente con balcón y ambientes dispuestos alrededor del patio.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Santiváñez House",
@@ -583,12 +723,16 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle Santiváñez” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Ask which rooms are open and notice how they are arranged around the courtyard."
+          "Ask which rooms are open and notice how they are arranged around the courtyard.",
+          "Notice the change in light from the street to the passage and into the courtyard."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "Notice the change in light from the street to the passage and into the courtyard.",
+        "highlight": "The downtown house has a street balcony and rooms around a courtyard.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "桑蒂瓦涅斯宅邸",
@@ -597,12 +741,16 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle Santiváñez」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "在入口问清开放的展室，再看看房间怎样围绕庭院布置。"
+          "在入口问清开放的展室，再看看房间怎样围绕庭院布置。",
+          "进门时留意从街面、门厅到院子，光线怎样一段段变化。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "进门时留意从街面、门厅到院子，光线怎样一段段变化。",
+        "highlight": "桑蒂瓦涅斯宅邸保留临街阳台与传统的围院格局。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Santiváñez wasi",
@@ -611,14 +759,19 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle Santiváñez» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Punkupi mayqin salonkuna kichasqa kasqanta tapuy, patiopa muyuriqninpi wasikunata qhaway."
+          "Punkupi mayqin salonkuna kichasqa kasqanta tapuy, patiopa muyuriqninpi wasikunata qhaway.",
+          "Kallimanta punkunta patiota purispa k’anchayta qhaway."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Kallimanta punkunta patiota purispa k’anchayta qhaway.",
+        "highlight": "Kay chawpi wasipi kalliman qhawa patawan patiuman qhawa wasikuna kachkan.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "teatro-acha",
@@ -638,12 +791,16 @@
         "hours": "Revisa la cartelera o programación antes de salir.",
         "tickets": "Comprueba la entrada correspondiente al evento elegido.",
         "duration": "30–60 min, más la actividad",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle España» como referencia para el tramo final.",
         "route": [
           "Confirma la puerta de acceso en tu entrada o en la programación.",
-          "Localiza la fachada en calle España y consulta la cartelera para decidir si vuelves a una función."
+          "Localiza la fachada en calle España y consulta la cartelera para decidir si vuelves a una función.",
+          "Desde la acera opuesta se aprecia mejor la relación de la fachada con la calle España."
         ],
-        "photo": "Fotografía la fachada desde un punto donde quede libre la entrada."
+        "photo": "Desde la acera opuesta se aprecia mejor la relación de la fachada con la calle España.",
+        "highlight": "El teatro ocupa el solar del antiguo templo que dio paso al recinto escénico.",
+        "advice": "Confirma la puerta de acceso en tu entrada o en la programación.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Achá Theatre",
@@ -652,12 +809,16 @@
         "hours": "Check the current programme before leaving.",
         "tickets": "Check admission for the specific event you choose.",
         "duration": "30–60 min, plus the event",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle España” as your waypoint for the final stretch.",
         "route": [
           "Check your ticket or the programme for the correct entrance.",
-          "Find the façade on Calle España, then check the programme to choose a performance to return for."
+          "Find the façade on Calle España, then check the programme to choose a performance to return for.",
+          "View the façade from the opposite pavement to see its relationship to Calle España."
         ],
-        "photo": "Photograph the façade from a point that keeps the entrance clear."
+        "photo": "View the façade from the opposite pavement to see its relationship to Calle España.",
+        "highlight": "The theatre occupies the site of the former church that made way for the performance space.",
+        "advice": "Check your ticket or the programme for the correct entrance.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "阿查剧院",
@@ -666,12 +827,16 @@
         "hours": "出发前看当天的活动安排。",
         "tickets": "按选定活动查询票务。",
         "duration": "30–60 分钟，另计活动时长",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle España」为到达参照。",
         "route": [
           "从门票或节目表上确认入口。",
-          "在西班牙街找剧院正面，再看节目表决定是否回来观演。"
+          "在西班牙街找剧院正面，再看节目表决定是否回来观演。",
+          "过街后从对面人行道看正面，更容易观察立面怎样嵌入街区。"
         ],
-        "photo": "找一处留得出门口通道的位置拍建筑外观。"
+        "photo": "过街后从对面人行道看正面，更容易观察立面怎样嵌入街区。",
+        "highlight": "剧院承接了原有宗教建筑的场地，如今面向西班牙街演出。",
+        "advice": "从门票或节目表上确认入口。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Achá teatro",
@@ -680,21 +845,26 @@
         "hours": "Manaraq rispa rikuchiykunapa pachanta qhaway.",
         "tickets": "Akllasqayki rikuchiypa chaninta tapuy.",
         "duration": "30–60 chinin, rikuchiywan aswan",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle España» kitita maskay.",
         "route": [
           "Yaykuna punkuta qillqapi qhaway.",
-          "España kallipi wasipa ñawpaqta maskay, chaymanta imata rikuchisqankuta tapuy."
+          "España kallipi wasipa ñawpaqta maskay, chaymanta imata rikuchisqankuta tapuy.",
+          "España kallipa chimpanmanta wasi ñawpaqta kalliwantinta qhaway."
         ],
-        "photo": "Punkuta kacharispa wasi ñawpaqta rikch’ata hurquy."
+        "photo": "España kallipa chimpanmanta wasi ñawpaqta kalliwantinta qhaway.",
+        "highlight": "Kay teatroqa ñawpa iglesiapa kitinpi kachkan.",
+        "advice": "Yaykuna punkuta qillqapi qhaway.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "la-cancha",
     "name": "Mercado La Cancha",
     "area": "Cochabamba",
     "address": "Entorno de avenida San Martín y avenida Barrientos",
-    "operator": "",
+    "operator": "Intendencia Municipal de Cochabamba",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
     "photo": "/nearby/la-cancha.jpg",
@@ -707,12 +877,16 @@
         "hours": "Ve de día, cuando puedes recorrer los pasillos con calma.",
         "tickets": "Lleva efectivo en billetes pequeños para las compras.",
         "duration": "45–90 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Entorno de avenida San Martín y avenida Barrientos» como referencia para el tramo final.",
         "route": [
           "Conserva la referencia de la calle por la que entraste.",
-          "Entra desde una avenida principal y elige primero un pasillo de alimentos. Acuerda allí un punto de encuentro si vas en grupo."
+          "Entra desde una avenida principal y elige primero un pasillo de alimentos. Acuerda allí un punto de encuentro si vas en grupo.",
+          "Toma el nombre del cruce por donde entras y usa ese lugar como punto de reunión al salir de los pasillos."
         ],
-        "photo": "Pide permiso antes de fotografiar a comerciantes o sus puestos."
+        "photo": "Toma el nombre del cruce por donde entras y usa ese lugar como punto de reunión al salir de los pasillos.",
+        "highlight": "La Cancha creció como un conjunto de calles comerciales.",
+        "advice": "Conserva la referencia de la calle por la que entraste.",
+        "management": "Intendencia Municipal de Cochabamba realiza controles comerciales en el mercado. La atención de cada puesto corresponde a sus vendedores."
       },
       "en": {
         "title": "La Cancha Market",
@@ -721,12 +895,16 @@
         "hours": "Go in daylight, when you can take your time in the aisles.",
         "tickets": "Bring small cash notes for purchases.",
         "duration": "45–90 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Entorno de avenida San Martín y avenida Barrientos” as your waypoint for the final stretch.",
         "route": [
           "Remember the street you entered from so you can find it again.",
-          "Enter from a main avenue, try one of the food aisles first and agree on a meeting point if you are visiting in a group."
+          "Enter from a main avenue, try one of the food aisles first and agree on a meeting point if you are visiting in a group.",
+          "Note the name of the intersection where you enter and use it as a meeting point when you leave the aisles."
         ],
-        "photo": "Ask before photographing vendors or stalls."
+        "photo": "Note the name of the intersection where you enter and use it as a meeting point when you leave the aisles.",
+        "highlight": "La Cancha grew as a network of commercial streets.",
+        "advice": "Remember the street you entered from so you can find it again.",
+        "management": "Intendencia Municipal de Cochabamba carries out trading inspections at the market. Individual vendors run their stalls."
       },
       "zh": {
         "title": "拉坎查市场",
@@ -735,12 +913,16 @@
         "hours": "白天去，逛摊位时可以慢慢走。",
         "tickets": "买东西可带小面额现金。",
         "duration": "45–90 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Entorno de avenida San Martín y avenida Barrientos」为到达参照。",
         "route": [
           "记住进场的街名，逛完更容易找回出口。",
-          "从主街进市场，先走食品摊一带。多人同行时，可在入口附近约定集合点。"
+          "从主街进市场，先走食品摊一带。多人同行时，可在入口附近约定集合点。",
+          "进场时记住街口名称，从摊道出来后可在该街口集合。"
         ],
-        "photo": "先问摊主，再拍摊位或人物。"
+        "photo": "进场时记住街口名称，从摊道出来后可在该街口集合。",
+        "highlight": "拉坎查由多条商业街和市场通道组成。",
+        "advice": "记住进场的街名，逛完更容易找回出口。",
+        "management": "科恰班巴市政监察部门 负责市场交易巡查，各摊位由摊主经营。"
       },
       "qu": {
         "title": "La Cancha qhatu",
@@ -749,14 +931,19 @@
         "hours": "P’unchawpi riy, qhatupa ñanninta allillamanta puriy.",
         "tickets": "Rantinaykipaq uchuy qullqita apay.",
         "duration": "45–90 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Entorno de avenida San Martín y avenida Barrientos» kitita maskay.",
         "route": [
           "Yaykusqayki kallita yuyariy.",
-          "Hatun kallimanta yaykuy, mikhuy qhaturakunaman riy. Achka runa rispa tinkuna kitita ajllay."
+          "Hatun kallimanta yaykuy, mikhuy qhaturakunaman riy. Achka runa rispa tinkuna kitita ajllay.",
+          "Yaykusqayki chimpana k’itipa sutinta yuyay, chaypi kutispa tinkuy."
         ],
-        "photo": "Rikch’a hurqunayki ñawpaq qhatuqta tapuy."
+        "photo": "Yaykusqayki chimpana k’itipa sutinta yuyay, chaypi kutispa tinkuy.",
+        "highlight": "La Canchaqa achka qhatu kallikunamanta wiñasqa.",
+        "advice": "Yaykusqayki kallita yuyariy.",
+        "management": "Intendencia Municipal de Cochabamba qhatupi rantiyta qhawan, sapa qhataq paypa qhatunta apakun."
       }
-    }
+    },
+    "managementSource": "https://www.lostiempos.com/actualidad/cochabamba/20231025/intendencia-decomisa-harina-controla-balanzas"
   },
   {
     "slug": "jardin-botanico",
@@ -776,12 +963,16 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Zona de la avenida General Galindo» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Busca las etiquetas junto a las plantas y compara las hojas o espinas de los ejemplares de ambientes secos."
+          "Busca las etiquetas junto a las plantas y compara las hojas o espinas de los ejemplares de ambientes secos.",
+          "En el cactario, mira las etiquetas y compara el crecimiento en columna con las formas bajas y redondeadas."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "En el cactario, mira las etiquetas y compara el crecimiento en columna con las formas bajas y redondeadas.",
+        "highlight": "El jardín lleva el nombre del botánico Martín Cárdenas.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Martín Cárdenas Botanical Garden",
@@ -790,12 +981,16 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Zona de la avenida General Galindo” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Use the labels beside the plants to compare the leaves or spines of specimens from dry habitats."
+          "Use the labels beside the plants to compare the leaves or spines of specimens from dry habitats.",
+          "In the cactus collection, read the labels and compare columnar forms with low, rounded plants."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "In the cactus collection, read the labels and compare columnar forms with low, rounded plants.",
+        "highlight": "The garden bears botanist Martín Cárdenas’s name.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "马丁·卡德纳斯植物园",
@@ -804,12 +999,16 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Zona de la avenida General Galindo」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "沿步道找植物标牌，对比来自干旱环境的植物叶片和刺。"
+          "沿步道找植物标牌，对比来自干旱环境的植物叶片和刺。",
+          "到仙人掌区时先读标牌，再对比高柱状与低矮圆形植株的生长方式。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "到仙人掌区时先读标牌，再对比高柱状与低矮圆形植株的生长方式。",
+        "highlight": "植物园以植物学家马丁·卡德纳斯命名。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Martín Cárdenas sach’a muyu",
@@ -818,14 +1017,19 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Zona de la avenida General Galindo» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Sach’akunapa qillqanta maskay, ch’aki kitimanta yurakunapa raphranta qhaway."
+          "Sach’akunapa qillqanta maskay, ch’aki kitimanta yurakunapa raphranta qhaway.",
+          "Cactus qillqakunata ñawiriy, sayaq yurakunata muyu uray yurakunawan tupachiy."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Cactus qillqakunata ñawiriy, sayaq yurakunata muyu uray yurakunawan tupachiy.",
+        "highlight": "Kay sach’a muyu Martín Cárdenas yachaqpa sutinta apan.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "casona-mayorazgo",
@@ -845,12 +1049,16 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Avenida Blanco Galindo» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Empieza por el acceso desde Blanco Galindo y pregunta qué patio o sala está disponible antes de recorrer la casa."
+          "Empieza por el acceso desde Blanco Galindo y pregunta qué patio o sala está disponible antes de recorrer la casa.",
+          "Desde el patio fíjate en la sombra que proyectan los aleros."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "Desde el patio fíjate en la sombra que proyectan los aleros.",
+        "highlight": "La antigua casa de hacienda conserva la escala de los patios rurales junto a una avenida moderna.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Mayorazgo House",
@@ -859,12 +1067,16 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Avenida Blanco Galindo” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Start at the Blanco Galindo entrance and ask which courtyard or room is open before exploring the house."
+          "Start at the Blanco Galindo entrance and ask which courtyard or room is open before exploring the house.",
+          "In the courtyard, look for the shade cast by the projecting eaves."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "In the courtyard, look for the shade cast by the projecting eaves.",
+        "highlight": "The former estate house preserves the scale of rural courtyards beside a modern avenue.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "马约拉斯戈宅邸",
@@ -873,12 +1085,16 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Avenida Blanco Galindo」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "从布兰科加林多大道找入口，问清当天开放的庭院和展室，再进去参观。"
+          "从布兰科加林多大道找入口，问清当天开放的庭院和展室，再进去参观。",
+          "进庭院后观察伸出的屋檐怎样给回廊遮阳。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "进庭院后观察伸出的屋檐怎样给回廊遮阳。",
+        "highlight": "旧庄园宅第与现代大道相邻，院落仍保有乡间宅院的尺度。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Mayorazgo wasi",
@@ -887,20 +1103,25 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Avenida Blanco Galindo» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Blanco Galindo kallimanta punkuta maskay, mayqin patio utaq salon kichasqata tapuy."
+          "Blanco Galindo kallimanta punkuta maskay, mayqin patio utaq salon kichasqata tapuy.",
+          "Patiopi wasi patapa llanthunta qhaway."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Patiopi wasi patapa llanthunta qhaway.",
+        "highlight": "Ñawpa chakra wasiqa kunan hatun kallipa qayllanpi kachkan.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "martadero",
     "name": "Proyecto mARTadero",
     "area": "Cochabamba",
-    "address": "Calle 27 de Agosto, zona Villa Coronilla",
+    "address": "Calle Ollantay entre avenida Manco Kapac y calle 27 de Agosto",
     "operator": "Proyecto mARTadero",
     "sourceName": "Proyecto mARTadero",
     "source": "https://martadero.org/",
@@ -914,12 +1135,16 @@
         "hours": "Revisa la cartelera o programación antes de salir.",
         "tickets": "Comprueba la entrada correspondiente al evento elegido.",
         "duration": "30–60 min, más la actividad",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle Ollantay entre avenida Manco Kapac y calle 27 de Agosto» como referencia para el tramo final.",
         "route": [
           "Confirma la puerta de acceso en tu entrada o en la programación.",
-          "Antes de ir, elige una exposición o función del programa. Ya en el recinto, observa cómo se reutilizan las naves industriales."
+          "Antes de ir, elige una exposición o función del programa. Ya en el recinto, observa cómo se reutilizan las naves industriales.",
+          "En el patio se ve cómo las naves de trabajo rodean un espacio que ahora sirve para encuentro y creación."
         ],
-        "photo": "Fotografía la fachada desde un punto donde quede libre la entrada."
+        "photo": "En el patio se ve cómo las naves de trabajo rodean un espacio que ahora sirve para encuentro y creación.",
+        "highlight": "El centro de arte reutiliza el antiguo matadero municipal.",
+        "advice": "Confirma la puerta de acceso en tu entrada o en la programación.",
+        "management": "La gestión del lugar está a cargo de Proyecto mARTadero."
       },
       "en": {
         "title": "mARTadero Arts Centre",
@@ -928,12 +1153,16 @@
         "hours": "Check the current programme before leaving.",
         "tickets": "Check admission for the specific event you choose.",
         "duration": "30–60 min, plus the event",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle Ollantay entre avenida Manco Kapac y calle 27 de Agosto” as your waypoint for the final stretch.",
         "route": [
           "Check your ticket or the programme for the correct entrance.",
-          "Pick an exhibition or event from the programme before you go, then look at how the industrial halls have been reused."
+          "Pick an exhibition or event from the programme before you go, then look at how the industrial halls have been reused.",
+          "From the courtyard, see how the old work halls enclose a space now used for gatherings and creative work."
         ],
-        "photo": "Photograph the façade from a point that keeps the entrance clear."
+        "photo": "From the courtyard, see how the old work halls enclose a space now used for gatherings and creative work.",
+        "highlight": "The arts centre reuses the former municipal slaughterhouse.",
+        "advice": "Check your ticket or the programme for the correct entrance.",
+        "management": "Proyecto mARTadero manages this site."
       },
       "zh": {
         "title": "mARTadero 艺术中心",
@@ -942,12 +1171,16 @@
         "hours": "出发前看当天的活动安排。",
         "tickets": "按选定活动查询票务。",
         "duration": "30–60 分钟，另计活动时长",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle Ollantay entre avenida Manco Kapac y calle 27 de Agosto」为到达参照。",
         "route": [
           "从门票或节目表上确认入口。",
-          "出发前从活动表选一场展览或演出，到现场看看旧厂房怎样改作文化空间。"
+          "出发前从活动表选一场展览或演出，到现场看看旧厂房怎样改作文化空间。",
+          "站在院子里看四周的旧作业大厅，可读出原来的工业布局如何支撑现在的创作与演出。"
         ],
-        "photo": "找一处留得出门口通道的位置拍建筑外观。"
+        "photo": "站在院子里看四周的旧作业大厅，可读出原来的工业布局如何支撑现在的创作与演出。",
+        "highlight": "艺术中心利用旧市立屠宰场改建。",
+        "advice": "从门票或节目表上确认入口。",
+        "management": "这里由 mARTadero 艺术项目团队 管理。"
       },
       "qu": {
         "title": "mARTadero kawsay wasi",
@@ -956,14 +1189,19 @@
         "hours": "Manaraq rispa rikuchiykunapa pachanta qhaway.",
         "tickets": "Akllasqayki rikuchiypa chaninta tapuy.",
         "duration": "30–60 chinin, rikuchiywan aswan",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle Ollantay entre avenida Manco Kapac y calle 27 de Agosto» kitita maskay.",
         "route": [
           "Yaykuna punkuta qillqapi qhaway.",
-          "Manaraq rispa huk rikuchiyta akllay. Chayaspa ñawpa wasikuna kunan imayna llamk’achisqata qhaway."
+          "Manaraq rispa huk rikuchiyta akllay. Chayaspa ñawpa wasikuna kunan imayna llamk’achisqata qhaway.",
+          "Patiomanta ñawpa hatun wasikunata qhaway, kunan runakuna chaypi huñunakunku."
         ],
-        "photo": "Punkuta kacharispa wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Patiomanta ñawpa hatun wasikunata qhaway, kunan runakuna chaypi huñunakunku.",
+        "highlight": "Ñawpa uywa wañuchina wasipi kunan arte llamk’ay tiyan.",
+        "advice": "Yaykuna punkuta qillqapi qhaway.",
+        "management": "Kay kitita Proyecto mARTadero kamachin."
       }
-    }
+    },
+    "managementSource": "https://martadero.org/"
   },
   {
     "slug": "plaza-colon",
@@ -983,12 +1221,16 @@
         "hours": "Paseo exterior durante el día",
         "tickets": "Acceso libre al espacio público",
         "duration": "20–40 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Plaza Colón, avenida José Ballivián» como referencia para el tramo final. Puedes seguir a pie entre la plaza Colón y el paseo de El Prado.",
         "route": [
           "Empieza por el borde de la plaza o calle para orientar el paseo.",
-          "Cruza la plaza por los senderos y continúa hacia El Prado si quieres prolongar el paseo por el eje arbolado."
+          "Cruza la plaza por los senderos y continúa hacia El Prado si quieres prolongar el paseo por el eje arbolado.",
+          "Colócate de forma que la fuente quede delante y el Hospicio al fondo."
         ],
-        "photo": "Enmarca los edificios desde el espacio peatonal de enfrente."
+        "photo": "Colócate de forma que la fuente quede delante y el Hospicio al fondo.",
+        "highlight": "La plaza marca la transición entre el casco histórico y el paseo de El Prado.",
+        "advice": "Empieza por el borde de la plaza o calle para orientar el paseo.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Colón Square",
@@ -997,12 +1239,16 @@
         "hours": "Outdoor walk during daylight",
         "tickets": "Free access to the public space",
         "duration": "20–40 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Plaza Colón, avenida José Ballivián” as your waypoint for the final stretch. Plaza Colón and El Prado are linked on foot.",
         "route": [
           "Start at the edge of the square or street to get your bearings.",
-          "Cross the square on its paths and continue along El Prado if you want to extend the walk under the trees."
+          "Cross the square on its paths and continue along El Prado if you want to extend the walk under the trees.",
+          "Stand where the fountain is in front of you and the Hospicio forms the backdrop."
         ],
-        "photo": "Frame the buildings from the pedestrian space opposite."
+        "photo": "Stand where the fountain is in front of you and the Hospicio forms the backdrop.",
+        "highlight": "The square links the old town with El Prado.",
+        "advice": "Start at the edge of the square or street to get your bearings.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "哥伦布广场",
@@ -1011,12 +1257,16 @@
         "hours": "白天适合步行",
         "tickets": "公共空间免费通行",
         "duration": "20–40 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Plaza Colón, avenida José Ballivián」为到达参照。 哥伦布广场与普拉多大道可步行串联。",
         "route": [
           "先从广场或街道边缘辨认方向。",
-          "沿广场步道穿过去，还想多走一段，可以接上有树荫的普拉多大道。"
+          "沿广场步道穿过去，还想多走一段，可以接上有树荫的普拉多大道。",
+          "沿广场边缘找一个喷泉在前、霍斯皮西奥教堂在后的角度。"
         ],
-        "photo": "可从对面的步行空间把建筑一并拍进去。"
+        "photo": "沿广场边缘找一个喷泉在前、霍斯皮西奥教堂在后的角度。",
+        "highlight": "哥伦布广场连接老城与普拉多大道。",
+        "advice": "先从广场或街道边缘辨认方向。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Colón pampa",
@@ -1025,14 +1275,19 @@
         "hours": "P’unchawpi hawa ñanta puriy",
         "tickets": "Llaqtapa pampanman qullqimanta yaykuy",
         "duration": "20–40 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Plaza Colón, avenida José Ballivián» kitita maskay. Colón pampamanta El Pradoman chakinwan riy.",
         "route": [
           "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
-          "Pampapa ñankunanta puriy. Aswan purinaykipaq El Prado sach’ayuq ñanta katiy."
+          "Pampapa ñankunanta puriy. Aswan purinaykipaq El Prado sach’ayuq ñanta katiy.",
+          "Pukyuta ñawpaqpi, Hospiciota qhipapi churaspa rikch’ata hurquy."
         ],
-        "photo": "Chimpa purina kitimanta wasikunapa rikch’anta hurquy."
+        "photo": "Pukyuta ñawpaqpi, Hospiciota qhipapi churaspa rikch’ata hurquy.",
+        "highlight": "Kay pampa ñawpa llaqtata El Pradowan tinkichin.",
+        "advice": "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/noticias/gamc-inicia-la-intervencion-integral-fisica-y-estetica-"
   },
   {
     "slug": "el-prado",
@@ -1052,12 +1307,16 @@
         "hours": "Paseo exterior durante el día",
         "tickets": "Acceso libre al espacio público",
         "duration": "20–40 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Avenida José Ballivián» como referencia para el tramo final. Puedes seguir a pie entre la plaza Colón y el paseo de El Prado.",
         "route": [
           "Empieza por el borde de la plaza o calle para orientar el paseo.",
-          "Empieza en el extremo de Plaza Colón y sigue el eje de la avenida; usa los cruces señalizados para alternar las aceras."
+          "Empieza en el extremo de Plaza Colón y sigue el eje de la avenida; usa los cruces señalizados para alternar las aceras.",
+          "Desde un cruce señalizado, mira cómo la alineación de árboles prolonga la perspectiva hacia el norte."
         ],
-        "photo": "Enmarca los edificios desde el espacio peatonal de enfrente."
+        "photo": "Desde un cruce señalizado, mira cómo la alineación de árboles prolonga la perspectiva hacia el norte.",
+        "highlight": "El paseo sigue el eje de la avenida José Ballivián.",
+        "advice": "Empieza por el borde de la plaza o calle para orientar el paseo.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "El Prado Promenade",
@@ -1066,12 +1325,16 @@
         "hours": "Outdoor walk during daylight",
         "tickets": "Free access to the public space",
         "duration": "20–40 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Avenida José Ballivián” as your waypoint for the final stretch. Plaza Colón and El Prado are linked on foot.",
         "route": [
           "Start at the edge of the square or street to get your bearings.",
-          "Start by Plaza Colón and follow the avenue, using marked crossings to switch sides."
+          "Start by Plaza Colón and follow the avenue, using marked crossings to switch sides.",
+          "At a marked crossing, look at how the line of trees draws the view northward."
         ],
-        "photo": "Frame the buildings from the pedestrian space opposite."
+        "photo": "At a marked crossing, look at how the line of trees draws the view northward.",
+        "highlight": "The promenade follows Avenida José Ballivián.",
+        "advice": "Start at the edge of the square or street to get your bearings.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "普拉多大道",
@@ -1080,12 +1343,16 @@
         "hours": "白天适合步行",
         "tickets": "公共空间免费通行",
         "duration": "20–40 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Avenida José Ballivián」为到达参照。 哥伦布广场与普拉多大道可步行串联。",
         "route": [
           "先从广场或街道边缘辨认方向。",
-          "从哥伦布广场一端出发，顺着大道散步，经标示清楚的路口换到对面。"
+          "从哥伦布广场一端出发，顺着大道散步，经标示清楚的路口换到对面。",
+          "从有标识的路口向北望，成排树木把街景的纵深拉得很清楚。"
         ],
-        "photo": "可从对面的步行空间把建筑一并拍进去。"
+        "photo": "从有标识的路口向北望，成排树木把街景的纵深拉得很清楚。",
+        "highlight": "普拉多大道沿何塞·巴利维安大道展开。",
+        "advice": "先从广场或街道边缘辨认方向。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "El Prado purina ñan",
@@ -1094,14 +1361,19 @@
         "hours": "P’unchawpi hawa ñanta puriy",
         "tickets": "Llaqtapa pampanman qullqimanta yaykuy",
         "duration": "20–40 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Avenida José Ballivián» kitita maskay. Colón pampamanta El Pradoman chakinwan riy.",
         "route": [
           "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
-          "Colón pampamanta qallariy, hatun kallinta katiy, chimpana señalyuqkunapi chimpay."
+          "Colón pampamanta qallariy, hatun kallinta katiy, chimpana señalyuqkunapi chimpay.",
+          "Señalyuq chimparamanta sach’a sinriku imayna wichayman rinqa qhaway."
         ],
-        "photo": "Chimpa purina kitimanta wasikunapa rikch’anta hurquy."
+        "photo": "Señalyuq chimparamanta sach’a sinriku imayna wichayman rinqa qhaway.",
+        "highlight": "El Pradoqa José Ballivián kallinta purin.",
+        "advice": "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/noticias/gamc-inicia-la-intervencion-integral-fisica-y-estetica-"
   },
   {
     "slug": "parque-de-la-familia",
@@ -1121,12 +1393,16 @@
         "hours": "Revisa la cartelera o programación antes de salir.",
         "tickets": "Comprueba la entrada correspondiente al evento elegido.",
         "duration": "30–60 min, más la actividad",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Avenida Costanera, junto al río Rocha» como referencia para el tramo final.",
         "route": [
           "Confirma la puerta de acceso en tu entrada o en la programación.",
-          "Busca el acceso en Costanera y consulta el turno de las fuentes antes de elegir hora de llegada."
+          "Busca el acceso en Costanera y consulta el turno de las fuentes antes de elegir hora de llegada.",
+          "Desde un punto lateral puedes encuadrar varias filas de chorros sin bloquear el paso."
         ],
-        "photo": "Fotografía la fachada desde un punto donde quede libre la entrada."
+        "photo": "Desde un punto lateral puedes encuadrar varias filas de chorros sin bloquear el paso.",
+        "highlight": "Las fuentes danzantes organizan la visita al parque de la ribera del Rocha.",
+        "advice": "Confirma la puerta de acceso en tu entrada o en la programación.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Family Park",
@@ -1135,12 +1411,16 @@
         "hours": "Check the current programme before leaving.",
         "tickets": "Check admission for the specific event you choose.",
         "duration": "30–60 min, plus the event",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Avenida Costanera, junto al río Rocha” as your waypoint for the final stretch.",
         "route": [
           "Check your ticket or the programme for the correct entrance.",
-          "Find the entrance on Costanera and check the fountain programme before choosing an arrival time."
+          "Find the entrance on Costanera and check the fountain programme before choosing an arrival time.",
+          "From the side, frame several rows of jets while leaving the path clear."
         ],
-        "photo": "Photograph the façade from a point that keeps the entrance clear."
+        "photo": "From the side, frame several rows of jets while leaving the path clear.",
+        "highlight": "The dancing fountains are the main draw at this Rocha riverfront park.",
+        "advice": "Check your ticket or the programme for the correct entrance.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "家庭公园",
@@ -1149,12 +1429,16 @@
         "hours": "出发前看当天的活动安排。",
         "tickets": "按选定活动查询票务。",
         "duration": "30–60 分钟，另计活动时长",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Avenida Costanera, junto al río Rocha」为到达参照。",
         "route": [
           "从门票或节目表上确认入口。",
-          "从滨河大道找入口，先看喷泉场次，再安排到达时间。"
+          "从滨河大道找入口，先看喷泉场次，再安排到达时间。",
+          "从侧边留出通道的位置取景，镜头可同时收入几排水柱。"
         ],
-        "photo": "找一处留得出门口通道的位置拍建筑外观。"
+        "photo": "从侧边留出通道的位置取景，镜头可同时收入几排水柱。",
+        "highlight": "罗查河岸的这座公园以音乐喷泉为主要看点。",
+        "advice": "从门票或节目表上确认入口。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Ayllupa parque",
@@ -1163,21 +1447,26 @@
         "hours": "Manaraq rispa rikuchiykunapa pachanta qhaway.",
         "tickets": "Akllasqayki rikuchiypa chaninta tapuy.",
         "duration": "30–60 chinin, rikuchiywan aswan",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Avenida Costanera, junto al río Rocha» kitita maskay.",
         "route": [
           "Yaykuna punkuta qillqapi qhaway.",
-          "Costanera kallipi punkuta maskay, yaku pukyukuna hayk’aq llamk’asqanta tapuy."
+          "Costanera kallipi punkuta maskay, yaku pukyukuna hayk’aq llamk’asqanta tapuy.",
+          "Waqtamanta achka yakuta rikch’ata hurquy, ñanta kachariy."
         ],
-        "photo": "Punkuta kacharispa wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Waqtamanta achka yakuta rikch’ata hurquy, ñanta kachariy.",
+        "highlight": "Rocha mayupa patanpi tusuq pukyukuna hatun rikuna kanku.",
+        "advice": "Yaykuna punkuta qillqapi qhaway.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "estadio-felix-capriles",
     "name": "Estadio Félix Capriles",
     "area": "Cochabamba",
     "address": "Avenida Libertador Bolívar",
-    "operator": "",
+    "operator": "Servicio Departamental del Deporte de Cochabamba (SEDEDE)",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
     "photo": "/nearby/estadio-felix-capriles.jpg",
@@ -1190,12 +1479,16 @@
         "hours": "Revisa la cartelera o programación antes de salir.",
         "tickets": "Comprueba la entrada correspondiente al evento elegido.",
         "duration": "30–60 min, más la actividad",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Avenida Libertador Bolívar» como referencia para el tramo final.",
         "route": [
           "Confirma la puerta de acceso en tu entrada o en la programación.",
-          "Comprueba el partido y la tribuna antes de salir. Si vas solo a ver el exterior, acércate por Libertador Bolívar."
+          "Comprueba el partido y la tribuna antes de salir. Si vas solo a ver el exterior, acércate por Libertador Bolívar.",
+          "En un día de partido, las entradas rotuladas y el flujo de cada tribuna explican la organización del recinto."
         ],
-        "photo": "Fotografía la fachada desde un punto donde quede libre la entrada."
+        "photo": "En un día de partido, las entradas rotuladas y el flujo de cada tribuna explican la organización del recinto.",
+        "highlight": "El estadio es un punto de encuentro del fútbol cochabambino.",
+        "advice": "Confirma la puerta de acceso en tu entrada o en la programación.",
+        "management": "La gestión del lugar está a cargo de Servicio Departamental del Deporte de Cochabamba (SEDEDE)."
       },
       "en": {
         "title": "Félix Capriles Stadium",
@@ -1204,12 +1497,16 @@
         "hours": "Check the current programme before leaving.",
         "tickets": "Check admission for the specific event you choose.",
         "duration": "30–60 min, plus the event",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Avenida Libertador Bolívar” as your waypoint for the final stretch.",
         "route": [
           "Check your ticket or the programme for the correct entrance.",
-          "Check the fixture and your stand before leaving. For an exterior visit, approach by Libertador Bolívar."
+          "Check the fixture and your stand before leaving. For an exterior visit, approach by Libertador Bolívar.",
+          "On match day, the marked gates and flow to each stand show how the venue is organized."
         ],
-        "photo": "Photograph the façade from a point that keeps the entrance clear."
+        "photo": "On match day, the marked gates and flow to each stand show how the venue is organized.",
+        "highlight": "The stadium is a gathering place for Cochabamba football.",
+        "advice": "Check your ticket or the programme for the correct entrance.",
+        "management": "Servicio Departamental del Deporte de Cochabamba (SEDEDE) manages this site."
       },
       "zh": {
         "title": "费利克斯·卡普里莱斯体育场",
@@ -1218,12 +1515,16 @@
         "hours": "出发前看当天的活动安排。",
         "tickets": "按选定活动查询票务。",
         "duration": "30–60 分钟，另计活动时长",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Avenida Libertador Bolívar」为到达参照。",
         "route": [
           "从门票或节目表上确认入口。",
-          "去看球先确认比赛和看台。如果只看外观，从解放者玻利瓦尔大道接近即可。"
+          "去看球先确认比赛和看台。如果只看外观，从解放者玻利瓦尔大道接近即可。",
+          "比赛日留意各看台的入口标识和人流分向，就能理解球场外围的布局。"
         ],
-        "photo": "找一处留得出门口通道的位置拍建筑外观。"
+        "photo": "比赛日留意各看台的入口标识和人流分向，就能理解球场外围的布局。",
+        "highlight": "体育场是科恰班巴球迷的聚集地。",
+        "advice": "从门票或节目表上确认入口。",
+        "management": "这里由 科恰班巴省体育服务局（SEDEDE） 管理。"
       },
       "qu": {
         "title": "Félix Capriles pukllana wasi",
@@ -1232,21 +1533,26 @@
         "hours": "Manaraq rispa rikuchiykunapa pachanta qhaway.",
         "tickets": "Akllasqayki rikuchiypa chaninta tapuy.",
         "duration": "30–60 chinin, rikuchiywan aswan",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Avenida Libertador Bolívar» kitita maskay.",
         "route": [
           "Yaykuna punkuta qillqapi qhaway.",
-          "Manaraq rispa pukllayta, tiyay kitiykitapas yachay. Hawa wasita qhawanaykipaq Libertador Bolívar kallinta riy."
+          "Manaraq rispa pukllayta, tiyay kitiykitapas yachay. Hawa wasita qhawanaykipaq Libertador Bolívar kallinta riy.",
+          "Pukllay p’unchawpi sapa tiyaypa punkunwan puriq runakunata qhaway."
         ],
-        "photo": "Punkuta kacharispa wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Pukllay p’unchawpi sapa tiyaypa punkunwan puriq runakunata qhaway.",
+        "highlight": "Kay wasi Quchapampa futbolpa tinkuna kitinmi.",
+        "advice": "Yaykuna punkuta qillqapi qhaway.",
+        "management": "Kay kitita Servicio Departamental del Deporte de Cochabamba (SEDEDE) kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.lostiempos.com/deportes/futbol/20180304/cochabamba-solo-tres-estadios-reciben-partidos-oficiales-liga"
   },
   {
     "slug": "santo-domingo",
     "name": "Templo de Santo Domingo",
     "area": "Cochabamba",
     "address": "Calle Ayacucho y Santiváñez",
-    "operator": "",
+    "operator": "Parroquia Santo Domingo",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
     "photo": "/nearby/santo-domingo.jpg",
@@ -1259,12 +1565,16 @@
         "hours": "Exterior durante el día. Consulta el acceso al templo antes de entrar.",
         "tickets": "Pregunta en el acceso por recorridos especiales.",
         "duration": "20–35 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle Ayacucho y Santiváñez» como referencia para el tramo final.",
         "route": [
           "Deja libre la entrada durante los oficios.",
-          "Ponte al otro lado de la calle para abarcar la portada y acércate después para observar la talla de la piedra."
+          "Ponte al otro lado de la calle para abarcar la portada y acércate después para observar la talla de la piedra.",
+          "Mira primero la portada completa y después acércate para distinguir el relieve de la piedra."
         ],
-        "photo": "Fotografía la fachada desde el lado opuesto, sin bloquear la puerta."
+        "photo": "Mira primero la portada completa y después acércate para distinguir el relieve de la piedra.",
+        "highlight": "El templo conserva el recuerdo del antiguo convento dominico.",
+        "advice": "Deja libre la entrada durante los oficios.",
+        "management": "Parroquia Santo Domingo atiende el culto. Consulta en la entrada el acceso para visitas."
       },
       "en": {
         "title": "Santo Domingo Church",
@@ -1273,12 +1583,16 @@
         "hours": "See the exterior in daylight and check church access at the entrance.",
         "tickets": "Ask at the entrance about special tours.",
         "duration": "20–35 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle Ayacucho y Santiváñez” as your waypoint for the final stretch.",
         "route": [
           "Keep the entrance clear during services.",
-          "Start across the street to see the whole façade, then move closer to examine the stone carving."
+          "Start across the street to see the whole façade, then move closer to examine the stone carving.",
+          "Take in the whole façade first, then move closer to see the relief carving in the stone."
         ],
-        "photo": "Photograph the façade from across the street, clear of the doorway."
+        "photo": "Take in the whole façade first, then move closer to see the relief carving in the stone.",
+        "highlight": "The church recalls the former Dominican convent.",
+        "advice": "Keep the entrance clear during services.",
+        "management": "Parroquia Santo Domingo serves the congregation. Ask at the entrance about visitor access."
       },
       "zh": {
         "title": "圣多明戈教堂",
@@ -1287,12 +1601,16 @@
         "hours": "白天可看外观，入内时间看教堂入口的安排。",
         "tickets": "特别导览可在入口询问。",
         "duration": "20–35 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle Ayacucho y Santiváñez」为到达参照。",
         "route": [
           "礼拜时留出门口通道。",
-          "先在街对面看完整门面，再走近观察石雕细节。"
+          "先在街对面看完整门面，再走近观察石雕细节。",
+          "先在街对面看完整门面，再走近看石材上的浮雕层次。"
         ],
-        "photo": "在街对面拍立面，留出门前的进出空间。"
+        "photo": "先在街对面看完整门面，再走近看石材上的浮雕层次。",
+        "highlight": "教堂延续了旧多明我会修院的历史。",
+        "advice": "礼拜时留出门口通道。",
+        "management": "圣多明戈堂区 负责堂内礼拜事务，游客可在入口询问参观安排。"
       },
       "qu": {
         "title": "Santo Domingo iglesia",
@@ -1301,21 +1619,26 @@
         "hours": "P’unchawpi hawanta qhaway. Yaykuymanta punkupi tapuy.",
         "tickets": "Sapaq puriykunamanta punkupi tapuy.",
         "duration": "20–35 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle Ayacucho y Santiváñez» kitita maskay.",
         "route": [
           "Misa kachkaptin punkuta kachariy.",
-          "Huk chimpamanta tukuy punkuta qhaway, chaymanta qayllaykuspa rumi ruwayta qhaway."
+          "Huk chimpamanta tukuy punkuta qhaway, chaymanta qayllaykuspa rumi ruwayta qhaway.",
+          "Chimpa kallimanta tukuy punkuta qhaway, chaymanta rumi ruwayta qayllamanta rikuy."
         ],
-        "photo": "Kallipa chimpanmanta wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Chimpa kallimanta tukuy punkuta qhaway, chaymanta rumi ruwayta qayllamanta rikuy.",
+        "highlight": "Iglesiaqa ñawpa dominico kunbintuta yuyarichin.",
+        "advice": "Misa kachkaptin punkuta kachariy.",
+        "management": "Parroquia Santo Domingo misata apakun. Watukuypaq punkupi yaykuyta tapuy."
       }
-    }
+    },
+    "managementSource": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailSession.htm?archivoId=50331&eventDescendiente=descendienteDetail&id=598560"
   },
   {
     "slug": "san-francisco",
     "name": "Iglesia de San Francisco",
     "area": "Cochabamba",
     "address": "Calle 25 de Mayo y Bolívar",
-    "operator": "",
+    "operator": "Centro Franciscano de Cochabamba",
     "sourceName": "Templo de San Francisco",
     "source": "https://es.wikipedia.org/wiki/Templo_de_San_Francisco_(Cochabamba)",
     "photo": "/nearby/san-francisco.jpg",
@@ -1328,12 +1651,16 @@
         "hours": "Exterior durante el día. Consulta el acceso al templo antes de entrar.",
         "tickets": "Pregunta en el acceso por recorridos especiales.",
         "duration": "20–35 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle 25 de Mayo y Bolívar» como referencia para el tramo final.",
         "route": [
           "Deja libre la entrada durante los oficios.",
-          "Camina desde la plaza por el casco antiguo y detente ante el acceso para comprobar si se celebra un oficio."
+          "Camina desde la plaza por el casco antiguo y detente ante el acceso para comprobar si se celebra un oficio.",
+          "Desde una esquina próxima, busca una vista oblicua que reúna las torres y la entrada."
         ],
-        "photo": "Fotografía la fachada desde el lado opuesto, sin bloquear la puerta."
+        "photo": "Desde una esquina próxima, busca una vista oblicua que reúna las torres y la entrada.",
+        "highlight": "El templo forma parte del patrimonio religioso del casco histórico.",
+        "advice": "Deja libre la entrada durante los oficios.",
+        "management": "El Centro Franciscano de Cochabamba celebra actividades y oficios en este templo. Consulta allí las horas de visita."
       },
       "en": {
         "title": "San Francisco Church",
@@ -1342,12 +1669,16 @@
         "hours": "See the exterior in daylight and check church access at the entrance.",
         "tickets": "Ask at the entrance about special tours.",
         "duration": "20–35 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle 25 de Mayo y Bolívar” as your waypoint for the final stretch.",
         "route": [
           "Keep the entrance clear during services.",
-          "Walk from the main square through the old town and pause at the entrance to see whether a service is in progress."
+          "Walk from the main square through the old town and pause at the entrance to see whether a service is in progress.",
+          "From a nearby corner, use an oblique angle to frame the towers and entrance together."
         ],
-        "photo": "Photograph the façade from across the street, clear of the doorway."
+        "photo": "From a nearby corner, use an oblique angle to frame the towers and entrance together.",
+        "highlight": "The church is part of the old town’s religious heritage.",
+        "advice": "Keep the entrance clear during services.",
+        "management": "The Cochabamba Franciscan Centre holds services and activities at this church. Ask the centre about visiting times."
       },
       "zh": {
         "title": "圣方济各教堂",
@@ -1356,12 +1687,16 @@
         "hours": "白天可看外观，入内时间看教堂入口的安排。",
         "tickets": "特别导览可在入口询问。",
         "duration": "20–35 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle 25 de Mayo y Bolívar」为到达参照。",
         "route": [
           "礼拜时留出门口通道。",
-          "从主广场步行穿过老城，到入口先看看是否正在举行礼拜。"
+          "从主广场步行穿过老城，到入口先看看是否正在举行礼拜。",
+          "从附近街角斜拍，可把钟楼与正门一起纳入画面。"
         ],
-        "photo": "在街对面拍立面，留出门前的进出空间。"
+        "photo": "从附近街角斜拍，可把钟楼与正门一起纳入画面。",
+        "highlight": "这是老城的方济各会教堂。",
+        "advice": "礼拜时留出门口通道。",
+        "management": "科恰班巴方济各会中心在这里举行礼拜和活动，参观时间可向中心查询。"
       },
       "qu": {
         "title": "San Francisco iglesia",
@@ -1370,14 +1705,19 @@
         "hours": "P’unchawpi hawanta qhaway. Yaykuymanta punkupi tapuy.",
         "tickets": "Sapaq puriykunamanta punkupi tapuy.",
         "duration": "20–35 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle 25 de Mayo y Bolívar» kitita maskay.",
         "route": [
           "Misa kachkaptin punkuta kachariy.",
-          "Hatun pampamanta ñawpa llaqtanta puriy, punkupi misa kasqanta qhaway."
+          "Hatun pampamanta ñawpa llaqtanta puriy, punkupi misa kasqanta qhaway.",
+          "Qaylla k’uchumanta torreta punkutawan huk rikch’api hurquy."
         ],
-        "photo": "Kallipa chimpanmanta wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Qaylla k’uchumanta torreta punkutawan huk rikch’api hurquy.",
+        "highlight": "Ñawpa llaqtapi franciscano iglesia kachkan.",
+        "advice": "Misa kachkaptin punkuta kachariy.",
+        "management": "Quchapampa Centro Franciscano kay iglesiapi misakunata tantanakuykunata apakun. Watukuna pachamanta chaypi tapuy."
       }
-    }
+    },
+    "managementSource": "https://ceb.bo/2022/03/cochabamba-iglesia-agasajo-a-los-padres-en-situacion-de-calle/"
   },
   {
     "slug": "casa-martin-cardenas",
@@ -1397,12 +1737,16 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Calle Ecuador» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Pregunta por la visita al llegar y busca los objetos que conectan la historia doméstica con el trabajo científico."
+          "Pregunta por la visita al llegar y busca los objetos que conectan la historia doméstica con el trabajo científico.",
+          "Desde la calle, encuadra la fachada de dos plantas y el balcón."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "Desde la calle, encuadra la fachada de dos plantas y el balcón.",
+        "highlight": "La casa convierte una historia personal en una entrada a la botánica boliviana.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Martín Cárdenas House Museum",
@@ -1411,12 +1755,16 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Calle Ecuador” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Ask about visiting at the entrance and look for objects that connect the home to his scientific work."
+          "Ask about visiting at the entrance and look for objects that connect the home to his scientific work.",
+          "From the street, frame the two-storey façade and balcony."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "From the street, frame the two-storey façade and balcony.",
+        "highlight": "The house uses one life story to introduce Bolivian botany.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "马丁·卡德纳斯故居博物馆",
@@ -1425,12 +1773,16 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Calle Ecuador」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "到门口询问参观方式，留意哪些展品把家庭生活和科研工作联系起来。"
+          "到门口询问参观方式，留意哪些展品把家庭生活和科研工作联系起来。",
+          "临街拍照时可把两层立面与阳台一同纳入。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "临街拍照时可把两层立面与阳台一同纳入。",
+        "highlight": "故居从卡德纳斯的个人经历切入，介绍玻利维亚植物研究。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Martín Cárdenaspa wasin",
@@ -1439,21 +1791,26 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Calle Ecuador» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Punkupi watukuymanta tapuy. Wasi kawsayta yachay llamk’aywan tinkichiq imakunata maskay."
+          "Punkupi watukuymanta tapuy. Wasi kawsayta yachay llamk’aywan tinkichiq imakunata maskay.",
+          "Kallimanta iskay pata wasita balkonwantin qhaway."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Kallimanta iskay pata wasita balkonwantin qhaway.",
+        "highlight": "Kay wasi Martín Cárdenaspa kawsayninmanta Bolivia yurakunapa yachayninta riqsichin.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "templo-hospicio",
     "name": "Templo del Hospicio",
     "area": "Cochabamba",
     "address": "Entorno de Plaza Colón",
-    "operator": "",
+    "operator": "Parroquia del Hospicio",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
     "photo": "/nearby/templo-hospicio.jpg",
@@ -1466,12 +1823,16 @@
         "hours": "Exterior durante el día. Consulta el acceso al templo antes de entrar.",
         "tickets": "Pregunta en el acceso por recorridos especiales.",
         "duration": "20–35 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Entorno de Plaza Colón» como referencia para el tramo final. Puedes seguir a pie entre la plaza Colón y el paseo de El Prado.",
         "route": [
           "Deja libre la entrada durante los oficios.",
-          "Desde Plaza Colón, busca la entrada del templo y observa la portada antes de continuar hacia El Prado."
+          "Desde Plaza Colón, busca la entrada del templo y observa la portada antes de continuar hacia El Prado.",
+          "Desde la plaza se percibe cómo sus torres ordenan la silueta de ese lado."
         ],
-        "photo": "Fotografía la fachada desde el lado opuesto, sin bloquear la puerta."
+        "photo": "Desde la plaza se percibe cómo sus torres ordenan la silueta de ese lado.",
+        "highlight": "El Hospicio forma parte del frente histórico de Plaza Colón.",
+        "advice": "Deja libre la entrada durante los oficios.",
+        "management": "El templo es sede de la Parroquia del Hospicio. Los horarios de visita se consultan en el acceso parroquial."
       },
       "en": {
         "title": "Hospicio Church",
@@ -1480,12 +1841,16 @@
         "hours": "See the exterior in daylight and check church access at the entrance.",
         "tickets": "Ask at the entrance about special tours.",
         "duration": "20–35 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Entorno de Plaza Colón” as your waypoint for the final stretch. Plaza Colón and El Prado are linked on foot.",
         "route": [
           "Keep the entrance clear during services.",
-          "From Plaza Colón, find the church entrance and look at the façade before heading on to El Prado."
+          "From Plaza Colón, find the church entrance and look at the façade before heading on to El Prado.",
+          "From the square, its towers define the skyline on that side."
         ],
-        "photo": "Photograph the façade from across the street, clear of the doorway."
+        "photo": "From the square, its towers define the skyline on that side.",
+        "highlight": "The Hospicio forms part of the historic frontage of Plaza Colón.",
+        "advice": "Keep the entrance clear during services.",
+        "management": "The church is home to the Hospicio parish. Ask at the parish entrance about visiting times."
       },
       "zh": {
         "title": "霍斯皮西奥教堂",
@@ -1494,12 +1859,16 @@
         "hours": "白天可看外观，入内时间看教堂入口的安排。",
         "tickets": "特别导览可在入口询问。",
         "duration": "20–35 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Entorno de Plaza Colón」为到达参照。 哥伦布广场与普拉多大道可步行串联。",
         "route": [
           "礼拜时留出门口通道。",
-          "从哥伦布广场找教堂入口，看完门面可以接着往普拉多大道走。"
+          "从哥伦布广场找教堂入口，看完门面可以接着往普拉多大道走。",
+          "站在广场里，看双塔如何从一带建筑轮廓中突出来。"
         ],
-        "photo": "在街对面拍立面，留出门前的进出空间。"
+        "photo": "站在广场里，看双塔如何从一带建筑轮廓中突出来。",
+        "highlight": "霍斯皮西奥教堂构成哥伦布广场历史立面的一部分。",
+        "advice": "礼拜时留出门口通道。",
+        "management": "这里是霍斯皮西奥堂区的教堂，开放时段可在堂区入口查询。"
       },
       "qu": {
         "title": "Hospicio iglesia",
@@ -1508,14 +1877,19 @@
         "hours": "P’unchawpi hawanta qhaway. Yaykuymanta punkupi tapuy.",
         "tickets": "Sapaq puriykunamanta punkupi tapuy.",
         "duration": "20–35 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Entorno de Plaza Colón» kitita maskay. Colón pampamanta El Pradoman chakinwan riy.",
         "route": [
           "Misa kachkaptin punkuta kachariy.",
-          "Colón pampamanta iglesiapa punkunta maskay, ñawpaqta qhaway, chaymanta El Pradoman riy."
+          "Colón pampamanta iglesiapa punkunta maskay, ñawpaqta qhaway, chaymanta El Pradoman riy.",
+          "Pampamanta iskay torrekuna hawa wasikunata imayna llaqtapi riqsichisqanta qhaway."
         ],
-        "photo": "Kallipa chimpanmanta wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Pampamanta iskay torrekuna hawa wasikunata imayna llaqtapi riqsichisqanta qhaway.",
+        "highlight": "Hospicio iglesia Colón pampapa ñawpa wasinkunamanta hukninmi.",
+        "advice": "Misa kachkaptin punkuta kachariy.",
+        "management": "Kay iglesia Hospicio parruqiapa wasinmi. Punkupi watukuna pachata tapuy."
       }
-    }
+    },
+    "managementSource": "https://cba.ucb.edu.bo/wp-content/uploads/2019/12/ANUARIO-N%C2%B0-26.pdf#page=10"
   },
   {
     "slug": "parque-lincoln",
@@ -1535,12 +1909,16 @@
         "hours": "Organiza el paseo con luz de día y revisa el acceso elegido.",
         "tickets": "Consulta en la entrada los servicios o actividades de pago.",
         "duration": "30–60 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Zona Cala Cala» como referencia para el tramo final.",
         "route": [
           "Sigue el camino habilitado más cercano a tu acceso.",
-          "Da una vuelta por el sendero y elige un sitio a la sombra para descansar antes de continuar por Cala Cala."
+          "Da una vuelta por el sendero y elige un sitio a la sombra para descansar antes de continuar por Cala Cala.",
+          "Desde un borde del sendero, usa las copas de los árboles para enmarcar la perspectiva del paseo."
         ],
-        "photo": "Busca un encuadre amplio desde el sendero en vez de salir de él."
+        "photo": "Desde un borde del sendero, usa las copas de los árboles para enmarcar la perspectiva del paseo.",
+        "highlight": "El parque presenta una pausa verde en Cala Cala.",
+        "advice": "Sigue el camino habilitado más cercano a tu acceso.",
+        "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba."
       },
       "en": {
         "title": "Lincoln Park",
@@ -1549,12 +1927,16 @@
         "hours": "Plan a daylight visit and check your chosen access point.",
         "tickets": "Ask at the entrance about any paid services or activities.",
         "duration": "30–60 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Zona Cala Cala” as your waypoint for the final stretch.",
         "route": [
           "Stay on the marked path nearest the point where you arrived.",
-          "Follow the park path and pick a shady spot for a rest before carrying on through Cala Cala."
+          "Follow the park path and pick a shady spot for a rest before carrying on through Cala Cala.",
+          "From the edge of a path, use the tree canopy to frame the view along the walk."
         ],
-        "photo": "Use a wide angle from the path and keep to the trail."
+        "photo": "From the edge of a path, use the tree canopy to frame the view along the walk.",
+        "highlight": "The park is a green pause in Cala Cala.",
+        "advice": "Stay on the marked path nearest the point where you arrived.",
+        "management": "Gobierno Autónomo Municipal de Cochabamba manages this site."
       },
       "zh": {
         "title": "林肯公园",
@@ -1563,12 +1945,16 @@
         "hours": "把散步安排在白天，出发前看好入口。",
         "tickets": "收费活动和服务可在入口询问。",
         "duration": "30–60 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Zona Cala Cala」为到达参照。",
         "route": [
           "从入口附近开放的步道开始。",
-          "沿园路走一圈，在树荫下歇一会儿，再继续逛卡拉卡拉。"
+          "沿园路走一圈，在树荫下歇一会儿，再继续逛卡拉卡拉。",
+          "从步道边缘朝前拍，让树冠自然框住散步路线。"
         ],
-        "photo": "在现有步道上找宽阔的取景角度。"
+        "photo": "从步道边缘朝前拍，让树冠自然框住散步路线。",
+        "highlight": "林肯公园给卡拉卡拉街区留出一处绿荫。",
+        "advice": "从入口附近开放的步道开始。",
+        "management": "这里由 科恰班巴市政府 管理。"
       },
       "qu": {
         "title": "Lincoln parque",
@@ -1577,21 +1963,26 @@
         "hours": "P’unchawpi riy, yaykuna kitita ñawpaqta maskay.",
         "tickets": "Pukllaykunapa chaninta punkupi tapuy.",
         "duration": "30–60 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Zona Cala Cala» kitita maskay.",
         "route": [
           "Yaykunaykipa qayllanpi ñanta katiy.",
-          "Parquepa ñanninta muyuy, llanthupi samay, chaymanta Cala Calata puriy."
+          "Parquepa ñanninta muyuy, llanthupi samay, chaymanta Cala Calata puriy.",
+          "Ñanpa manyanmanta sach’a raphrakunawan purina ñanta muyurichiy."
         ],
-        "photo": "Purina ñanmanta hatun rikch’ata hurquy."
+        "photo": "Ñanpa manyanmanta sach’a raphrakunawan purina ñanta muyurichiy.",
+        "highlight": "Lincoln parque Cala Calapi qumir samana kiti.",
+        "advice": "Yaykunaykipa qayllanpi ñanta katiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura"
   },
   {
     "slug": "santa-ana-cala-cala",
     "name": "Iglesia de Santa Ana de Cala Cala",
     "area": "Cochabamba",
     "address": "Cala Cala",
-    "operator": "",
+    "operator": "Parroquia Santa Ana de Cala Cala",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
     "photo": "/nearby/santa-ana-cala-cala.jpg",
@@ -1604,12 +1995,16 @@
         "hours": "Exterior durante el día. Consulta el acceso al templo antes de entrar.",
         "tickets": "Pregunta en el acceso por recorridos especiales.",
         "duration": "20–35 min",
-        "travel": "Para el último tramo, usa la calle de acceso de la ficha como referencia.",
+        "travel": "Usa «Cala Cala» como referencia para el tramo final.",
         "route": [
           "Deja libre la entrada durante los oficios.",
-          "Para ver la composición de la fachada, retrocede en el espacio público de enfrente; entra solo cuando lo permita el culto."
+          "Para ver la composición de la fachada, retrocede en el espacio público de enfrente; entra solo cuando lo permita el culto.",
+          "Retrocede hasta el espacio público de enfrente para ver la torre en relación con la entrada."
         ],
-        "photo": "Fotografía la fachada desde el lado opuesto, sin bloquear la puerta."
+        "photo": "Retrocede hasta el espacio público de enfrente para ver la torre en relación con la entrada.",
+        "highlight": "La parroquia da un punto de referencia al barrio de Cala Cala.",
+        "advice": "Deja libre la entrada durante los oficios.",
+        "management": "Parroquia Santa Ana de Cala Cala atiende el culto. Consulta en la entrada el acceso para visitas."
       },
       "en": {
         "title": "Santa Ana Church, Cala Cala",
@@ -1618,12 +2013,16 @@
         "hours": "See the exterior in daylight and check church access at the entrance.",
         "tickets": "Ask at the entrance about special tours.",
         "duration": "20–35 min",
-        "travel": "For the final stretch, use the street listed in the visitor information table.",
+        "travel": "Use “Cala Cala” as your waypoint for the final stretch.",
         "route": [
           "Keep the entrance clear during services.",
-          "Step back in the public space opposite for the façade. Time any interior visit around services."
+          "Step back in the public space opposite for the façade. Time any interior visit around services.",
+          "Step back into the public space opposite to see how the tower relates to the entrance."
         ],
-        "photo": "Photograph the façade from across the street, clear of the doorway."
+        "photo": "Step back into the public space opposite to see how the tower relates to the entrance.",
+        "highlight": "The parish church is a landmark for Cala Cala.",
+        "advice": "Keep the entrance clear during services.",
+        "management": "Parroquia Santa Ana de Cala Cala serves the congregation. Ask at the entrance about visitor access."
       },
       "zh": {
         "title": "卡拉卡拉圣安娜教堂",
@@ -1632,12 +2031,16 @@
         "hours": "白天可看外观，入内时间看教堂入口的安排。",
         "tickets": "特别导览可在入口询问。",
         "duration": "20–35 分钟",
-        "travel": "最后一段路可以用基础信息表中的街道或入口定位。",
+        "travel": "最后一段以「Cala Cala」为到达参照。",
         "route": [
           "礼拜时留出门口通道。",
-          "在对面的公共空间退远一点看立面，入内参观要避开礼拜。"
+          "在对面的公共空间退远一点看立面，入内参观要避开礼拜。",
+          "退到对面公共空间看钟楼与入口的关系，比贴着门口看更完整。"
         ],
-        "photo": "在街对面拍立面，留出门前的进出空间。"
+        "photo": "退到对面公共空间看钟楼与入口的关系，比贴着门口看更完整。",
+        "highlight": "圣安娜堂是卡拉卡拉街区的宗教地标。",
+        "advice": "礼拜时留出门口通道。",
+        "management": "卡拉卡拉圣安娜堂区 负责堂内礼拜事务，游客可在入口询问参观安排。"
       },
       "qu": {
         "title": "Santa Ana iglesia Cala Calapi",
@@ -1646,21 +2049,26 @@
         "hours": "P’unchawpi hawanta qhaway. Yaykuymanta punkupi tapuy.",
         "tickets": "Sapaq puriykunamanta punkupi tapuy.",
         "duration": "20–35 chinin",
-        "travel": "Qhipa puriypaq qillqapi sutichasqa kallita maskay.",
+        "travel": "Qhipa puriypaq «Cala Cala» kitita maskay.",
         "route": [
           "Misa kachkaptin punkuta kachariy.",
-          "Chimpa pampamanta wasi ñawpaqta qhaway, misa tukusqa kaptin yaykuyta tapuy."
+          "Chimpa pampamanta wasi ñawpaqta qhaway, misa tukusqa kaptin yaykuyta tapuy.",
+          "Chimpa pampaman kutiy, torre punkuwan imayna kasqanta qhaway."
         ],
-        "photo": "Kallipa chimpanmanta wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Chimpa pampaman kutiy, torre punkuwan imayna kasqanta qhaway.",
+        "highlight": "Santa Ana iglesia Cala Calapa riqsina kitinmi.",
+        "advice": "Misa kachkaptin punkuta kachariy.",
+        "management": "Parroquia Santa Ana de Cala Cala misata apakun. Watukuypaq punkupi yaykuyta tapuy."
       }
-    }
+    },
+    "managementSource": "https://oai.e-spacio.uned.es/server/api/core/bitstreams/aee9e0f7-b676-4991-808d-1dcb82f712fc/content#page=114"
   },
   {
     "slug": "san-pedro-sacaba",
     "name": "Templo de San Pedro de Sacaba",
     "area": "Sacaba",
     "address": "Plaza 6 de Agosto, Sacaba",
-    "operator": "",
+    "operator": "Parroquia San Pedro de Sacaba",
     "sourceName": "Viceministerio de Turismo",
     "source": "https://www.turismo.produccion.gob.bo/?page_id=9320",
     "photo": "/nearby/san-pedro-sacaba.jpg",
@@ -1673,12 +2081,16 @@
         "hours": "Exterior durante el día. Consulta el acceso al templo antes de entrar.",
         "tickets": "Pregunta en el acceso por recorridos especiales.",
         "duration": "20–35 min",
-        "travel": "Para esta salida fuera del centro, acuerda el regreso antes de partir.",
+        "travel": "Usa «Plaza 6 de Agosto, Sacaba» como referencia para el tramo final. Para una salida fuera del centro, guarda también la ruta de regreso.",
         "route": [
           "Deja libre la entrada durante los oficios.",
-          "Empieza en la plaza para ver el conjunto y acércate después a la portada del templo."
+          "Empieza en la plaza para ver el conjunto y acércate después a la portada del templo.",
+          "Desde una esquina de la plaza se pueden incluir en una misma vista la iglesia y los caminos de la plaza."
         ],
-        "photo": "Fotografía la fachada desde el lado opuesto, sin bloquear la puerta."
+        "photo": "Desde una esquina de la plaza se pueden incluir en una misma vista la iglesia y los caminos de la plaza.",
+        "highlight": "En el centro de Sacaba, templo y plaza se leen como un conjunto.",
+        "advice": "Deja libre la entrada durante los oficios.",
+        "management": "Parroquia San Pedro de Sacaba atiende el culto. Consulta en la entrada el acceso para visitas."
       },
       "en": {
         "title": "San Pedro Church, Sacaba",
@@ -1687,12 +2099,16 @@
         "hours": "See the exterior in daylight and check church access at the entrance.",
         "tickets": "Ask at the entrance about special tours.",
         "duration": "20–35 min",
-        "travel": "For a trip outside the city center, arrange your return before setting out.",
+        "travel": "Use “Plaza 6 de Agosto, Sacaba” as your waypoint for the final stretch. For this trip out of town, save the return route before leaving.",
         "route": [
           "Keep the entrance clear during services.",
-          "Start in the square for the overall view, then approach the church entrance."
+          "Start in the square for the overall view, then approach the church entrance.",
+          "From a corner of the square, frame both the church and the square’s paths."
         ],
-        "photo": "Photograph the façade from across the street, clear of the doorway."
+        "photo": "From a corner of the square, frame both the church and the square’s paths.",
+        "highlight": "In central Sacaba, the church and the square read as one ensemble.",
+        "advice": "Keep the entrance clear during services.",
+        "management": "Parroquia San Pedro de Sacaba serves the congregation. Ask at the entrance about visitor access."
       },
       "zh": {
         "title": "萨卡瓦圣彼得教堂",
@@ -1701,12 +2117,16 @@
         "hours": "白天可看外观，入内时间看教堂入口的安排。",
         "tickets": "特别导览可在入口询问。",
         "duration": "20–35 分钟",
-        "travel": "去城外游览，先安排好返程再出发。",
+        "travel": "最后一段以「Plaza 6 de Agosto, Sacaba」为到达参照。 从科恰班巴市区出发时，可同时保存返程路线。",
         "route": [
           "礼拜时留出门口通道。",
-          "先在广场看全景，再走近教堂入口。"
+          "先在广场看全景，再走近教堂入口。",
+          "从广场一角取斜线，可同时拍到教堂与广场步道。"
         ],
-        "photo": "在街对面拍立面，留出门前的进出空间。"
+        "photo": "从广场一角取斜线，可同时拍到教堂与广场步道。",
+        "highlight": "在萨卡瓦中心，圣彼得堂和8月6日广场组成一组街景。",
+        "advice": "礼拜时留出门口通道。",
+        "management": "萨卡瓦圣彼得堂区 负责堂内礼拜事务，游客可在入口询问参观安排。"
       },
       "qu": {
         "title": "San Pedro iglesia Sacabapi",
@@ -1715,21 +2135,26 @@
         "hours": "P’unchawpi hawanta qhaway. Yaykuymanta punkupi tapuy.",
         "tickets": "Sapaq puriykunamanta punkupi tapuy.",
         "duration": "20–35 chinin",
-        "travel": "Llaqta hawaman rispa, ñawpaqta kutimunaykita wakichiy.",
+        "travel": "Qhipa puriypaq «Plaza 6 de Agosto, Sacaba» kitita maskay. Llaqta hawaman rispa kutimuna ñanta waqaychay.",
         "route": [
           "Misa kachkaptin punkuta kachariy.",
-          "Hatun pampamanta tukuyta qhaway, chaymanta iglesiapa punkunman qayllaykuy."
+          "Hatun pampamanta tukuyta qhaway, chaymanta iglesiapa punkunman qayllaykuy.",
+          "Pampapa k’uchunmanta iglesiata pampapa ñankunatawan rikch’ata hurquy."
         ],
-        "photo": "Kallipa chimpanmanta wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Pampapa k’uchunmanta iglesiata pampapa ñankunatawan rikch’ata hurquy.",
+        "highlight": "Sacaba chawpinpi iglesia pampawan kuska rikukun.",
+        "advice": "Misa kachkaptin punkuta kachariy.",
+        "management": "Parroquia San Pedro de Sacaba misata apakun. Watukuypaq punkupi yaykuyta tapuy."
       }
-    }
+    },
+    "managementSource": "https://www.figliedellachiesa.org/es/domus-aurea/jovenes-reunidos-por-el-espiritu-santo-en-la-parroquia-san-pedro-de-sacaba.html?category_id=357"
   },
   {
     "slug": "urkupina",
     "name": "Santuario de la Virgen de Urkupiña (Templo San Ildefonso)",
     "area": "Quillacollo",
     "address": "Plaza Bolívar, Quillacollo",
-    "operator": "",
+    "operator": "Parroquia San Ildefonso de Quillacollo",
     "sourceName": "Viceministerio de Turismo",
     "source": "https://www.turismo.produccion.gob.bo/?page_id=9320",
     "photo": "/nearby/urkupina.jpg",
@@ -1742,12 +2167,16 @@
         "hours": "Exterior durante el día. Consulta el acceso al templo antes de entrar.",
         "tickets": "Pregunta en el acceso por recorridos especiales.",
         "duration": "20–35 min",
-        "travel": "Para esta salida fuera del centro, acuerda el regreso antes de partir.",
+        "travel": "Usa «Plaza Bolívar, Quillacollo» como referencia para el tramo final. Para una salida fuera del centro, guarda también la ruta de regreso.",
         "route": [
           "Deja libre la entrada durante los oficios.",
-          "Empieza en Plaza Bolívar y mira la fachada antes de seguir las indicaciones del templo para entrar."
+          "Empieza en Plaza Bolívar y mira la fachada antes de seguir las indicaciones del templo para entrar.",
+          "En Plaza Bolívar busca la portada del templo y observa cómo la plaza recibe el movimiento de peregrinos."
         ],
-        "photo": "Fotografía la fachada desde el lado opuesto, sin bloquear la puerta."
+        "photo": "En Plaza Bolívar busca la portada del templo y observa cómo la plaza recibe el movimiento de peregrinos.",
+        "highlight": "San Ildefonso es el santuario urbano de Urkupiña.",
+        "advice": "Deja libre la entrada durante los oficios.",
+        "management": "Parroquia San Ildefonso de Quillacollo atiende el culto. Consulta en la entrada el acceso para visitas."
       },
       "en": {
         "title": "Virgin of Urkupiña Sanctuary",
@@ -1756,12 +2185,16 @@
         "hours": "See the exterior in daylight and check church access at the entrance.",
         "tickets": "Ask at the entrance about special tours.",
         "duration": "20–35 min",
-        "travel": "For a trip outside the city center, arrange your return before setting out.",
+        "travel": "Use “Plaza Bolívar, Quillacollo” as your waypoint for the final stretch. For this trip out of town, save the return route before leaving.",
         "route": [
           "Keep the entrance clear during services.",
-          "Start in Plaza Bolívar to see the façade, then follow the church’s directions for entering."
+          "Start in Plaza Bolívar to see the façade, then follow the church’s directions for entering.",
+          "Look for the portal from Plaza Bolívar and watch how the square serves the movement of pilgrims."
         ],
-        "photo": "Photograph the façade from across the street, clear of the doorway."
+        "photo": "Look for the portal from Plaza Bolívar and watch how the square serves the movement of pilgrims.",
+        "highlight": "San Ildefonso is Urkupiña’s urban sanctuary.",
+        "advice": "Keep the entrance clear during services.",
+        "management": "Parroquia San Ildefonso de Quillacollo serves the congregation. Ask at the entrance about visitor access."
       },
       "zh": {
         "title": "乌尔库皮尼亚圣母圣殿",
@@ -1770,12 +2203,16 @@
         "hours": "白天可看外观，入内时间看教堂入口的安排。",
         "tickets": "特别导览可在入口询问。",
         "duration": "20–35 分钟",
-        "travel": "去城外游览，先安排好返程再出发。",
+        "travel": "最后一段以「Plaza Bolívar, Quillacollo」为到达参照。 从科恰班巴市区出发时，可同时保存返程路线。",
         "route": [
           "礼拜时留出门口通道。",
-          "从玻利瓦尔广场先看教堂外立面，再按圣殿指引进入。"
+          "从玻利瓦尔广场先看教堂外立面，再按圣殿指引进入。",
+          "从玻利瓦尔广场看教堂正门，也能观察朝圣人流怎样经广场分散。"
         ],
-        "photo": "在街对面拍立面，留出门前的进出空间。"
+        "photo": "从玻利瓦尔广场看教堂正门，也能观察朝圣人流怎样经广场分散。",
+        "highlight": "圣伊尔德丰索堂是乌尔库皮尼亚圣母的城区圣殿。",
+        "advice": "礼拜时留出门口通道。",
+        "management": "基亚科约圣伊尔德丰索堂区 负责堂内礼拜事务，游客可在入口询问参观安排。"
       },
       "qu": {
         "title": "Urkupiña Mamacha iglesia",
@@ -1784,21 +2221,26 @@
         "hours": "P’unchawpi hawanta qhaway. Yaykuymanta punkupi tapuy.",
         "tickets": "Sapaq puriykunamanta punkupi tapuy.",
         "duration": "20–35 chinin",
-        "travel": "Llaqta hawaman rispa, ñawpaqta kutimunaykita wakichiy.",
+        "travel": "Qhipa puriypaq «Plaza Bolívar, Quillacollo» kitita maskay. Llaqta hawaman rispa kutimuna ñanta waqaychay.",
         "route": [
           "Misa kachkaptin punkuta kachariy.",
-          "Bolívar pampamanta wasi ñawpaqta qhaway, chaymanta yaykuna señalkunata katiy."
+          "Bolívar pampamanta wasi ñawpaqta qhaway, chaymanta yaykuna señalkunata katiy.",
+          "Bolívar pampamanta punkuta qhaway, iñiqkuna mayninta purisqankuta qhaway."
         ],
-        "photo": "Kallipa chimpanmanta wasi ñawpaqta rikch’ata hurquy."
+        "photo": "Bolívar pampamanta punkuta qhaway, iñiqkuna mayninta purisqankuta qhaway.",
+        "highlight": "San Ildefonsoqa Urkupiña Mamachapa llaqta iglesianmi.",
+        "advice": "Misa kachkaptin punkuta kachariy.",
+        "management": "Parroquia San Ildefonso de Quillacollo misata apakun. Watukuypaq punkupi yaykuyta tapuy."
       }
-    }
+    },
+    "managementSource": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=647274"
   },
   {
     "slug": "tarata",
     "name": "Centro histórico de Tarata",
     "area": "Tarata",
-    "address": "Plaza principal, Tarata",
-    "operator": "",
+    "address": "Plaza Aroma, centro histórico de Tarata",
+    "operator": "Gobierno Autónomo Municipal de Tarata",
     "sourceName": "Viceministerio de Turismo",
     "source": "https://www.turismo.produccion.gob.bo/?page_id=9320",
     "photo": "/nearby/tarata.jpg",
@@ -1811,12 +2253,16 @@
         "hours": "Paseo exterior durante el día",
         "tickets": "Acceso libre al espacio público",
         "duration": "20–40 min",
-        "travel": "Para esta salida fuera del centro, acuerda el regreso antes de partir.",
+        "travel": "Usa «Plaza Aroma, centro histórico de Tarata» como referencia para el tramo final. Para una salida fuera del centro, guarda también la ruta de regreso.",
         "route": [
           "Empieza por el borde de la plaza o calle para orientar el paseo.",
-          "Toma la plaza principal como punto de partida, recorre una calle lateral y vuelve por otra para buscar balcones y aleros."
+          "Toma la plaza principal como punto de partida, recorre una calle lateral y vuelve por otra para buscar balcones y aleros.",
+          "Desde una esquina de Plaza Aroma, usa una calle lateral para componer una perspectiva de aleros."
         ],
-        "photo": "Enmarca los edificios desde el espacio peatonal de enfrente."
+        "photo": "Desde una esquina de Plaza Aroma, usa una calle lateral para componer una perspectiva de aleros.",
+        "highlight": "Las calles bajas y los balcones de Tarata conservan la escala del núcleo histórico.",
+        "advice": "Empieza por el borde de la plaza o calle para orientar el paseo.",
+        "management": "Para el espacio público y las actividades en la plaza, el contacto es Gobierno Autónomo Municipal de Tarata."
       },
       "en": {
         "title": "Tarata Historic Center",
@@ -1825,12 +2271,16 @@
         "hours": "Outdoor walk during daylight",
         "tickets": "Free access to the public space",
         "duration": "20–40 min",
-        "travel": "For a trip outside the city center, arrange your return before setting out.",
+        "travel": "Use “Plaza Aroma, centro histórico de Tarata” as your waypoint for the final stretch. For this trip out of town, save the return route before leaving.",
         "route": [
           "Start at the edge of the square or street to get your bearings.",
-          "Start in the main square, walk down one side street and return along another to look for balconies and projecting eaves."
+          "Start in the main square, walk down one side street and return along another to look for balconies and projecting eaves.",
+          "From a corner of Plaza Aroma, use a side street for a view along the eaves."
         ],
-        "photo": "Frame the buildings from the pedestrian space opposite."
+        "photo": "From a corner of Plaza Aroma, use a side street for a view along the eaves.",
+        "highlight": "Tarata’s low buildings and balconies preserve the scale of its historic core.",
+        "advice": "Start at the edge of the square or street to get your bearings.",
+        "management": "For public space and events in the square, the point of contact is Gobierno Autónomo Municipal de Tarata."
       },
       "zh": {
         "title": "塔拉塔历史中心",
@@ -1839,12 +2289,16 @@
         "hours": "白天适合步行",
         "tickets": "公共空间免费通行",
         "duration": "20–40 分钟",
-        "travel": "去城外游览，先安排好返程再出发。",
+        "travel": "最后一段以「Plaza Aroma, centro histórico de Tarata」为到达参照。 从科恰班巴市区出发时，可同时保存返程路线。",
         "route": [
           "先从广场或街道边缘辨认方向。",
-          "从主广场出发，沿一条侧街走过去、从另一条返回，留意阳台和伸出的屋檐。"
+          "从主广场出发，沿一条侧街走过去、从另一条返回，留意阳台和伸出的屋檐。",
+          "从阿罗马广场拐入侧街，用连续屋檐组成有纵深的街景。"
         ],
-        "photo": "可从对面的步行空间把建筑一并拍进去。"
+        "photo": "从阿罗马广场拐入侧街，用连续屋檐组成有纵深的街景。",
+        "highlight": "塔拉塔的低层街屋与阳台保留了古镇尺度。",
+        "advice": "先从广场或街道边缘辨认方向。",
+        "management": "广场公共空间及活动安排可向 塔拉塔市政府 查询。"
       },
       "qu": {
         "title": "Tarata ñawpa llaqta chawpi",
@@ -1853,21 +2307,26 @@
         "hours": "P’unchawpi hawa ñanta puriy",
         "tickets": "Llaqtapa pampanman qullqimanta yaykuy",
         "duration": "20–40 chinin",
-        "travel": "Llaqta hawaman rispa, ñawpaqta kutimunaykita wakichiy.",
+        "travel": "Qhipa puriypaq «Plaza Aroma, centro histórico de Tarata» kitita maskay. Llaqta hawaman rispa kutimuna ñanta waqaychay.",
         "route": [
           "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
-          "Hatun pampamanta qallariy, huk k’iti kallinta riy, hukninmanta kutispa wasi patakunata qhaway."
+          "Hatun pampamanta qallariy, huk k’iti kallinta riy, hukninmanta kutispa wasi patakunata qhaway.",
+          "Aroma pampapa k’uchunmanta k’iti kallipi wasi patakunata qhaway."
         ],
-        "photo": "Chimpa purina kitimanta wasikunapa rikch’anta hurquy."
+        "photo": "Aroma pampapa k’uchunmanta k’iti kallipi wasi patakunata qhaway.",
+        "highlight": "Taratapa uray wasinkuna balkonkunapas ñawpa llaqtapa sayayninta waqaychan.",
+        "advice": "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
+        "management": "Pampapa llamk’ayninmanta Gobierno Autónomo Municipal de Tarata tapuy."
       }
-    }
+    },
+    "managementSource": "https://conocebolivia.turismoyculturas.gob.bo/municipio-tarata/"
   },
   {
     "slug": "la-angostura",
     "name": "Represa de La Angostura",
     "area": "Arbieto",
     "address": "Represa de La Angostura, corredor Cochabamba–Tarata",
-    "operator": "",
+    "operator": "Asociación de Usuarios del Sistema Nacional de Riego Nº 1 “La Angostura”",
     "sourceName": "Viceministerio de Turismo",
     "source": "https://www.turismo.produccion.gob.bo/?page_id=9320",
     "photo": "/nearby/la-angostura.jpg",
@@ -1880,12 +2339,16 @@
         "hours": "Organiza el paseo con luz de día y revisa el acceso elegido.",
         "tickets": "Consulta en la entrada los servicios o actividades de pago.",
         "duration": "30–60 min",
-        "travel": "Para esta salida fuera del centro, acuerda el regreso antes de partir.",
+        "travel": "Usa «Represa de La Angostura, corredor Cochabamba–Tarata» como referencia para el tramo final. Para una salida fuera del centro, guarda también la ruta de regreso.",
         "route": [
           "Sigue el camino habilitado más cercano a tu acceso.",
-          "Elige en el mapa un acceso por carretera con vista al embalse y toma la foto desde un espacio apartado del tráfico."
+          "Elige en el mapa un acceso por carretera con vista al embalse y toma la foto desde un espacio apartado del tráfico.",
+          "Desde un acceso público, encuadra el agua con las lomas del valle como referencia de escala."
         ],
-        "photo": "Busca un encuadre amplio desde el sendero en vez de salir de él."
+        "photo": "Desde un acceso público, encuadra el agua con las lomas del valle como referencia de escala.",
+        "highlight": "El embalse forma parte del sistema regional de riego.",
+        "advice": "Sigue el camino habilitado más cercano a tu acceso.",
+        "management": "Asociación de Usuarios del Sistema Nacional de Riego Nº 1 “La Angostura” administra el sistema de riego asociado al embalse."
       },
       "en": {
         "title": "La Angostura Reservoir",
@@ -1894,12 +2357,16 @@
         "hours": "Plan a daylight visit and check your chosen access point.",
         "tickets": "Ask at the entrance about any paid services or activities.",
         "duration": "30–60 min",
-        "travel": "For a trip outside the city center, arrange your return before setting out.",
+        "travel": "Use “Represa de La Angostura, corredor Cochabamba–Tarata” as your waypoint for the final stretch. For this trip out of town, save the return route before leaving.",
         "route": [
           "Stay on the marked path nearest the point where you arrived.",
-          "Choose a road access with a reservoir view and take your photos from a spot away from traffic."
+          "Choose a road access with a reservoir view and take your photos from a spot away from traffic.",
+          "From a public access point, frame the water with the valley hills for scale."
         ],
-        "photo": "Use a wide angle from the path and keep to the trail."
+        "photo": "From a public access point, frame the water with the valley hills for scale.",
+        "highlight": "The reservoir is part of the regional irrigation system.",
+        "advice": "Stay on the marked path nearest the point where you arrived.",
+        "management": "Asociación de Usuarios del Sistema Nacional de Riego Nº 1 “La Angostura” administers the irrigation system associated with the reservoir."
       },
       "zh": {
         "title": "拉安戈斯图拉水库",
@@ -1908,12 +2375,16 @@
         "hours": "把散步安排在白天，出发前看好入口。",
         "tickets": "收费活动和服务可在入口询问。",
         "duration": "30–60 分钟",
-        "travel": "去城外游览，先安排好返程再出发。",
+        "travel": "最后一段以「Represa de La Angostura, corredor Cochabamba–Tarata」为到达参照。 从科恰班巴市区出发时，可同时保存返程路线。",
         "route": [
           "从入口附近开放的步道开始。",
-          "先在地图上选能看湖的公路入口，再从远离车流的位置拍摄。"
+          "先在地图上选能看湖的公路入口，再从远离车流的位置拍摄。",
+          "从公共入口望向水面，用后方丘陵交代水库在河谷中的尺度。"
         ],
-        "photo": "在现有步道上找宽阔的取景角度。"
+        "photo": "从公共入口望向水面，用后方丘陵交代水库在河谷中的尺度。",
+        "highlight": "水库是区域灌溉系统的一部分。",
+        "advice": "从入口附近开放的步道开始。",
+        "management": "水库关联的灌溉系统由 拉安戈斯图拉国家灌溉系统一号用水户协会 管理。"
       },
       "qu": {
         "title": "La Angostura qucha",
@@ -1922,14 +2393,19 @@
         "hours": "P’unchawpi riy, yaykuna kitita ñawpaqta maskay.",
         "tickets": "Pukllaykunapa chaninta punkupi tapuy.",
         "duration": "30–60 chinin",
-        "travel": "Llaqta hawaman rispa, ñawpaqta kutimunaykita wakichiy.",
+        "travel": "Qhipa puriypaq «Represa de La Angostura, corredor Cochabamba–Tarata» kitita maskay. Llaqta hawaman rispa kutimuna ñanta waqaychay.",
         "route": [
           "Yaykunaykipa qayllanpi ñanta katiy.",
-          "Quchata qhawana ñanta mapapi akllay, carrukunamanta karupi rikch’ata hurquy."
+          "Quchata qhawana ñanta mapapi akllay, carrukunamanta karupi rikch’ata hurquy.",
+          "Llaqtapa yaykunanmanta yakuta urqukunatawan qhaway."
         ],
-        "photo": "Purina ñanmanta hatun rikch’ata hurquy."
+        "photo": "Llaqtapa yaykunanmanta yakuta urqukunatawan qhaway.",
+        "highlight": "Kay qucha chakrakunaman yaku apana llamk’aypa hukninmi.",
+        "advice": "Yaykunaykipa qayllanpi ñanta katiy.",
+        "management": "Kay quchapa yaku apana llamk’ayninta Asociación de Usuarios del Sistema Nacional de Riego Nº 1 “La Angostura” kamachin."
       }
-    }
+    },
+    "managementSource": "https://openjicareport.jica.go.jp/pdf/11803277.pdf#page=86"
   },
   {
     "slug": "parque-nacional-tunari",
@@ -1949,12 +2425,16 @@
         "hours": "Organiza el paseo con luz de día y revisa el acceso elegido.",
         "tickets": "Consulta en la entrada los servicios o actividades de pago.",
         "duration": "Medio día o más",
-        "travel": "Para esta salida fuera del centro, acuerda el regreso antes de partir.",
+        "travel": "Usa «Cordillera del Tunari, al norte del área metropolitana» como referencia para el tramo final.",
         "route": [
           "Sigue el camino habilitado más cercano a tu acceso.",
-          "Decide el sendero y su acceso antes de subir; escoge un punto claro de retorno y reserva tiempo para bajar con luz."
+          "Decide el sendero y su acceso antes de subir; escoge un punto claro de retorno y reserva tiempo para bajar con luz.",
+          "Desde el sendero, encuadra el cambio entre la ladera más baja y el relieve de montaña."
         ],
-        "photo": "Busca un encuadre amplio desde el sendero en vez de salir de él."
+        "photo": "Desde el sendero, encuadra el cambio entre la ladera más baja y el relieve de montaña.",
+        "highlight": "El parque protege paisajes de la cordillera al norte de Cochabamba.",
+        "advice": "Sigue el camino habilitado más cercano a tu acceso.",
+        "management": "La gestión del lugar está a cargo de Servicio Nacional de Áreas Protegidas (SERNAP)."
       },
       "en": {
         "title": "Tunari National Park",
@@ -1963,12 +2443,16 @@
         "hours": "Plan a daylight visit and check your chosen access point.",
         "tickets": "Ask at the entrance about any paid services or activities.",
         "duration": "Half a day or longer",
-        "travel": "For a trip outside the city center, arrange your return before setting out.",
+        "travel": "Use “Cordillera del Tunari, al norte del área metropolitana” as your waypoint for the final stretch.",
         "route": [
           "Stay on the marked path nearest the point where you arrived.",
-          "Choose a trail and its trailhead before going uphill, pick a turnaround point, and allow enough daylight for the descent."
+          "Choose a trail and its trailhead before going uphill, pick a turnaround point, and allow enough daylight for the descent.",
+          "From a marked trail, frame the transition between the lower slope and the mountain terrain."
         ],
-        "photo": "Use a wide angle from the path and keep to the trail."
+        "photo": "From a marked trail, frame the transition between the lower slope and the mountain terrain.",
+        "highlight": "The park protects landscapes in the range north of Cochabamba.",
+        "advice": "Stay on the marked path nearest the point where you arrived.",
+        "management": "Servicio Nacional de Áreas Protegidas (SERNAP) manages this site."
       },
       "zh": {
         "title": "图纳里国家公园",
@@ -1977,12 +2461,16 @@
         "hours": "把散步安排在白天，出发前看好入口。",
         "tickets": "收费活动和服务可在入口询问。",
         "duration": "半天或更久",
-        "travel": "去城外游览，先安排好返程再出发。",
+        "travel": "最后一段以「Cordillera del Tunari, al norte del área metropolitana」为到达参照。",
         "route": [
           "从入口附近开放的步道开始。",
-          "上山前选好步道与起点，定下折返点，预留天亮时下山的时间。"
+          "上山前选好步道与起点，定下折返点，预留天亮时下山的时间。",
+          "从指定步道回望，把较低的山坡和后方山地一起收入画面。"
         ],
-        "photo": "在现有步道上找宽阔的取景角度。"
+        "photo": "从指定步道回望，把较低的山坡和后方山地一起收入画面。",
+        "highlight": "国家公园保护科恰班巴北侧山脉的景观。",
+        "advice": "从入口附近开放的步道开始。",
+        "management": "这里由 玻利维亚国家保护区管理局（SERNAP） 管理。"
       },
       "qu": {
         "title": "Tunari suyupa parque",
@@ -1991,21 +2479,26 @@
         "hours": "P’unchawpi riy, yaykuna kitita ñawpaqta maskay.",
         "tickets": "Pukllaykunapa chaninta punkupi tapuy.",
         "duration": "Kuskan p’unchaw utaq aswan",
-        "travel": "Llaqta hawaman rispa, ñawpaqta kutimunaykita wakichiy.",
+        "travel": "Qhipa puriypaq «Cordillera del Tunari, al norte del área metropolitana» kitita maskay.",
         "route": [
           "Yaykunaykipa qayllanpi ñanta katiy.",
-          "Manaraq wichaspa ñanta, yaykunata akllay, maymanta kutinaykita yachay. Inti kachkaptin uraykamuy."
+          "Manaraq wichaspa ñanta, yaykunata akllay, maymanta kutinaykita yachay. Inti kachkaptin uraykamuy.",
+          "Señalyuq ñanmanta uray urqumanyata hanaq urqukunatawan qhaway."
         ],
-        "photo": "Purina ñanmanta hatun rikch’ata hurquy."
+        "photo": "Señalyuq ñanmanta uray urqumanyata hanaq urqukunatawan qhaway.",
+        "highlight": "Parqueqa Quchapampa wichayninpi urqukunata waqaychan.",
+        "advice": "Yaykunaykipa qayllanpi ñanta katiy.",
+        "management": "Kay kitita Servicio Nacional de Áreas Protegidas (SERNAP) kamachin."
       }
-    }
+    },
+    "managementSource": "https://www.turismo.produccion.gob.bo/?page_id=9320"
   },
   {
     "slug": "incallajta",
     "name": "Sitio arqueológico de Incallajta",
     "area": "Pocona",
     "address": "Sitio arqueológico de Incallajta, municipio de Pocona",
-    "operator": "",
+    "operator": "INIAM–UMSS · Gobierno Autónomo Municipal de Pocona · Subcentral de Incallajta",
     "sourceName": "Incallajta",
     "source": "https://www.incallajta.org/index.php?page=turismo",
     "photo": "/nearby/incallajta.jpg",
@@ -2018,12 +2511,16 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "Medio día en el sitio y sus alrededores",
-        "travel": "Para esta salida fuera del centro, acuerda el regreso antes de partir.",
+        "travel": "Usa «Sitio arqueológico de Incallajta, municipio de Pocona» como referencia para el tramo final. Para una salida fuera del centro, guarda también la ruta de regreso. El sitio indica la parada hacia Pocona en Manuripi y República.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Empieza por el acceso señalizado, pregunta por el circuito y observa la gran sala desde el sendero sin subir a los muros."
+          "Empieza por el acceso señalizado, pregunta por el circuito y observa la gran sala desde el sendero sin subir a los muros.",
+          "Desde el sendero, compara el muro largo del recinto principal con la escala de los espacios contiguos."
         ],
-        "photo": "Empieza por el acceso o el patio abierto. Pregunta por las fotos en salas."
+        "photo": "Desde el sendero, compara el muro largo del recinto principal con la escala de los espacios contiguos.",
+        "highlight": "Incallajta conserva recintos de época inca en Pocona.",
+        "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
+        "management": "El INIAM de la UMSS tiene la tutela técnica del sitio y coordina su gestión con el municipio de Pocona y la Subcentral de Incallajta."
       },
       "en": {
         "title": "Incallajta Archaeological Site",
@@ -2032,12 +2529,16 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "Half a day at and around the site",
-        "travel": "For a trip outside the city center, arrange your return before setting out.",
+        "travel": "Use “Sitio arqueológico de Incallajta, municipio de Pocona” as your waypoint for the final stretch. For this trip out of town, save the return route before leaving. The site lists the Pocona departure point at Manuripi and República.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Start at the marked access, ask about the route and view the great hall from the path without climbing the walls."
+          "Start at the marked access, ask about the route and view the great hall from the path without climbing the walls.",
+          "From the path, compare the long wall of the main enclosure with the scale of the adjacent spaces."
         ],
-        "photo": "Start with the entrance or open courtyard and ask about indoor photography."
+        "photo": "From the path, compare the long wall of the main enclosure with the scale of the adjacent spaces.",
+        "highlight": "Incallajta preserves Inca-period enclosures in Pocona.",
+        "advice": "Find reception and ask which spaces are open to visitors.",
+        "management": "UMSS’s INIAM oversees technical stewardship and coordinates site management with Pocona municipality and the Incallajta community organization."
       },
       "zh": {
         "title": "因卡利亚赫塔考古遗址",
@@ -2046,12 +2547,16 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "遗址及周边预留半天",
-        "travel": "去城外游览，先安排好返程再出发。",
+        "travel": "最后一段以「Sitio arqueológico de Incallajta, municipio de Pocona」为到达参照。 从科恰班巴市区出发时，可同时保存返程路线。 遗址资讯列出的波科纳乘车点在 Manuripi 街与 República 街交叉口。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "从标示的入口进去，询问游线，在步道上看大厅遗址，沿途避开墙体。"
+          "从标示的入口进去，询问游线，在步道上看大厅遗址，沿途避开墙体。",
+          "从规定游线上看主建筑的长墙，再与相邻空间的尺度作对照。"
         ],
-        "photo": "从门口或开放庭院开始拍，展厅内先询问工作人员。"
+        "photo": "从规定游线上看主建筑的长墙，再与相邻空间的尺度作对照。",
+        "highlight": "因卡利亚赫塔保留波科纳境内的印加时期围合建筑。",
+        "advice": "到现场先找接待处，了解哪些空间开放。",
+        "management": "圣西蒙大学 INIAM 负责遗址的技术保护，并与波科纳市政府及因卡利亚赫塔地方组织协调管理。"
       },
       "qu": {
         "title": "Incallajta ñawpa llaqta",
@@ -2060,21 +2565,26 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "Kuskan p’unchaw kay kitipi",
-        "travel": "Llaqta hawaman rispa, ñawpaqta kutimunaykita wakichiy.",
+        "travel": "Qhipa puriypaq «Sitio arqueológico de Incallajta, municipio de Pocona» kitita maskay. Llaqta hawaman rispa kutimuna ñanta waqaychay. Poconaman purina carru Manuripi, República k’uchupi kachkan, sitiopa willayninpi.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Señalyuq punkumanta yaykuy, purina ñanmanta tapuy. Hatun salon ruminkunata ñanmanta qhaway."
+          "Señalyuq punkumanta yaykuy, purina ñanmanta tapuy. Hatun salon ruminkunata ñanmanta qhaway.",
+          "Ñanmanta hatun kitipa suni pirqanta qaylla kitikunawan tupachiy."
         ],
-        "photo": "Hawa patiomanta qallariy, ukhupi rikch’a hurquymanta tapuy."
+        "photo": "Ñanmanta hatun kitipa suni pirqanta qaylla kitikunawan tupachiy.",
+        "highlight": "Poconapi Incallajta Inka pachapa pirqankunata waqaychan.",
+        "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
+        "management": "UMSSpa INIAM nisqan kay kitita waqaychan. Pocona llaqtapa kamachiqninwan Incallajta aylluwan kuska llamk’anku."
       }
-    }
+    },
+    "managementSource": "https://incallajta.org/"
   },
   {
     "slug": "plaza-cliza",
     "name": "Plaza Principal de Cliza",
     "area": "Cliza",
-    "address": "Plaza principal, Cliza",
-    "operator": "",
+    "address": "Plaza 21 de Septiembre, Cliza",
+    "operator": "Gobierno Autónomo Municipal de Cliza",
     "sourceName": "Viceministerio de Turismo",
     "source": "https://www.turismo.produccion.gob.bo/?page_id=9320",
     "photo": "/nearby/plaza-cliza.jpg",
@@ -2087,12 +2597,16 @@
         "hours": "Paseo exterior durante el día",
         "tickets": "Acceso libre al espacio público",
         "duration": "20–40 min",
-        "travel": "Para esta salida fuera del centro, acuerda el regreso antes de partir.",
+        "travel": "Usa «Plaza 21 de Septiembre, Cliza» como referencia para el tramo final. Para una salida fuera del centro, guarda también la ruta de regreso.",
         "route": [
           "Empieza por el borde de la plaza o calle para orientar el paseo.",
-          "Cruza el centro de la plaza y elige una calle lateral para enlazar con el área comercial del pueblo."
+          "Cruza el centro de la plaza y elige una calle lateral para enlazar con el área comercial del pueblo.",
+          "Desde el sendero central, encuadra el monumento con la vegetación que lo rodea."
         ],
-        "photo": "Enmarca los edificios desde el espacio peatonal de enfrente."
+        "photo": "Desde el sendero central, encuadra el monumento con la vegetación que lo rodea.",
+        "highlight": "La plaza permite orientarse antes de entrar a las calles comerciales de Cliza.",
+        "advice": "Empieza por el borde de la plaza o calle para orientar el paseo.",
+        "management": "Para el espacio público y las actividades en la plaza, el contacto es Gobierno Autónomo Municipal de Cliza."
       },
       "en": {
         "title": "Cliza Main Square",
@@ -2101,12 +2615,16 @@
         "hours": "Outdoor walk during daylight",
         "tickets": "Free access to the public space",
         "duration": "20–40 min",
-        "travel": "For a trip outside the city center, arrange your return before setting out.",
+        "travel": "Use “Plaza 21 de Septiembre, Cliza” as your waypoint for the final stretch. For this trip out of town, save the return route before leaving.",
         "route": [
           "Start at the edge of the square or street to get your bearings.",
-          "Cross the center of the square and pick a side street to reach the town’s shopping area."
+          "Cross the center of the square and pick a side street to reach the town’s shopping area.",
+          "From the central path, frame the monument with the planting around it."
         ],
-        "photo": "Frame the buildings from the pedestrian space opposite."
+        "photo": "From the central path, frame the monument with the planting around it.",
+        "highlight": "The square gives you your bearings before you head into Cliza’s shopping streets.",
+        "advice": "Start at the edge of the square or street to get your bearings.",
+        "management": "For public space and events in the square, the point of contact is Gobierno Autónomo Municipal de Cliza."
       },
       "zh": {
         "title": "克利萨主广场",
@@ -2115,12 +2633,16 @@
         "hours": "白天适合步行",
         "tickets": "公共空间免费通行",
         "duration": "20–40 分钟",
-        "travel": "去城外游览，先安排好返程再出发。",
+        "travel": "最后一段以「Plaza 21 de Septiembre, Cliza」为到达参照。 从科恰班巴市区出发时，可同时保存返程路线。",
         "route": [
           "先从广场或街道边缘辨认方向。",
-          "穿过广场中央，再选一条侧街走到镇上的商业区。"
+          "穿过广场中央，再选一条侧街走到镇上的商业区。",
+          "从中央步道取景，把纪念雕塑与四周绿植一并拍下来。"
         ],
-        "photo": "可从对面的步行空间把建筑一并拍进去。"
+        "photo": "从中央步道取景，把纪念雕塑与四周绿植一并拍下来。",
+        "highlight": "前往克利萨商业街前，可以先在主广场辨认方向。",
+        "advice": "先从广场或街道边缘辨认方向。",
+        "management": "广场公共空间及活动安排可向 克利萨市政府 查询。"
       },
       "qu": {
         "title": "Cliza hatun pampa",
@@ -2129,13 +2651,18 @@
         "hours": "P’unchawpi hawa ñanta puriy",
         "tickets": "Llaqtapa pampanman qullqimanta yaykuy",
         "duration": "20–40 chinin",
-        "travel": "Llaqta hawaman rispa, ñawpaqta kutimunaykita wakichiy.",
+        "travel": "Qhipa puriypaq «Plaza 21 de Septiembre, Cliza» kitita maskay. Llaqta hawaman rispa kutimuna ñanta waqaychay.",
         "route": [
           "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
-          "Pampapa chawpinta chimpay, huk k’iti kallinta akllay qhatuman chayanaykipaq."
+          "Pampapa chawpinta chimpay, huk k’iti kallinta akllay qhatuman chayanaykipaq.",
+          "Chawpi ñanmanta monumentota yurakunatawan rikch’ata hurquy."
         ],
-        "photo": "Chimpa purina kitimanta wasikunapa rikch’anta hurquy."
+        "photo": "Chawpi ñanmanta monumentota yurakunatawan rikch’ata hurquy.",
+        "highlight": "Cliza qhatu kallikunaman manaraq rispa hatun pampapi kitiyniykita riqsiy.",
+        "advice": "Pampapa manyanmanta qallarispa kitiyniykita yachay.",
+        "management": "Pampapa llamk’ayninmanta Gobierno Autónomo Municipal de Cliza tapuy."
       }
-    }
+    },
+    "managementSource": "https://www.cliza.gob.bo/web/"
   }
 ]

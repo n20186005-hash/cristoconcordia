@@ -13,5 +13,5 @@ export function nearbyAlternates(slug?: string) {
 }
 
 export function placeMap(place: NearbyPlace) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name}, ${place.area}, Cochabamba, Bolivia`)}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([place.name, place.address, place.area, "Cochabamba", "Bolivia"].join(", "))}`;
 }

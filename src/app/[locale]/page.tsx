@@ -8,7 +8,7 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { WeatherSection } from "@/components/WeatherSection";
 import { StructuredData } from "@/components/StructuredData";
 import galleryImagesData from "@/gallery-data.json";
-import { nearbyCopy, nearbyLocale, nearbyPath } from "@/lib/nearby-navigation";
+import { nearbyCopy, nearbyHomeLinks, nearbyLocale, nearbyPath } from "@/lib/nearby-navigation";
 import { ENTITY } from "@/lib/site-config";
 
 // Temporary: using minimal translations for build
@@ -1189,6 +1189,11 @@ export default function Home(props: { params: Promise<{ locale: string }> }) {
         <section className="section" aria-labelledby="nearby-heading">
           <h2 className="section-title" id="nearby-heading">{nearbyCopy[nearbyLocale(params.locale)].title}</h2>
           <p className="about-text">{nearbyCopy[nearbyLocale(params.locale)].intro}</p>
+          <ul className="nearby-list nearby-home-links">
+            {nearbyHomeLinks.map(({ slug, names }) => (
+              <li key={slug}><Link href={nearbyPath(params.locale, slug)}>{names[nearbyLocale(params.locale)]}</Link></li>
+            ))}
+          </ul>
           <Link className="google-maps-btn" href={nearbyPath(params.locale)}>
             {nearbyCopy[nearbyLocale(params.locale)].more}
           </Link>
