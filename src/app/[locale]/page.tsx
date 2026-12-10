@@ -89,7 +89,7 @@ function ThemeToggle() {
   );
 }
 
-function Nav() {
+function Nav({ locale }: { locale: ReturnType<typeof nearbyLocale> }) {
   const { t } = useLang();
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
@@ -122,6 +122,7 @@ function Nav() {
           <a href="#reviews">{t.nav.reviews}</a>
           <a href="#faq">{t.nav.faq}</a>
           <a href="#location">{t.nav.location}</a>
+          <a href="#nearby">{nearbyCopy[locale].nearbyNav}</a>
         </div>
         <ThemeToggle />
         <LanguageSwitcher />
@@ -1165,10 +1166,11 @@ function Footer() {
 
 export default function Home(props: { params: Promise<{ locale: string }> }) {
   const params = React.use(props.params);
+  const locale = nearbyLocale(params.locale);
   return (
     <LangProvider initialLocale={params.locale as "en" | "zh" | "es" | "qu"}>
       <StructuredData />
-      <Nav />
+      <Nav locale={locale} />
       <Hero />
       <EntitySection />
       <History />
@@ -1186,16 +1188,16 @@ export default function Home(props: { params: Promise<{ locale: string }> }) {
       <Location />
       <SourcesSection />
       <main>
-        <section className="section" aria-labelledby="nearby-heading">
-          <h2 className="section-title" id="nearby-heading">{nearbyCopy[nearbyLocale(params.locale)].title}</h2>
-          <p className="about-text">{nearbyCopy[nearbyLocale(params.locale)].intro}</p>
+        <section className="section" id="nearby" aria-labelledby="nearby-heading">
+          <h2 className="section-title" id="nearby-heading">{nearbyCopy[locale].title}</h2>
+          <p className="about-text">{nearbyCopy[locale].intro}</p>
           <ul className="nearby-list nearby-home-links">
             {nearbyHomeLinks.map(({ slug, names }) => (
-              <li key={slug}><Link href={nearbyPath(params.locale, slug)}>{names[nearbyLocale(params.locale)]}</Link></li>
+              <li key={slug}><Link href={nearbyPath(params.locale, slug)}>{names[locale]}</Link></li>
             ))}
           </ul>
           <Link className="google-maps-btn" href={nearbyPath(params.locale)}>
-            {nearbyCopy[nearbyLocale(params.locale)].more}
+            {nearbyCopy[locale].more}
           </Link>
         </section>
       </main>

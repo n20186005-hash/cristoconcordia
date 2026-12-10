@@ -2077,3 +2077,5 @@ body {
 }
 .nearby-management p + p { margin-top: 0.65rem; }
 .nearby-home-links { margin-bottom: 1.25rem; }
+
+.nearby-figure-full img { aspect-ratio: auto; max-height: 680px; object-fit: contain; object-position: left; }

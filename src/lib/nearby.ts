@@ -27,10 +27,18 @@ export const googleMapsRatings: Readonly<Partial<Record<string, GoogleMapsRating
 export function placeMap(place: NearbyPlace) {
   const placeName = [place.name, place.address, place.area, "Cochabamba", "Bolivia"].join(", ");
   const coordinates = place.coordinates;
-  const query = encodeURIComponent(coordinates ? `${coordinates.latitude},${coordinates.longitude}` : placeName);
+  const isExpandedGuide = Boolean(place.content.es.background);
+  const query = encodeURIComponent(coordinates && !isExpandedGuide ? `${coordinates.latitude},${coordinates.longitude}` : placeName);
   const rating = googleMapsRatings[place.slug];
   if (rating?.mapUrl) return rating.mapUrl;
   const placeId = rating?.placeId;
   const url = `https://www.google.com/maps/search/?api=1&query=${query}`;
   return placeId ? `${url}&query_place_id=${encodeURIComponent(placeId)}` : url;
+}
+
+export function placeEntrance(place: NearbyPlace) {
+  const coordinates = place.coordinates;
+  if (!coordinates) return undefined;
+  const query = encodeURIComponent(`${coordinates.latitude},${coordinates.longitude}`);
+  return `https://www.google.com/maps/search/?api=1&query=${query}`;
 }

@@ -10,10 +10,18 @@ export const nearbyHomeLinks = [
   { slug: "plaza-14-de-septiembre", names: { es: "Plaza 14 de Septiembre", en: "September 14 Square", zh: "9月14日广场", qu: "14 de Septiembre pampa" } },
   { slug: "palacio-portales", names: { es: "Palacio Portales", en: "Portales Palace", zh: "波塔莱斯宫", qu: "Portales palacio" } },
   { slug: "laguna-alalay", names: { es: "Laguna Alalay", en: "Alalay Lagoon", zh: "阿拉莱湖", qu: "Alalay qucha" } },
+  { slug: "casa-consistorial-sacaba", names: { es: "Museo Municipal Casa Consistorial de Sacaba", en: "Sacaba Municipal Museum", zh: "萨卡瓦市立博物馆", qu: "Sacaba llaqtap museon" } },
+  { slug: "sacaba-cretacico", names: { es: "Parque Cretácico de Sacaba", en: "Sacaba Prehistoric Park", zh: "萨卡瓦史前公园", qu: "Sacaba ñawpa uywakunap parken" } },
+  { slug: "laguna-corani", names: { es: "Embalse de Corani", en: "Corani Reservoir", zh: "科拉尼水库", qu: "Corani qucha" } },
+  { slug: "incachaca", names: { es: "Parque Ecológico de Incachaca", en: "Incachaca Ecological Park", zh: "因卡查卡生态公园", qu: "Incachaca kawsay parken" } },
+  { slug: "repechon", names: { es: "Cavernas del Repechón", en: "Repechón Caves", zh: "雷佩琼洞穴", qu: "Repechón mach’aykuna" } },
+  { slug: "villa-albina", names: { es: "Villa Albina de Pairumani", en: "Villa Albina at Pairumani", zh: "派鲁马尼阿尔比娜别墅", qu: "Pairumani Villa Albina wasi" } },
 ] as const;
 
 export const nearbyCopy = {
   es: {
+    pairingQuestion: "¿Con qué otra parada puedo combinar la visita?",
+    nearbyNav: "Visitas cercanas", entrance: "Entrada de",
     aboutName: "Acerca de", management: "Gestión y mantenimiento", highlights: "Historia y detalles para observar", advice: "Consejos para la visita", firstVisit: "Qué ver en la primera visita", directions: "Indicaciones para", reviewHeading: "Reseñas de visitantes", contact: "Consulta el acceso con el contacto que figura en Información para la visita.",
     title: "Qué visitar cerca del Cristo de la Concordia",
     intro: "Combina la visita al cerro San Pedro con el centro de Cochabamba o una salida por los valles. Elige un lugar para ver su ubicación y planificar la visita.",
@@ -27,6 +35,8 @@ export const nearbyCopy = {
     questions: ["¿Dónde queda?", "¿Cuánto tiempo conviene reservar?", "¿Cómo organizo la llegada desde el Cristo?", "¿Qué puedo fotografiar?", "¿Se puede entrar y hay que pagar?"],
   },
   en: {
+    pairingQuestion: "What else could I visit on the same trip?",
+    nearbyNav: "Nearby places", entrance: "Entrance to",
     aboutName: "About", management: "Management and upkeep", highlights: "History and details to look for", advice: "Visiting tips", firstVisit: "What should I look for on my first visit?", directions: "Directions to", reviewHeading: "Visitor reviews", contact: "Use the visitor resources below to check access arrangements.",
     title: "Places to visit near the Christ of the Concord",
     intro: "Pair Cerro San Pedro with central Cochabamba or a trip into the surrounding valleys. Choose a place for directions and help planning your visit.",
@@ -40,6 +50,8 @@ export const nearbyCopy = {
     questions: ["Where is it?", "How much time should I allow?", "How do I get there from the monument?", "What can I photograph?", "How does access and admission work?"],
   },
   zh: {
+    pairingQuestion: "这一站可以和哪个景点一起安排？",
+    nearbyNav: "周边游览", entrance: "入口坐标",
     aboutName: "关于", management: "管理与维护", highlights: "历史与现场看点", advice: "游览建议", firstVisit: "第一次来，最值得留意什么？", directions: "导航前往", reviewHeading: "游客评价", contact: "可通过下方游览资讯查询本景点的参观安排。",
     title: "和谐基督纪念碑周边景点",
     intro: "从圣佩德罗山下来，可以逛科恰班巴老城，也可以安排一天去河谷。点开景点查看地图和游览建议。",
@@ -53,6 +65,8 @@ export const nearbyCopy = {
     questions: ["景点在哪里？", "建议预留多久？", "从纪念碑怎么安排交通？", "到现场可以拍什么？", "怎样入场，需要买票吗？"],
   },
   qu: {
+    pairingQuestion: "Kay watukuyta mayqin huk kitiwan tinkichiyta atini?",
+    nearbyNav: "Qayllapi watukuy", entrance: "Yaykuna punku",
     aboutName: "Kay kiti", management: "Kamachiy, waqaychay", highlights: "Ñawpa kawsay, rikuna imakuna", advice: "Watukuypaq yuyay", firstVisit: "Ñawpaq watukuypi imataq qhawanay?", directions: "Kayman puriy", reviewHeading: "Watukuqkunap qillqasqan", contact: "Uraypi watukuy willayta qhaway, yaykuyta tapuy.",
     title: "Cristo de la Concordia qayllanpi rikuna kiti",
     intro: "San Pedro urqumanta uraykamuspa Quchapampa chawpinta utaq qichwakunata puriy. Huk kitita akllay, maypi kasqanta riqsiy.",
