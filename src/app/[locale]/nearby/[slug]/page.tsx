@@ -43,6 +43,7 @@ export default async function NearbyDetail({ params }: Props) {
     "@context": "https://schema.org", "@type": "TouristAttraction", "@id": `${url}#attraction`,
     name: copy.title, alternateName: place.name, description: copy.intro, url, hasMap: map,
     address: { "@type": "PostalAddress", streetAddress: place.address, addressLocality: place.area, addressRegion: "Cochabamba", addressCountry: "BO" },
+    ...(place.coordinates && { geo: { "@type": "GeoCoordinates", ...place.coordinates } }),
     ...(place.photo && { image: new URL(place.photo, siteOrigin).href }),
   };
   const related = nearbyPlaces.filter((item) => item.slug !== place.slug);
@@ -90,8 +91,8 @@ export default async function NearbyDetail({ params }: Props) {
       {place.photo && (
         <figure className="nearby-figure">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={place.photo} alt={`${copy.title} · ${place.area}`} width="960" height="540" />
-          <figcaption><a href={place.photoSource}>{t.photography} · Wikimedia Commons{place.photoCredit && ` · ${place.photoCredit}`}</a></figcaption>
+          <img src={place.photo} alt={`${copy.title} · ${place.area}`} width={place.photoWidth ?? 960} height={place.photoHeight ?? 540} />
+          <figcaption><a href={place.photoSource}>{t.photography} · {place.photoProvider ?? "Wikimedia Commons"}{place.photoCredit && ` · ${place.photoCredit}`}</a></figcaption>
         </figure>
       )}
       <section>
@@ -121,7 +122,9 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2>{t.reviewHeading}</h2>
         {score && <p><strong>{ratingLabel}</strong> · <a href={score.url}>{v.ratingSource}</a> · <time dateTime="2026-12-04">{v.snapshot}</time></p>}
-        {googleScore && <p><strong>{googleLabel}</strong> · <a href={map}>Google Maps</a> · <time dateTime={googleScore.checked}>{googleDate}</time></p>}
+        {googleScore && <p><strong>{googleLabel}</strong> · <a href={map}>Google Maps</a> · {googleScore.sourceUrl
+          ? <a href={googleScore.sourceUrl}><time dateTime={googleScore.checked}>{googleDate}</time></a>
+          : <time dateTime={googleScore.checked}>{googleDate}</time>}</p>}
         <p><a href={map}>{t.reviews}</a></p>
       </section>
       <section><h2>{t.location}</h2><p>{place.address}</p><a href={map}>{mapLabel}</a></section>

@@ -3274,5 +3274,2869 @@
     "rating": null,
     "visitSource": "",
     "photoCredit": "Tarapecosi · CC BY-SA 3.0"
+  },
+  {
+    "slug": "sacaba-cretacico",
+    "name": "Parque Cretácico de Sacaba",
+    "area": "Sacaba",
+    "address": "Av. Villazón km 10,5, rotonda de Huayllani",
+    "kind": "park",
+    "operator": "Gobierno Autónomo Municipal de Sacaba",
+    "source": "https://sacaba.gob.bo/que-visitar/",
+    "sourceName": "Gobierno Autónomo Municipal de Sacaba",
+    "managementSource": "https://sacaba.gob.bo/que-visitar/",
+    "visitSource": "https://sacaba.gob.bo/que-visitar/",
+    "photo": "/nearby/sacaba-cretacico.jpg",
+    "photoSource": "https://sacaba.gob.bo/que-visitar/",
+    "photoProvider": "Gobierno Autónomo Municipal de Sacaba",
+    "photoWidth": 1000,
+    "photoHeight": 750,
+    "stayArea": "daytrip",
+    "rating": null,
+    "coordinates": {
+      "latitude": -17.3966157,
+      "longitude": -66.0527534
+    },
+    "content": {
+      "es": {
+        "title": "Parque Cretácico de Sacaba",
+        "intro": "Las esculturas a tamaño real permiten comparar el tricerátops con el mamut y explicar a los niños que vivieron en épocas distintas.",
+        "about": "Antes de seguir, toma como punto de observación Tricerátops y mamut.",
+        "highlight": "Tricerátops y mamut",
+        "hours": "Mar–dom 09:00–17:00. Lunes cerrado.",
+        "tickets": "Adultos Bs 5, niños Bs 2. Personas mayores gratis.",
+        "duration": "45–60 min",
+        "travel": "Desde Cochabamba, guarda «Av. Villazón km 10,5, rotonda de Huayllani» como último punto de llegada en Sacaba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra Tricerátops y mamut.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Av. Villazón km 10,5, rotonda de Huayllani».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación Tricerátops y mamut."
+        ]
+      },
+      "en": {
+        "title": "Sacaba Prehistoric Park",
+        "intro": "Life-size models let children compare a Triceratops with a mammoth and see that they lived in different periods.",
+        "about": "Before moving on, take a moment to observe Triceratops and mammoth.",
+        "highlight": "Triceratops and mammoth",
+        "hours": "Tue–Sun 09:00–17:00. Closed Monday.",
+        "tickets": "Adults Bs 5, children Bs 2. Free for older adults.",
+        "duration": "45–60 min",
+        "travel": "From Cochabamba, save “Av. Villazón km 10,5, rotonda de Huayllani” as your final waypoint in Sacaba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame Triceratops and mammoth.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Av. Villazón km 10,5, rotonda de Huayllani”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe Triceratops and mammoth."
+        ]
+      },
+      "zh": {
+        "title": "萨卡瓦史前公园",
+        "intro": "沿园路对比等比例的三角龙和猛犸象，给孩子讲讲它们为什么生活在不同时期。",
+        "about": "离开前多留片刻观察三角龙和猛犸象。",
+        "highlight": "三角龙和猛犸象",
+        "hours": "周二至周日 09:00–17:00，周一关闭。",
+        "tickets": "成人 5 玻利维亚诺，儿童 2 玻利维亚诺，老年人免费。",
+        "duration": "45–60 分钟",
+        "travel": "从科恰班巴出发，先标记 「Av. Villazón km 10,5, rotonda de Huayllani」（Sacaba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下三角龙和猛犸象。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Gobierno Autónomo Municipal de Sacaba 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Av. Villazón km 10,5, rotonda de Huayllani」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察三角龙和猛犸象。"
+        ]
+      },
+      "qu": {
+        "title": "Sacaba ñawpa uywakunap parken",
+        "intro": "Hatun rikuchina uywakunapi tricerátopsta mamutwan tupachiy. Iskay huk pachakunapi kawsarqanku.",
+        "about": "Manaraq rispa Tricerátops mamutwan qhaway.",
+        "highlight": "Tricerátops mamutwan",
+        "hours": "Martes–domingo 09:00–17:00. Lunes wichqasqa.",
+        "tickets": "Hatun runa Bs 5, wawa Bs 2. Machu payakunapaq mana chaninchu.",
+        "duration": "45–60 chinin",
+        "travel": "Quchapampamanta riy, «Av. Villazón km 10,5, rotonda de Huayllani» kitita Sacaba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta Tricerátops mamutwan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Sacaba kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Av. Villazón km 10,5, rotonda de Huayllani» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa Tricerátops mamutwan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "sacaba-san-isidro",
+    "name": "Parque Ecoturístico Municipal San Isidro",
+    "area": "Sacaba",
+    "address": "Desvío norte en el km 35 de la carretera nueva a Santa Cruz",
+    "kind": "water",
+    "operator": "Gobierno Autónomo Municipal de Sacaba",
+    "source": "https://sacaba.gob.bo/san-isidro/",
+    "sourceName": "Gobierno Autónomo Municipal de Sacaba",
+    "managementSource": "https://sacaba.gob.bo/san-isidro/",
+    "visitSource": "https://sacaba.gob.bo/san-isidro/",
+    "photo": "/nearby/sacaba-san-isidro.jpg",
+    "photoSource": "https://sacaba.gob.bo/que-visitar/",
+    "photoProvider": "Gobierno Autónomo Municipal de Sacaba",
+    "photoWidth": 1000,
+    "photoHeight": 649,
+    "stayArea": "daytrip",
+    "rating": null,
+    "coordinates": {
+      "latitude": -17.407017488,
+      "longitude": -65.898182973
+    },
+    "content": {
+      "es": {
+        "title": "Parque Ecoturístico Municipal San Isidro",
+        "intro": "La laguna de altura y el galeón de la ribera dan dos perspectivas del mismo paisaje: primero desde tierra y después desde el agua si hay servicio de botes.",
+        "about": "Antes de seguir, toma como punto de observación galeón junto a la laguna.",
+        "highlight": "galeón junto a la laguna",
+        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Desvío norte en el km 35 de la carretera nueva a Santa Cruz» como último punto de llegada en Sacaba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra galeón junto a la laguna.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Desvío norte en el km 35 de la carretera nueva a Santa Cruz».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación galeón junto a la laguna."
+        ]
+      },
+      "en": {
+        "title": "San Isidro Municipal Ecotourism Park",
+        "intro": "The highland lake and its shore-side galleon offer two views of the same landscape: start on land, then take a boat if the service is running.",
+        "about": "Before moving on, take a moment to observe galleon by the lake.",
+        "highlight": "galleon by the lake",
+        "hours": "Plan a daytime visit and check access before leaving.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Desvío norte en el km 35 de la carretera nueva a Santa Cruz” as your final waypoint in Sacaba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame galleon by the lake.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Desvío norte en el km 35 de la carretera nueva a Santa Cruz”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe galleon by the lake."
+        ]
+      },
+      "zh": {
+        "title": "圣伊西德罗市立生态公园",
+        "intro": "先从岸上看高地湖面与仿古帆船，有游船服务时再从水上回望湖岸。",
+        "about": "离开前多留片刻观察湖边的仿古帆船。",
+        "highlight": "湖边的仿古帆船",
+        "hours": "安排白天参观，出发前查当天入口。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Desvío norte en el km 35 de la carretera nueva a Santa Cruz」（Sacaba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下湖边的仿古帆船。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Gobierno Autónomo Municipal de Sacaba 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Desvío norte en el km 35 de la carretera nueva a Santa Cruz」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察湖边的仿古帆船。"
+        ]
+      },
+      "qu": {
+        "title": "San Isidro kawsay parken",
+        "intro": "Hanaq quchata ñawpaq ñankunamanta qhaway. Bote kaptinqa, yakumanta qucha patata qhaway.",
+        "about": "Manaraq rispa qucha qayllapi galeón qhaway.",
+        "highlight": "qucha qayllapi galeón",
+        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Desvío norte en el km 35 de la carretera nueva a Santa Cruz» kitita Sacaba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta qucha qayllapi galeón fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Sacaba kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Desvío norte en el km 35 de la carretera nueva a Santa Cruz» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa qucha qayllapi galeón qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "la-pajcha-molino-blanco",
+    "name": "Cascada La Pajcha",
+    "area": "Sacaba",
+    "address": "Comunidad Molino Blanco, acceso por el sendero del río",
+    "kind": "mountain",
+    "operator": "Comunidad de Molino Blanco · Unidad de Turismo del Gobierno Autónomo Municipal de Sacaba",
+    "source": "https://sacaba.gob.bo/images/wsacaba/pdf/gaceta/poa/DOC-PTDI%202021-2025%20AJUSTADO.pdf#page=350",
+    "sourceName": "Gobierno Autónomo Municipal de Sacaba",
+    "managementSource": "https://sacaba.gob.bo/images/wsacaba/pdf/gaceta/poa/DOC-PTDI%202021-2025%20AJUSTADO.pdf#page=350",
+    "visitSource": "https://sacaba.gob.bo/images/wsacaba/pdf/gaceta/poa/DOC-PTDI%202021-2025%20AJUSTADO.pdf#page=350",
+    "photo": "/nearby/la-pajcha-molino-blanco.jpg",
+    "photoSource": "https://sacaba.gob.bo/que-visitar/",
+    "photoProvider": "Gobierno Autónomo Municipal de Sacaba",
+    "photoWidth": 1000,
+    "photoHeight": 650,
+    "stayArea": "daytrip",
+    "rating": null,
+    "coordinates": {
+      "latitude": -17.371330951,
+      "longitude": -65.985635573
+    },
+    "content": {
+      "es": {
+        "title": "Cascada La Pajcha",
+        "intro": "El agua de La Pajcha cae en la quebrada de Molino Blanco. Organiza con la comunidad la caminata por el cauce y usa el acceso considerado transitable ese día.",
+        "about": "Antes de seguir, toma como punto de observación cascada desde terreno firme.",
+        "highlight": "cascada desde terreno firme",
+        "hours": "Sal con luz de día y coordina el acceso con el responsable del lugar.",
+        "tickets": "Consulta las condiciones de ingreso y de guía antes de salir.",
+        "duration": "Reserva media jornada",
+        "travel": "Desde Cochabamba, guarda «Comunidad Molino Blanco, acceso por el sendero del río» como último punto de llegada en Sacaba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra cascada desde terreno firme.",
+        "advice": "Acuerda el punto de retorno y usa calzado con agarre.",
+        "management": "Responsable de la visita o del lugar: Comunidad de Molino Blanco · Unidad de Turismo del Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "¿Cómo organizo el regreso?",
+        "localAnswer": "Acuerda hora y lugar de recogida antes de comenzar y conserva tiempo de luz para volver.",
+        "route": [
+          "Empieza por el acceso en «Comunidad Molino Blanco, acceso por el sendero del río».",
+          "Desde la entrada usa únicamente el recorrido habilitado.",
+          "Antes de seguir, toma como punto de observación cascada desde terreno firme."
+        ]
+      },
+      "en": {
+        "title": "La Pajcha Waterfall",
+        "intro": "La Pajcha plunges into the Molino Blanco ravine. Arrange the riverbed walk locally and use the approach cleared for that day.",
+        "about": "Before moving on, take a moment to observe waterfall from firm ground.",
+        "highlight": "waterfall from firm ground",
+        "hours": "Set out in daylight and arrange access with the site’s operator.",
+        "tickets": "Confirm admission and guide arrangements before setting out.",
+        "duration": "Allow half a day",
+        "travel": "From Cochabamba, save “Comunidad Molino Blanco, acceso por el sendero del río” as your final waypoint in Sacaba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame waterfall from firm ground.",
+        "advice": "Agree on a turnaround point and wear shoes with grip.",
+        "management": "Site or visitor contact: Comunidad de Molino Blanco · Unidad de Turismo del Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "How should I arrange the return?",
+        "localAnswer": "Set a pickup point and time first and keep enough daylight for the return.",
+        "route": [
+          "Start at the access near “Comunidad Molino Blanco, acceso por el sendero del río”.",
+          "From the entrance, follow only the route open to visitors.",
+          "Before moving on, take a moment to observe waterfall from firm ground."
+        ]
+      },
+      "zh": {
+        "title": "拉帕查瀑布",
+        "intro": "瀑布落入莫利诺布兰科峡谷。先向社区确认当天可走的线路，再决定是否沿河床进谷。",
+        "about": "离开前多留片刻观察坚实地面上的瀑布视角。",
+        "highlight": "坚实地面上的瀑布视角",
+        "hours": "白天出发，先和管理方确认入口及当天通行安排。",
+        "tickets": "出发前查询入场和向导安排。",
+        "duration": "预留半天",
+        "travel": "从科恰班巴出发，先标记 「Comunidad Molino Blanco, acceso por el sendero del río」（Sacaba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下坚实地面上的瀑布视角。",
+        "advice": "先约定折返点，穿防滑鞋。",
+        "management": "景点或参观事务由 Comunidad de Molino Blanco · Unidad de Turismo del Gobierno Autónomo Municipal de Sacaba 负责。",
+        "localQuestion": "回程怎么安排？",
+        "localAnswer": "进景区前约好接车地点和时间，留足日照时间返回。",
+        "route": [
+          "从 「Comunidad Molino Blanco, acceso por el sendero del río」 一带的入口开始。",
+          "从入口走当天开放的线路。",
+          "离开前多留片刻观察坚实地面上的瀑布视角。"
+        ]
+      },
+      "qu": {
+        "title": "La Pajcha phaqcha",
+        "intro": "La Pajchaqa Molino Blanco wayq’uman urman. Chay llaqtapi kunan purinapaq allin ñanta tapuy.",
+        "about": "Manaraq rispa phaqchata takyasqa pampamanta qhaway.",
+        "highlight": "phaqchata takyasqa pampamanta",
+        "hours": "P’unchaw riy, kamachiqwan yaykuna ñanta tapuy.",
+        "tickets": "Manaraq rispa yaykunata pusariqtawan tapuy.",
+        "duration": "Kuskan p’unchawta saqiy",
+        "travel": "Quchapampamanta riy, «Comunidad Molino Blanco, acceso por el sendero del río» kitita Sacaba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta phaqchata takyasqa pampamanta fotota hurquy.",
+        "advice": "Maypi kutinaykita niy, takyasqa sapatuta churakuy.",
+        "management": "Kay kitita Comunidad de Molino Blanco · Unidad de Turismo del Gobierno Autónomo Municipal de Sacaba kamachin.",
+        "localQuestion": "Imaynataq kutimusaq?",
+        "localAnswer": "Manaraq rispa maypi hayk’ap kutinaykita rimay. Inti kachkaptin kutimuy.",
+        "route": [
+          "«Comunidad Molino Blanco, acceso por el sendero del río» kitipa punkunpi qallariy.",
+          "Punkumanta kichasqa ñantalla puriy.",
+          "Manaraq rispa phaqchata takyasqa pampamanta qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "arocagua",
+    "name": "Parque Metropolitano Arocagua",
+    "area": "Sacaba",
+    "address": "Arocagua, al norte de Av. Circunvalación",
+    "kind": "park",
+    "operator": "Gobierno Autónomo Municipal de Sacaba",
+    "source": "https://sacaba.gob.bo/que-visitar/",
+    "sourceName": "Gobierno Autónomo Municipal de Sacaba",
+    "managementSource": "https://sacaba.gob.bo/que-visitar/",
+    "visitSource": "https://sacaba.gob.bo/que-visitar/",
+    "photo": "/nearby/arocagua.jpg",
+    "photoSource": "https://sacaba.gob.bo/que-visitar/",
+    "photoProvider": "Gobierno Autónomo Municipal de Sacaba",
+    "photoWidth": 1000,
+    "photoHeight": 650,
+    "stayArea": "daytrip",
+    "rating": null,
+    "coordinates": {
+      "latitude": -17.364711744,
+      "longitude": -66.104849462
+    },
+    "content": {
+      "es": {
+        "title": "Parque Metropolitano Arocagua",
+        "intro": "Los senderos pasan del área de recreo al eucaliptal de Arocagua. Deja el paseo hacia Wara Wara para una visita con tiempo suficiente de regreso.",
+        "about": "Antes de seguir, toma como punto de observación eucaliptos junto al sendero.",
+        "highlight": "eucaliptos junto al sendero",
+        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Arocagua, al norte de Av. Circunvalación» como último punto de llegada en Sacaba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra eucaliptos junto al sendero.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Arocagua, al norte de Av. Circunvalación».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación eucaliptos junto al sendero."
+        ]
+      },
+      "en": {
+        "title": "Arocagua Metropolitan Park",
+        "intro": "Paths lead from the picnic area into Arocagua’s eucalyptus woodland. Save the walk towards Wara Wara for a visit with time to return.",
+        "about": "Before moving on, take a moment to observe eucalypts beside the path.",
+        "highlight": "eucalypts beside the path",
+        "hours": "Plan a daytime visit and check access before leaving.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Arocagua, al norte de Av. Circunvalación” as your final waypoint in Sacaba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame eucalypts beside the path.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Arocagua, al norte de Av. Circunvalación”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe eucalypts beside the path."
+        ]
+      },
+      "zh": {
+        "title": "阿罗卡瓜都会公园",
+        "intro": "从野餐区走入阿罗卡瓜的桉树林，时间充裕再继续往瓦拉瓦拉方向，留足回程时间。",
+        "about": "离开前多留片刻观察步道旁的桉树林。",
+        "highlight": "步道旁的桉树林",
+        "hours": "安排白天参观，出发前查当天入口。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Arocagua, al norte de Av. Circunvalación」（Sacaba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下步道旁的桉树林。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Gobierno Autónomo Municipal de Sacaba 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Arocagua, al norte de Av. Circunvalación」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察步道旁的桉树林。"
+        ]
+      },
+      "qu": {
+        "title": "Arocagua parken",
+        "intro": "Samana pampamanta eucalipto sach’akunaman puriy. Wara Waraman rinaykipaq kutimuna pachata saqiy.",
+        "about": "Manaraq rispa ñan qayllapi eucalipto sach’akuna qhaway.",
+        "highlight": "ñan qayllapi eucalipto sach’akuna",
+        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Arocagua, al norte de Av. Circunvalación» kitita Sacaba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta ñan qayllapi eucalipto sach’akuna fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Sacaba kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Arocagua, al norte de Av. Circunvalación» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa ñan qayllapi eucalipto sach’akuna qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "molinos-chinata",
+    "name": "Molinos de Agua de Chiñata",
+    "area": "Sacaba",
+    "address": "Molino Blanco, distrito rural Chiñata",
+    "kind": "heritage",
+    "operator": "Secretaría de Cultura y Turismo de la comunidad de Molino Blanco",
+    "source": "https://www.lostiempos.com/actualidad/cochabamba/20230416/molinos-piedra-sacaba-prueba-que-cochabamba-fue-granero-bolivia",
+    "sourceName": "Los Tiempos · Comunidad de Molino Blanco",
+    "managementSource": "https://www.lostiempos.com/actualidad/cochabamba/20230416/molinos-piedra-sacaba-prueba-que-cochabamba-fue-granero-bolivia",
+    "visitSource": "https://www.lostiempos.com/actualidad/cochabamba/20230416/molinos-piedra-sacaba-prueba-que-cochabamba-fue-granero-bolivia",
+    "photo": "/nearby/molinos-chinata.jpg",
+    "photoSource": "https://sacaba.gob.bo/que-visitar/",
+    "photoProvider": "Gobierno Autónomo Municipal de Sacaba",
+    "photoWidth": 1000,
+    "photoHeight": 650,
+    "stayArea": "daytrip",
+    "rating": null,
+    "coordinates": {
+      "latitude": -17.395773703,
+      "longitude": -65.987413933
+    },
+    "content": {
+      "es": {
+        "title": "Molinos de Agua de Chiñata",
+        "intro": "Los molinos republicanos aprovechaban el agua para moler maíz y trigo. Sigue el canal hasta el edificio y pregunta a la familia molinera cuándo se puede ver la molienda.",
+        "about": "Antes de seguir, toma como punto de observación canal y puerta del molino.",
+        "highlight": "canal y puerta del molino",
+        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Molino Blanco, distrito rural Chiñata» como último punto de llegada en Sacaba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra canal y puerta del molino.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Secretaría de Cultura y Turismo de la comunidad de Molino Blanco.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Molino Blanco, distrito rural Chiñata».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación canal y puerta del molino."
+        ]
+      },
+      "en": {
+        "title": "Chiñata Watermills",
+        "intro": "The Republican-era mills used water to grind maize and wheat. Follow the channel to the building and ask the milling family when you can see it operate.",
+        "about": "Before moving on, take a moment to observe channel and mill door.",
+        "highlight": "channel and mill door",
+        "hours": "Plan a daytime visit and check access before leaving.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Molino Blanco, distrito rural Chiñata” as your final waypoint in Sacaba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame channel and mill door.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Secretaría de Cultura y Turismo de la comunidad de Molino Blanco.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Molino Blanco, distrito rural Chiñata”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe channel and mill door."
+        ]
+      },
+      "zh": {
+        "title": "奇尼亚塔水磨坊",
+        "intro": "这些共和时期的磨坊借水力磨玉米和小麦。沿水渠看到磨坊后，向磨坊人家了解什么时候能看到磨粮。",
+        "about": "离开前多留片刻观察水渠与磨坊正门。",
+        "highlight": "水渠与磨坊正门",
+        "hours": "安排白天参观，出发前查当天入口。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Molino Blanco, distrito rural Chiñata」（Sacaba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下水渠与磨坊正门。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Secretaría de Cultura y Turismo de la comunidad de Molino Blanco 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Molino Blanco, distrito rural Chiñata」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察水渠与磨坊正门。"
+        ]
+      },
+      "qu": {
+        "title": "Chiñata yaku kutanakuna",
+        "intro": "Kay ñawpa kutanakuna yakuwan sarata trigotawan kutarqanku. Yaku ñanta qatispa familianmanta kutay pachata tapuy.",
+        "about": "Manaraq rispa yaku ñan kutana punkuwan qhaway.",
+        "highlight": "yaku ñan kutana punkuwan",
+        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Molino Blanco, distrito rural Chiñata» kitita Sacaba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta yaku ñan kutana punkuwan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Secretaría de Cultura y Turismo de la comunidad de Molino Blanco kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Molino Blanco, distrito rural Chiñata» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa yaku ñan kutana punkuwan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "casa-consistorial-sacaba",
+    "name": "Museo Municipal Casa Consistorial de Sacaba",
+    "area": "Sacaba",
+    "address": "Acera este de Plaza 6 de Agosto",
+    "kind": "museum",
+    "operator": "Gobierno Autónomo Municipal de Sacaba",
+    "source": "https://sacaba.gob.bo/images/wsacaba/pdf/gaceta/poa/DOC-PTDI%202021-2025%20AJUSTADO.pdf#page=259",
+    "sourceName": "Gobierno Autónomo Municipal de Sacaba",
+    "managementSource": "https://sacaba.gob.bo/images/wsacaba/pdf/gaceta/poa/DOC-PTDI%202021-2025%20AJUSTADO.pdf#page=259",
+    "visitSource": "https://sacaba.gob.bo/images/wsacaba/pdf/gaceta/poa/DOC-PTDI%202021-2025%20AJUSTADO.pdf#page=259",
+    "photo": "/nearby/casa-consistorial-sacaba.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museo_Municipal_de_Sacaba.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 720,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Museo Municipal Casa Consistorial de Sacaba",
+        "intro": "El antiguo ayuntamiento de 1902 conserva balcones de hierro y arcos de medio punto. Las salas acercan al visitante a la arqueología y las tradiciones de Sacaba.",
+        "about": "Antes de seguir, toma como punto de observación balcones de hierro y arcos.",
+        "highlight": "balcones de hierro y arcos",
+        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Acera este de Plaza 6 de Agosto» como último punto de llegada en Sacaba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra balcones de hierro y arcos.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Acera este de Plaza 6 de Agosto».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación balcones de hierro y arcos."
+        ]
+      },
+      "en": {
+        "title": "Sacaba Municipal Museum",
+        "intro": "The 1902 town hall retains iron balconies and rounded arches. Its galleries introduce Sacaba’s archaeology and traditions.",
+        "about": "Before moving on, take a moment to observe iron balconies and arches.",
+        "highlight": "iron balconies and arches",
+        "hours": "Plan a daytime visit and check access before leaving.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Acera este de Plaza 6 de Agosto” as your final waypoint in Sacaba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame iron balconies and arches.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Gobierno Autónomo Municipal de Sacaba.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Acera este de Plaza 6 de Agosto”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe iron balconies and arches."
+        ]
+      },
+      "zh": {
+        "title": "萨卡瓦市立博物馆",
+        "intro": "1902 年兴建的老市政厅保留着铁艺阳台和半圆拱。走进展厅，可了解萨卡瓦的考古发现与地方传统。",
+        "about": "离开前多留片刻观察铁艺阳台与拱门。",
+        "highlight": "铁艺阳台与拱门",
+        "hours": "安排白天参观，出发前查当天入口。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Acera este de Plaza 6 de Agosto」（Sacaba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下铁艺阳台与拱门。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Gobierno Autónomo Municipal de Sacaba 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Acera este de Plaza 6 de Agosto」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察铁艺阳台与拱门。"
+        ]
+      },
+      "qu": {
+        "title": "Sacaba llaqtap museon",
+        "intro": "1902 watapi ruwasqa kamachina wasipi q’illay balkonkuna muyu punkukunawan kanku. Ukhupi Sacabapa ñawpa kawsayninta riqsiy.",
+        "about": "Manaraq rispa q’illay balkonkuna muyu punkukunawan qhaway.",
+        "highlight": "q’illay balkonkuna muyu punkukunawan",
+        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Acera este de Plaza 6 de Agosto» kitita Sacaba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta q’illay balkonkuna muyu punkukunawan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Sacaba kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Acera este de Plaza 6 de Agosto» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa q’illay balkonkuna muyu punkukunawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "santuario-melga",
+    "name": "Santuario de Nuestra Señora de los Ángeles de Melga",
+    "area": "Sacaba",
+    "address": "Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz",
+    "kind": "church",
+    "operator": "Parroquia Nuestra Señora de los Ángeles de Melga",
+    "source": "https://yachay.ucb.edu.bo/a/article/download/145/182/312#page=5",
+    "sourceName": "Universidad Católica Boliviana · Yachay",
+    "managementSource": "https://yachay.ucb.edu.bo/a/article/download/145/182/312#page=5",
+    "visitSource": "https://yachay.ucb.edu.bo/a/article/download/145/182/312#page=5",
+    "photo": "/nearby/santuario-melga.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Id%C3%ADlico_templo_de_Piedra_en_Melga.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 640,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Santuario de Nuestra Señora de los Ángeles de Melga",
+        "intro": "El santuario de piedra destaca sobre la pradera de Melga. En el altar, las flores y las ofrendas explican por qué sigue siendo un destino de peregrinación.",
+        "about": "Antes de seguir, toma como punto de observación templo de piedra y pradera.",
+        "highlight": "templo de piedra y pradera",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz» como último punto de llegada en Sacaba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra templo de piedra y pradera.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia Nuestra Señora de los Ángeles de Melga.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación templo de piedra y pradera."
+        ]
+      },
+      "en": {
+        "title": "Our Lady of the Angels Sanctuary, Melga",
+        "intro": "The stone sanctuary stands above Melga’s meadow. Flowers and votive offerings by the altar show why it remains a pilgrimage destination.",
+        "about": "Before moving on, take a moment to observe stone church and meadow.",
+        "highlight": "stone church and meadow",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz” as your final waypoint in Sacaba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame stone church and meadow.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia Nuestra Señora de los Ángeles de Melga.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe stone church and meadow."
+        ]
+      },
+      "zh": {
+        "title": "梅尔加天使圣母朝圣堂",
+        "intro": "石砌朝圣堂矗立在梅尔加草地旁。祭坛边的鲜花与奉献物，体现了当地延续至今的朝圣传统。",
+        "about": "离开前多留片刻观察石砌教堂与草地。",
+        "highlight": "石砌教堂与草地",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz」（Sacaba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下石砌教堂与草地。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia Nuestra Señora de los Ángeles de Melga 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察石砌教堂与草地。"
+        ]
+      },
+      "qu": {
+        "title": "Melga Nuestra Señora de los Ángeles yupaychana wasi",
+        "intro": "Rumi yupaychana wasiqa Melga pampapi rikukun. Altarpi t’ikakuna quykunawan kunan yupaychayta rikuchinku.",
+        "about": "Manaraq rispa rumi iglesia q’achu pampawan qhaway.",
+        "highlight": "rumi iglesia q’achu pampawan",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz» kitita Sacaba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta rumi iglesia q’achu pampawan fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia Nuestra Señora de los Ángeles de Melga kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Melga, distrito Ucuchi, carretera Cochabamba–Santa Cruz» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa rumi iglesia q’achu pampawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "templo-colomi",
+    "name": "Templo de San Isidro de Colomi",
+    "area": "Colomi",
+    "address": "Plaza Principal de Colomi",
+    "kind": "church",
+    "operator": "Parroquia San Isidro de Colomi",
+    "source": "https://www.websolidale.org/progetti-iniziative-solidali/ricostruzione-del-centro-sportivo-della-parrocchia-san-isidro-di-colomi-bolivia/",
+    "sourceName": "WebSolidale · Parroquia San Isidro",
+    "managementSource": "https://www.websolidale.org/progetti-iniziative-solidali/ricostruzione-del-centro-sportivo-della-parrocchia-san-isidro-di-colomi-bolivia/",
+    "visitSource": "https://www.websolidale.org/progetti-iniziative-solidali/ricostruzione-del-centro-sportivo-della-parrocchia-san-isidro-di-colomi-bolivia/",
+    "photo": "/nearby/templo-colomi.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_colomi.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 900,
+    "photoHeight": 900,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo de San Isidro de Colomi",
+        "intro": "La parroquia de San Isidro tiene su sede en la plaza principal de Colomi. La advocación del patrono de los agricultores enlaza el templo con la vida agraria del municipio.",
+        "about": "Antes de seguir, toma como punto de observación fachada desde la plaza.",
+        "highlight": "fachada desde la plaza",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Plaza Principal de Colomi» como último punto de llegada en Colomi. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra fachada desde la plaza.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia San Isidro de Colomi.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Plaza Principal de Colomi».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación fachada desde la plaza."
+        ]
+      },
+      "en": {
+        "title": "San Isidro Church, Colomi",
+        "intro": "San Isidro parish sits on Colomi’s main square. Its dedication to the patron saint of farmers ties the church to local farming life.",
+        "about": "Before moving on, take a moment to observe front from the square.",
+        "highlight": "front from the square",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Plaza Principal de Colomi” as your final waypoint in Colomi. Continue on foot from there.",
+        "photo": "From a permitted spot, frame front from the square.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia San Isidro de Colomi.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Plaza Principal de Colomi”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe front from the square."
+        ]
+      },
+      "zh": {
+        "title": "科洛米圣伊西德罗教堂",
+        "intro": "教堂位于科洛米主广场，供奉农民主保圣人圣伊西德罗，和当地农业生活关系密切。",
+        "about": "离开前多留片刻观察主广场上的教堂正面。",
+        "highlight": "主广场上的教堂正面",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Plaza Principal de Colomi」（Colomi）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下主广场上的教堂正面。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia San Isidro de Colomi 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Plaza Principal de Colomi」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察主广场上的教堂正面。"
+        ]
+      },
+      "qu": {
+        "title": "Colomi San Isidro iglesia",
+        "intro": "San Isidro parroquiaqa Colomi hatun plasapi kachkan. Chakra llamk’aqkunap santonmi, chayrayku llaqtap chakra kawsayninwan tinkun.",
+        "about": "Manaraq rispa iglesiapa ñawpaqin plasamanta qhaway.",
+        "highlight": "iglesiapa ñawpaqin plasamanta",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Plaza Principal de Colomi» kitita Colomi llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta iglesiapa ñawpaqin plasamanta fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia San Isidro de Colomi kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Plaza Principal de Colomi» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa iglesiapa ñawpaqin plasamanta qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "laguna-corani",
+    "name": "Embalse de Corani",
+    "area": "Colomi",
+    "address": "Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz",
+    "kind": "water",
+    "operator": "ENDE Corani S.A.",
+    "source": "https://www.ende.bo/public/publicaciones/pdf/rpcf_2025_final.pdf#page=108",
+    "sourceName": "ENDE Corporación",
+    "managementSource": "https://www.ende.bo/public/publicaciones/pdf/rpcf_2025_final.pdf#page=108",
+    "visitSource": "https://www.ende.bo/public/publicaciones/pdf/rpcf_2025_final.pdf#page=108",
+    "photo": "/nearby/laguna-corani.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Corani.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 649,
+    "photoHeight": 900,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Embalse de Corani",
+        "intro": "Corani almacena agua para la generación hidroeléctrica. Desde la orilla se distinguen la lámina de agua, las laderas de la cuenca y la escala del embalse.",
+        "about": "Antes de seguir, toma como punto de observación orilla y laderas de la cuenca.",
+        "highlight": "orilla y laderas de la cuenca",
+        "hours": "Visita de día desde un acceso público de la orilla.",
+        "tickets": "Revisa por separado cualquier servicio que contrates en la ribera.",
+        "duration": "30–60 min",
+        "travel": "Desde Cochabamba, guarda «Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz» como último punto de llegada en Colomi. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra orilla y laderas de la cuenca.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "ENDE Corani gestiona el embalse hidroeléctrico. Para recorrer la ribera utiliza un acceso abierto al público.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación orilla y laderas de la cuenca."
+        ]
+      },
+      "en": {
+        "title": "Corani Reservoir",
+        "intro": "Corani stores water for hydroelectric generation. The public shore gives a view of the water, the surrounding slopes and the scale of the reservoir.",
+        "about": "Before moving on, take a moment to observe shoreline and the basin slopes.",
+        "highlight": "shoreline and the basin slopes",
+        "hours": "Visit in daylight from a public shore access.",
+        "tickets": "Check prices separately for any services you use along the shore.",
+        "duration": "30–60 min",
+        "travel": "From Cochabamba, save “Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz” as your final waypoint in Colomi. Continue on foot from there.",
+        "photo": "From a permitted spot, frame shoreline and the basin slopes.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "ENDE Corani operates the hydroelectric reservoir. Use a public access point to visit the shore.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe shoreline and the basin slopes."
+        ]
+      },
+      "zh": {
+        "title": "科拉尼水库",
+        "intro": "科拉尼水库为水力发电蓄水。从可公开到达的岸边看湖面和周围山坡，最容易感受水库的尺度。",
+        "about": "离开前多留片刻观察湖岸与流域山坡。",
+        "highlight": "湖岸与流域山坡",
+        "hours": "白天从允许公众到达的岸边游览。",
+        "tickets": "如使用岸边经营服务，请向各经营点查询费用。",
+        "duration": "30–60 分钟",
+        "travel": "从科恰班巴出发，先标记 「Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz」（Colomi）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下湖岸与流域山坡。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "水力发电水库由 ENDE Corani 运营。游览请从允许公众到达的岸边入口进入。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察湖岸与流域山坡。"
+        ]
+      },
+      "qu": {
+        "title": "Corani qucha",
+        "intro": "Corani quchapi kallpa ruwanapaq yakuta waqaychanku. Qucha patamanta yakuta urqukunatawan qhaway.",
+        "about": "Manaraq rispa qucha pata urqukunawan qhaway.",
+        "highlight": "qucha pata urqukunawan",
+        "hours": "P’unchaw runakunapa yaykunan qucha patamanta watukuy.",
+        "tickets": "Qucha patapi ima servicionpa chaninta sapanmanta tapuy.",
+        "duration": "30–60 chinin",
+        "travel": "Quchapampamanta riy, «Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz» kitita Colomi llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta qucha pata urqukunawan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "ENDE Corani kallpa ruwana quchata kamachin. Runakunapa kichasqa punkunmanta qucha pataman riy.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Orilla de Colomi, carretera nueva Cochabamba–Santa Cruz» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa qucha pata urqukunawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "incachaca",
+    "name": "Parque Ecológico de Incachaca",
+    "area": "Colomi",
+    "address": "Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz",
+    "kind": "mountain",
+    "operator": "Gobierno Autónomo Municipal de Colomi",
+    "source": "https://www.conservation.org/docs/default-source/bolivia-documents/atlas-de-las-%C3%A1reas-protegidas-municipales-de-bolivia-2022.pdf#page=62",
+    "sourceName": "Atlas de las áreas protegidas municipales de Bolivia · Colomi",
+    "managementSource": "https://www.conservation.org/docs/default-source/bolivia-documents/atlas-de-las-%C3%A1reas-protegidas-municipales-de-bolivia-2022.pdf#page=62",
+    "visitSource": "https://www.conservation.org/docs/default-source/bolivia-documents/atlas-de-las-%C3%A1reas-protegidas-municipales-de-bolivia-2022.pdf#page=62",
+    "photo": "/nearby/incachaca.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Incachaca.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 720,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Parque Ecológico de Incachaca",
+        "intro": "En el bosque húmedo de Incachaca, el cauce y las pasarelas enlazan el paisaje con un sitio arqueológico declarado patrimonio cultural de Bolivia.",
+        "about": "Antes de seguir, toma como punto de observación cauce y pasarelas en el bosque.",
+        "highlight": "cauce y pasarelas en el bosque",
+        "hours": "Sal con luz de día y coordina el acceso con el responsable del lugar.",
+        "tickets": "Consulta las condiciones de ingreso y de guía antes de salir.",
+        "duration": "Reserva media jornada",
+        "travel": "Desde Cochabamba, guarda «Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz» como último punto de llegada en Colomi. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra cauce y pasarelas en el bosque.",
+        "advice": "Acuerda el punto de retorno y usa calzado con agarre.",
+        "management": "Responsable de la visita o del lugar: Gobierno Autónomo Municipal de Colomi.",
+        "localQuestion": "¿Cómo organizo el regreso?",
+        "localAnswer": "Acuerda hora y lugar de recogida antes de comenzar y conserva tiempo de luz para volver.",
+        "route": [
+          "Empieza por el acceso en «Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz».",
+          "Desde la entrada usa únicamente el recorrido habilitado.",
+          "Antes de seguir, toma como punto de observación cauce y pasarelas en el bosque."
+        ]
+      },
+      "en": {
+        "title": "Incachaca Ecological Park",
+        "intro": "In Incachaca’s humid forest, the river and walkways connect the landscape to an archaeological site protected as Bolivian cultural heritage.",
+        "about": "Before moving on, take a moment to observe river and forest walkways.",
+        "highlight": "river and forest walkways",
+        "hours": "Set out in daylight and arrange access with the site’s operator.",
+        "tickets": "Confirm admission and guide arrangements before setting out.",
+        "duration": "Allow half a day",
+        "travel": "From Cochabamba, save “Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz” as your final waypoint in Colomi. Continue on foot from there.",
+        "photo": "From a permitted spot, frame river and forest walkways.",
+        "advice": "Agree on a turnaround point and wear shoes with grip.",
+        "management": "Site or visitor contact: Gobierno Autónomo Municipal de Colomi.",
+        "localQuestion": "How should I arrange the return?",
+        "localAnswer": "Set a pickup point and time first and keep enough daylight for the return.",
+        "route": [
+          "Start at the access near “Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz”.",
+          "From the entrance, follow only the route open to visitors.",
+          "Before moving on, take a moment to observe river and forest walkways."
+        ]
+      },
+      "zh": {
+        "title": "因卡查卡生态公园",
+        "intro": "在因卡查卡的湿润山林里，沿河道和步行设施认识这处列入玻利维亚文化遗产的考古景区。",
+        "about": "离开前多留片刻观察林间河道与步行栈道。",
+        "highlight": "林间河道与步行栈道",
+        "hours": "白天出发，先和管理方确认入口及当天通行安排。",
+        "tickets": "出发前查询入场和向导安排。",
+        "duration": "预留半天",
+        "travel": "从科恰班巴出发，先标记 「Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz」（Colomi）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下林间河道与步行栈道。",
+        "advice": "先约定折返点，穿防滑鞋。",
+        "management": "景点或参观事务由 Gobierno Autónomo Municipal de Colomi 负责。",
+        "localQuestion": "回程怎么安排？",
+        "localAnswer": "进景区前约好接车地点和时间，留足日照时间返回。",
+        "route": [
+          "从 「Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz」 一带的入口开始。",
+          "从入口走当天开放的线路。",
+          "离开前多留片刻观察林间河道与步行栈道。"
+        ]
+      },
+      "qu": {
+        "title": "Incachaca kawsay parken",
+        "intro": "Incachaca ukhu sach’a sach’api mayu ñankunawan Bolivia ñawpa kawsay kitiman apan.",
+        "about": "Manaraq rispa mayu sach’a sach’a ñankunawan qhaway.",
+        "highlight": "mayu sach’a sach’a ñankunawan",
+        "hours": "P’unchaw riy, kamachiqwan yaykuna ñanta tapuy.",
+        "tickets": "Manaraq rispa yaykunata pusariqtawan tapuy.",
+        "duration": "Kuskan p’unchawta saqiy",
+        "travel": "Quchapampamanta riy, «Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz» kitita Colomi llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta mayu sach’a sach’a ñankunawan fotota hurquy.",
+        "advice": "Maypi kutinaykita niy, takyasqa sapatuta churakuy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Colomi kamachin.",
+        "localQuestion": "Imaynataq kutimusaq?",
+        "localAnswer": "Manaraq rispa maypi hayk’ap kutinaykita rimay. Inti kachkaptin kutimuy.",
+        "route": [
+          "«Ruta a Incachaca, desvío de la carretera Cochabamba–Santa Cruz» kitipa punkunpi qallariy.",
+          "Punkumanta kichasqa ñantalla puriy.",
+          "Manaraq rispa mayu sach’a sach’a ñankunawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "repechon",
+    "name": "Cavernas del Repechón",
+    "area": "Villa Tunari",
+    "address": "Puesto de Control Guácharos, Parque Nacional Carrasco",
+    "kind": "mountain",
+    "operator": "Servicio Nacional de Áreas Protegidas — Parque Nacional Carrasco",
+    "source": "https://www.sernap.gob.bo/wp-content/uploads/sites/11/2018/08/ROTE-CARRASCO.pdf#page=16",
+    "sourceName": "SERNAP",
+    "managementSource": "https://www.sernap.gob.bo/wp-content/uploads/sites/11/2018/08/ROTE-CARRASCO.pdf#page=16",
+    "visitSource": "https://www.sernap.gob.bo/wp-content/uploads/sites/11/2018/08/ROTE-CARRASCO.pdf#page=16",
+    "photo": "/nearby/repechon.jpg",
+    "photoSource": "https://anabolivia.org/la-unica-ave-frugivora-nocturna-del-planeta-se-encuentra-en-el-parque-nacional-carrasco/",
+    "photoProvider": "Agencia de Noticias Ambientales",
+    "photoWidth": 1000,
+    "photoHeight": 563,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Cavernas del Repechón",
+        "intro": "Las cuevas protegen al guácharo, un ave nocturna que se alimenta de frutos. La visita guiada permite acercarse al hábitat siguiendo el recorrido autorizado del parque.",
+        "about": "Antes de seguir, toma como punto de observación entrada de la cueva sin flash.",
+        "highlight": "entrada de la cueva sin flash",
+        "hours": "Coordina el turno con el Parque Nacional Carrasco. Entra con el acompañamiento exigido por el parque.",
+        "tickets": "Consulta en el puesto de control por entradas y guía.",
+        "duration": "Reserva media jornada",
+        "travel": "Desde Cochabamba, guarda «Puesto de Control Guácharos, Parque Nacional Carrasco» como último punto de llegada en Villa Tunari. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra entrada de la cueva sin flash.",
+        "advice": "Acuerda el punto de retorno y usa calzado con agarre.",
+        "management": "Responsable de la visita o del lugar: Servicio Nacional de Áreas Protegidas — Parque Nacional Carrasco.",
+        "localQuestion": "¿Cómo organizo el regreso?",
+        "localAnswer": "Acuerda hora y lugar de recogida antes de comenzar y conserva tiempo de luz para volver.",
+        "route": [
+          "Empieza por el acceso en «Puesto de Control Guácharos, Parque Nacional Carrasco».",
+          "Desde la entrada usa únicamente el recorrido habilitado.",
+          "Antes de seguir, toma como punto de observación entrada de la cueva sin flash."
+        ]
+      },
+      "en": {
+        "title": "Repechón Caves",
+        "intro": "The caves protect the oilbird, a nocturnal fruit eater. A guided visit brings you near its habitat along the park’s authorised route.",
+        "about": "Before moving on, take a moment to observe cave entrance without flash.",
+        "highlight": "cave entrance without flash",
+        "hours": "Arrange your slot with Carrasco National Park. Enter with the escort required by the park.",
+        "tickets": "Ask the control post about admission and guiding.",
+        "duration": "Allow half a day",
+        "travel": "From Cochabamba, save “Puesto de Control Guácharos, Parque Nacional Carrasco” as your final waypoint in Villa Tunari. Continue on foot from there.",
+        "photo": "From a permitted spot, frame cave entrance without flash.",
+        "advice": "Agree on a turnaround point and wear shoes with grip.",
+        "management": "Site or visitor contact: Servicio Nacional de Áreas Protegidas — Parque Nacional Carrasco.",
+        "localQuestion": "How should I arrange the return?",
+        "localAnswer": "Set a pickup point and time first and keep enough daylight for the return.",
+        "route": [
+          "Start at the access near “Puesto de Control Guácharos, Parque Nacional Carrasco”.",
+          "From the entrance, follow only the route open to visitors.",
+          "Before moving on, take a moment to observe cave entrance without flash."
+        ]
+      },
+      "zh": {
+        "title": "雷佩琼洞穴",
+        "intro": "洞穴保护夜间活动、以果实为食的油鸱。跟随向导从公园批准的路线接近栖息地。",
+        "about": "离开前多留片刻观察关闭闪光灯拍摄洞口。",
+        "highlight": "关闭闪光灯拍摄洞口",
+        "hours": "先与卡拉斯科国家公园安排时段，按规定由人员陪同进入。",
+        "tickets": "门票和向导安排请向管理站查询。",
+        "duration": "预留半天",
+        "travel": "从科恰班巴出发，先标记 「Puesto de Control Guácharos, Parque Nacional Carrasco」（Villa Tunari）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下关闭闪光灯拍摄洞口。",
+        "advice": "先约定折返点，穿防滑鞋。",
+        "management": "景点或参观事务由 Servicio Nacional de Áreas Protegidas — Parque Nacional Carrasco 负责。",
+        "localQuestion": "回程怎么安排？",
+        "localAnswer": "进景区前约好接车地点和时间，留足日照时间返回。",
+        "route": [
+          "从 「Puesto de Control Guácharos, Parque Nacional Carrasco」 一带的入口开始。",
+          "从入口走当天开放的线路。",
+          "离开前多留片刻观察关闭闪光灯拍摄洞口。"
+        ]
+      },
+      "qu": {
+        "title": "Repechón mach’aykuna",
+        "intro": "Kay mach’aykunapi tuta ruri mikhuq guácharo pisqu kawsan. Pusariqwan saqisqa ñanta puriy.",
+        "about": "Manaraq rispa mach’ay punku mana flashwan qhaway.",
+        "highlight": "mach’ay punku mana flashwan",
+        "hours": "Carrasco parquewan yaykuna pachata rimay. Kamachiqpa pusarisqanwan yaykuy.",
+        "tickets": "Qhawana wasipi yaykuna chaninta pusariqtawan tapuy.",
+        "duration": "Kuskan p’unchawta saqiy",
+        "travel": "Quchapampamanta riy, «Puesto de Control Guácharos, Parque Nacional Carrasco» kitita Villa Tunari llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta mach’ay punku mana flashwan fotota hurquy.",
+        "advice": "Maypi kutinaykita niy, takyasqa sapatuta churakuy.",
+        "management": "Kay kitita Servicio Nacional de Áreas Protegidas — Parque Nacional Carrasco kamachin.",
+        "localQuestion": "Imaynataq kutimusaq?",
+        "localAnswer": "Manaraq rispa maypi hayk’ap kutinaykita rimay. Inti kachkaptin kutimuy.",
+        "route": [
+          "«Puesto de Control Guácharos, Parque Nacional Carrasco» kitipa punkunpi qallariy.",
+          "Punkumanta kichasqa ñantalla puriy.",
+          "Manaraq rispa mach’ay punku mana flashwan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "qollqas-cotapachi",
+    "name": "Qollqas de Cotapachi",
+    "area": "Quillacollo",
+    "address": "Cotapachi, acceso a las qollqas al sur de Quillacollo",
+    "kind": "heritage",
+    "operator": "Gobierno Autónomo Municipal de Quillacollo",
+    "source": "https://quillacollo.gob.bo/images/ptdi/PTDI%20FINAL%202021-2025.pdf#page=260",
+    "sourceName": "Gobierno Autónomo Municipal de Quillacollo",
+    "managementSource": "https://quillacollo.gob.bo/images/ptdi/PTDI%20FINAL%202021-2025.pdf#page=260",
+    "visitSource": "https://quillacollo.gob.bo/images/ptdi/PTDI%20FINAL%202021-2025.pdf#page=260",
+    "photo": "/nearby/qollqas-cotapachi.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Amanecer_en_la_Qollqas_de_Cotapachi.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 642,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Qollqas de Cotapachi",
+        "intro": "Las bases circulares muestran cómo se distribuían los depósitos incas sobre la ladera. Observa las agrupaciones desde el sendero para reconocer el conjunto.",
+        "about": "Antes de seguir, toma como punto de observación bases circulares y ladera.",
+        "highlight": "bases circulares y ladera",
+        "hours": "Planifica una parada exterior durante el día. Consulta el acceso con el responsable antes de recorrer el recinto.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Cotapachi, acceso a las qollqas al sur de Quillacollo» como último punto de llegada en Quillacollo. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra bases circulares y ladera.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Gobierno Autónomo Municipal de Quillacollo.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Cotapachi, acceso a las qollqas al sur de Quillacollo».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación bases circulares y ladera."
+        ]
+      },
+      "en": {
+        "title": "Cotapachi Inca Storehouses",
+        "intro": "The circular foundations show how Inca storage buildings were arranged across the slope. Look at the groups from the trail to read the layout.",
+        "about": "Before moving on, take a moment to observe circular bases and hillside.",
+        "highlight": "circular bases and hillside",
+        "hours": "Plan a daytime exterior stop. Check access with the steward before entering the site.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Cotapachi, acceso a las qollqas al sur de Quillacollo” as your final waypoint in Quillacollo. Continue on foot from there.",
+        "photo": "From a permitted spot, frame circular bases and hillside.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Gobierno Autónomo Municipal de Quillacollo.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Cotapachi, acceso a las qollqas al sur de Quillacollo”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe circular bases and hillside."
+        ]
+      },
+      "zh": {
+        "title": "科塔帕奇印加粮仓",
+        "intro": "山坡上的圆形基座记录着印加人分布粮仓的方法。从步道观察成组遗迹，更容易看出整体格局。",
+        "about": "离开前多留片刻观察圆形基座与山坡。",
+        "highlight": "圆形基座与山坡",
+        "hours": "可安排白天从外围观看。入内前先向管理方确认通行安排。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Cotapachi, acceso a las qollqas al sur de Quillacollo」（Quillacollo）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下圆形基座与山坡。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Gobierno Autónomo Municipal de Quillacollo 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Cotapachi, acceso a las qollqas al sur de Quillacollo」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察圆形基座与山坡。"
+        ]
+      },
+      "qu": {
+        "title": "Cotapachi Inkap qullqakuna",
+        "intro": "Muyu rumikuna Inkap qullqakunapa siqinta rikuchinku. Ñanmanta huñusqa qullqakunata qhaway.",
+        "about": "Manaraq rispa muyu tiqsi urqu qhatanwan qhaway.",
+        "highlight": "muyu tiqsi urqu qhatanwan",
+        "hours": "P’unchaw hawanmanta qhaway. Ukhuman manaraq yaykuspa kamachiqta tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Cotapachi, acceso a las qollqas al sur de Quillacollo» kitita Quillacollo llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta muyu tiqsi urqu qhatanwan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Quillacollo kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Cotapachi, acceso a las qollqas al sur de Quillacollo» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa muyu tiqsi urqu qhatanwan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "termas-liriuni",
+    "name": "Aguas Termales de Liriuni",
+    "area": "Quillacollo",
+    "address": "Liriuni, camino a la cordillera del Tunari desde Quillacollo",
+    "kind": "water",
+    "operator": "Comunidad de Liriuni",
+    "source": "https://quillacollo.gob.bo/images/ptdi/PTDI%20FINAL%202021-2025.pdf#page=266",
+    "sourceName": "Gobierno Autónomo Municipal de Quillacollo",
+    "managementSource": "https://quillacollo.gob.bo/images/ptdi/PTDI%20FINAL%202021-2025.pdf#page=266",
+    "visitSource": "https://quillacollo.gob.bo/images/ptdi/PTDI%20FINAL%202021-2025.pdf#page=266",
+    "photo": "/nearby/termas-liriuni.jpg",
+    "photoSource": "https://munaypotosi.blogspot.com/2013/09/pasando-el-dia-por-cocha-quillacollo-y.html",
+    "photoProvider": "Munay Potosi",
+    "photoWidth": 1000,
+    "photoHeight": 750,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Aguas Termales de Liriuni",
+        "intro": "La comunidad de Liriuni organiza la visita al balneario de montaña. Úsalo como una parada de baños y descanso en la subida a la cordillera.",
+        "about": "Antes de seguir, toma como punto de observación balneario y entorno montañoso.",
+        "highlight": "balneario y entorno montañoso",
+        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Liriuni, camino a la cordillera del Tunari desde Quillacollo» como último punto de llegada en Quillacollo. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra balneario y entorno montañoso.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Comunidad de Liriuni.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Liriuni, camino a la cordillera del Tunari desde Quillacollo».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación balneario y entorno montañoso."
+        ]
+      },
+      "en": {
+        "title": "Liriuni Hot Springs",
+        "intro": "The Liriuni community runs this mountain bathing site. Plan it as a bathing and rest stop on the way into the range.",
+        "about": "Before moving on, take a moment to observe bathing site and mountain setting.",
+        "highlight": "bathing site and mountain setting",
+        "hours": "Plan a daytime visit and check access before leaving.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Liriuni, camino a la cordillera del Tunari desde Quillacollo” as your final waypoint in Quillacollo. Continue on foot from there.",
+        "photo": "From a permitted spot, frame bathing site and mountain setting.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Comunidad de Liriuni.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Liriuni, camino a la cordillera del Tunari desde Quillacollo”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe bathing site and mountain setting."
+        ]
+      },
+      "zh": {
+        "title": "利里乌尼温泉",
+        "intro": "温泉由利里乌尼社区经营，可作为上山途中泡温泉和休息的一站。",
+        "about": "离开前多留片刻观察温泉区与山地环境。",
+        "highlight": "温泉区与山地环境",
+        "hours": "安排白天参观，出发前查当天入口。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Liriuni, camino a la cordillera del Tunari desde Quillacollo」（Quillacollo）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下温泉区与山地环境。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Comunidad de Liriuni 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Liriuni, camino a la cordillera del Tunari desde Quillacollo」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察温泉区与山地环境。"
+        ]
+      },
+      "qu": {
+        "title": "Liriuni q’uñi yaku",
+        "intro": "Liriuni llaqta urqu armana wasita kamachin. Urquman rispa kaypi armakuy samayta ima ruway.",
+        "about": "Manaraq rispa armana wasi urqukunawan qhaway.",
+        "highlight": "armana wasi urqukunawan",
+        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Liriuni, camino a la cordillera del Tunari desde Quillacollo» kitita Quillacollo llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta armana wasi urqukunawan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Comunidad de Liriuni kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Liriuni, camino a la cordillera del Tunari desde Quillacollo» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa armana wasi urqukunawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "santiago-el-paso",
+    "name": "Templo del Apóstol Santiago de El Paso",
+    "area": "Quillacollo",
+    "address": "Acera norte de Plaza 27 de Mayo, El Paso",
+    "kind": "church",
+    "operator": "Parroquia Santiago Apóstol de El Paso",
+    "source": "https://infodecom.net/iglesia-de-cochabamba-en-el-valle-bajo/",
+    "sourceName": "INFODECOM · Vicaría del Valle Bajo",
+    "managementSource": "https://infodecom.net/iglesia-de-cochabamba-en-el-valle-bajo/",
+    "visitSource": "https://infodecom.net/iglesia-de-cochabamba-en-el-valle-bajo/",
+    "photo": "/nearby/santiago-el-paso.jpg",
+    "photoSource": "https://www.opinion.com.bo/articulo/informe-especial/parroquia-m-aacute-s-antigua-guarda-joyas-patrimoniales/20181111181900678708.html",
+    "photoProvider": "Opinión",
+    "photoWidth": 765,
+    "photoHeight": 508,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo del Apóstol Santiago de El Paso",
+        "intro": "El templo del lado norte de la plaza conserva la memoria de la antigua capilla de El Paso. El Señor del Buen Viaje es una de las devociones ligadas a la parroquia.",
+        "about": "Antes de seguir, toma como punto de observación fachada desde el lado norte de la plaza.",
+        "highlight": "fachada desde el lado norte de la plaza",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Acera norte de Plaza 27 de Mayo, El Paso» como último punto de llegada en Quillacollo. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra fachada desde el lado norte de la plaza.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia Santiago Apóstol de El Paso.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Acera norte de Plaza 27 de Mayo, El Paso».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación fachada desde el lado norte de la plaza."
+        ]
+      },
+      "en": {
+        "title": "Santiago Apóstol Church, El Paso",
+        "intro": "The church on the north side of the square recalls El Paso’s early chapel. The Lord of the Good Journey is one of the devotions associated with the parish.",
+        "about": "Before moving on, take a moment to observe frontage across the north side of the square.",
+        "highlight": "frontage across the north side of the square",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Acera norte de Plaza 27 de Mayo, El Paso” as your final waypoint in Quillacollo. Continue on foot from there.",
+        "photo": "From a permitted spot, frame frontage across the north side of the square.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia Santiago Apóstol de El Paso.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Acera norte de Plaza 27 de Mayo, El Paso”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe frontage across the north side of the square."
+        ]
+      },
+      "zh": {
+        "title": "埃尔帕索圣雅各伯教堂",
+        "intro": "广场北面的教堂承接了埃尔帕索早期礼拜堂的历史。堂区也延续着对旅途平安之主的敬礼。",
+        "about": "离开前多留片刻观察广场北侧的教堂立面。",
+        "highlight": "广场北侧的教堂立面",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Acera norte de Plaza 27 de Mayo, El Paso」（Quillacollo）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下广场北侧的教堂立面。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia Santiago Apóstol de El Paso 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Acera norte de Plaza 27 de Mayo, El Paso」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察广场北侧的教堂立面。"
+        ]
+      },
+      "qu": {
+        "title": "El Paso Santiago Apóstol iglesia",
+        "intro": "Plasapa norte ladonpi iglesia El Pasopa ñawpa kapillanmanta yuyachin. Señor del Buen Viaje kay parroquiapi yupaychasqa.",
+        "about": "Manaraq rispa plasapa norte ladonpi iglesia ñawpaqin qhaway.",
+        "highlight": "plasapa norte ladonpi iglesia ñawpaqin",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Acera norte de Plaza 27 de Mayo, El Paso» kitita Quillacollo llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta plasapa norte ladonpi iglesia ñawpaqin fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia Santiago Apóstol de El Paso kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Acera norte de Plaza 27 de Mayo, El Paso» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa plasapa norte ladonpi iglesia ñawpaqin qhaway."
+        ]
+      }
+    },
+    "coordinates": {
+      "latitude": -17.33731,
+      "longitude": -66.26533
+    }
+  },
+  {
+    "slug": "villa-albina",
+    "name": "Villa Albina de Pairumani",
+    "area": "Vinto",
+    "address": "Hacienda Pairumani, Villa Albina",
+    "kind": "house",
+    "operator": "Fundación Simón I. Patiño",
+    "source": "https://patino.org/es/lugares/villa-albina/",
+    "sourceName": "Fundación Simón I. Patiño",
+    "managementSource": "https://patino.org/es/lugares/villa-albina/",
+    "visitSource": "https://patino.org/es/lugares/villa-albina/",
+    "photo": "/nearby/villa-albina.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Villa_Albina_en_Cochabamba%2C_julio_2025_01.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 540,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Villa Albina de Pairumani",
+        "intro": "Simón I. Patiño encargó esta casa de campo en honor de Albina Rodríguez. Recorre la residencia para conocer la vida familiar detrás de la hacienda.",
+        "about": "Antes de seguir, toma como punto de observación casa de campo y jardín.",
+        "highlight": "casa de campo y jardín",
+        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Hacienda Pairumani, Villa Albina» como último punto de llegada en Vinto. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra casa de campo y jardín.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Fundación Simón I. Patiño.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Hacienda Pairumani, Villa Albina».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación casa de campo y jardín."
+        ]
+      },
+      "en": {
+        "title": "Villa Albina at Pairumani",
+        "intro": "Simón I. Patiño commissioned this country house in honour of Albina Rodríguez. Tour the residence to learn about the family behind the estate.",
+        "about": "Before moving on, take a moment to observe country house and garden.",
+        "highlight": "country house and garden",
+        "hours": "Plan a daytime visit and check access before leaving.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Hacienda Pairumani, Villa Albina” as your final waypoint in Vinto. Continue on foot from there.",
+        "photo": "From a permitted spot, frame country house and garden.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Fundación Simón I. Patiño.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Hacienda Pairumani, Villa Albina”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe country house and garden."
+        ]
+      },
+      "zh": {
+        "title": "派鲁马尼阿尔比娜别墅",
+        "intro": "西蒙·帕蒂尼奥为纪念阿尔比娜·罗德里格斯委建了这座乡间宅邸。参观时可以了解庄园背后的家族生活。",
+        "about": "离开前多留片刻观察乡间宅邸与花园。",
+        "highlight": "乡间宅邸与花园",
+        "hours": "安排白天参观，出发前查当天入口。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Hacienda Pairumani, Villa Albina」（Vinto）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下乡间宅邸与花园。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Fundación Simón I. Patiño 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Hacienda Pairumani, Villa Albina」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察乡间宅邸与花园。"
+        ]
+      },
+      "qu": {
+        "title": "Pairumani Villa Albina wasi",
+        "intro": "Simón I. Patiño kay chakra wasita Albina Rodríguezrayku ruwachirqan. Wasipi familianpa kawsayninta riqsiy.",
+        "about": "Manaraq rispa chakra wasi muyrantinwan qhaway.",
+        "highlight": "chakra wasi muyrantinwan",
+        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Hacienda Pairumani, Villa Albina» kitita Vinto llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta chakra wasi muyrantinwan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Fundación Simón I. Patiño kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Hacienda Pairumani, Villa Albina» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa chakra wasi muyrantinwan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "san-pedro-sipe-sipe",
+    "name": "Templo de San Pedro de Sipe Sipe",
+    "area": "Sipe Sipe",
+    "address": "Calle Eliodoro Neri, Plaza 14 de Septiembre",
+    "kind": "church",
+    "operator": "Parroquia San Pedro de Sipe Sipe",
+    "source": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=644674",
+    "sourceName": "Censo-Guía de Archivos de España e Iberoamérica",
+    "managementSource": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=644674",
+    "visitSource": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=644674",
+    "photo": "/nearby/san-pedro-sipe-sipe.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_del_Templo_de_San_Pedro_en_Sipe_Sipe.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 500,
+    "photoHeight": 375,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo de San Pedro de Sipe Sipe",
+        "intro": "La parroquia de Sipe Sipe conserva registros sacramentales que se remontan al siglo XVII. En la plaza, mira el marco de la portada y los balcones antes de acercarte al templo.",
+        "about": "Antes de seguir, toma como punto de observación marco de la portada y balcones.",
+        "highlight": "marco de la portada y balcones",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Calle Eliodoro Neri, Plaza 14 de Septiembre» como último punto de llegada en Sipe Sipe. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra marco de la portada y balcones.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia San Pedro de Sipe Sipe.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Calle Eliodoro Neri, Plaza 14 de Septiembre».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación marco de la portada y balcones."
+        ]
+      },
+      "en": {
+        "title": "San Pedro Church, Sipe Sipe",
+        "intro": "The Sipe Sipe parish preserves sacramental records from the seventeenth century. From the square, look at the portal surround and balconies before approaching.",
+        "about": "Before moving on, take a moment to observe portal surround and balconies.",
+        "highlight": "portal surround and balconies",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Calle Eliodoro Neri, Plaza 14 de Septiembre” as your final waypoint in Sipe Sipe. Continue on foot from there.",
+        "photo": "From a permitted spot, frame portal surround and balconies.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia San Pedro de Sipe Sipe.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Calle Eliodoro Neri, Plaza 14 de Septiembre”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe portal surround and balconies."
+        ]
+      },
+      "zh": {
+        "title": "锡佩锡佩圣彼得教堂",
+        "intro": "堂区留有可追溯至 17 世纪的圣礼档案。先从广场观察门框和阳台，再走近教堂。",
+        "about": "离开前多留片刻观察正门门框和阳台。",
+        "highlight": "正门门框和阳台",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Calle Eliodoro Neri, Plaza 14 de Septiembre」（Sipe Sipe）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下正门门框和阳台。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia San Pedro de Sipe Sipe 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Calle Eliodoro Neri, Plaza 14 de Septiembre」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察正门门框和阳台。"
+        ]
+      },
+      "qu": {
+        "title": "Sipe Sipe San Pedro iglesia",
+        "intro": "Sipe Sipe parroquiaqa ñawpa sacramento qillqakunata waqaychan. Plasamanta punku muyurinta balkonkunatawan qhaway.",
+        "about": "Manaraq rispa punku muyurin balkonkunawan qhaway.",
+        "highlight": "punku muyurin balkonkunawan",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Calle Eliodoro Neri, Plaza 14 de Septiembre» kitita Sipe Sipe llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta punku muyurin balkonkunawan fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia San Pedro de Sipe Sipe kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Calle Eliodoro Neri, Plaza 14 de Septiembre» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa punku muyurin balkonkunawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "san-bartolome-arani",
+    "name": "Santuario de San Bartolomé de Arani",
+    "area": "Arani",
+    "address": "Atrio del templo, centro de Arani",
+    "kind": "church",
+    "operator": "Parroquia San Bartolomé de Arani",
+    "source": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "sourceName": "INFODECOM · Vicaría del Valle Alto",
+    "managementSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "visitSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "photo": "/nearby/san-bartolome-arani.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_del_Templo_de_San_Bartolome_por_la_Ma%C3%B1ana.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 500,
+    "photoHeight": 667,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Santuario de San Bartolomé de Arani",
+        "intro": "El santuario de la Virgen La Bella reúne el atrio, la fachada y el campanario de San Bartolomé. Identifica estos tres elementos antes de pasar al espacio de culto.",
+        "about": "Antes de seguir, toma como punto de observación atrio y campanario.",
+        "highlight": "atrio y campanario",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Atrio del templo, centro de Arani» como último punto de llegada en Arani. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra atrio y campanario.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia San Bartolomé de Arani.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Atrio del templo, centro de Arani».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación atrio y campanario."
+        ]
+      },
+      "en": {
+        "title": "San Bartolomé Sanctuary, Arani",
+        "intro": "The Virgen La Bella sanctuary brings together San Bartolomé’s courtyard, frontage and bell tower. Identify each before entering the worship space.",
+        "about": "Before moving on, take a moment to observe forecourt and bell tower.",
+        "highlight": "forecourt and bell tower",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Atrio del templo, centro de Arani” as your final waypoint in Arani. Continue on foot from there.",
+        "photo": "From a permitted spot, frame forecourt and bell tower.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia San Bartolomé de Arani.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Atrio del templo, centro de Arani”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe forecourt and bell tower."
+        ]
+      },
+      "zh": {
+        "title": "阿拉尼圣巴尔多禄茂朝圣堂",
+        "intro": "从庭院、正立面到钟楼，三者共同构成拉贝娅圣母朝圣堂的外部格局。先看清布局，再进入礼拜空间。",
+        "about": "离开前多留片刻观察前庭与钟楼。",
+        "highlight": "前庭与钟楼",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Atrio del templo, centro de Arani」（Arani）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下前庭与钟楼。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia San Bartolomé de Arani 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Atrio del templo, centro de Arani」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察前庭与钟楼。"
+        ]
+      },
+      "qu": {
+        "title": "Arani San Bartolomé iglesia",
+        "intro": "Virgen La Bella yupaychana wasipi kancha, ñawpaq, campana torre ima kanku. Yaykunayki ñawpaq qhaway.",
+        "about": "Manaraq rispa kancha campana torrewan qhaway.",
+        "highlight": "kancha campana torrewan",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Atrio del templo, centro de Arani» kitita Arani llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta kancha campana torrewan fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia San Bartolomé de Arani kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Atrio del templo, centro de Arani» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa kancha campana torrewan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "san-juan-punata",
+    "name": "Templo San Juan Bautista de Punata",
+    "area": "Punata",
+    "address": "Plaza 18 de Mayo, centro de Punata",
+    "kind": "church",
+    "operator": "Parroquia San Juan Bautista de Punata",
+    "source": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "sourceName": "INFODECOM · Vicaría del Valle Alto",
+    "managementSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "visitSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "photo": "/nearby/san-juan-punata.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Catedral_San_Juan_Bautista%2C_Punata.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 720,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo San Juan Bautista de Punata",
+        "intro": "La iglesia ocupa un frente de la plaza 18 de Mayo. En el interior, cuando está abierto, dedica tiempo al retablo y a la devoción del Señor de los Milagros.",
+        "about": "Antes de seguir, toma como punto de observación fachada desde Plaza 18 de Mayo.",
+        "highlight": "fachada desde Plaza 18 de Mayo",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Plaza 18 de Mayo, centro de Punata» como último punto de llegada en Punata. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra fachada desde Plaza 18 de Mayo.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia San Juan Bautista de Punata.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Plaza 18 de Mayo, centro de Punata».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación fachada desde Plaza 18 de Mayo."
+        ]
+      },
+      "en": {
+        "title": "San Juan Bautista Church, Punata",
+        "intro": "The church faces Plaza 18 de Mayo. When the interior is open, take time to see the altarpiece and the devotion to the Lord of Miracles.",
+        "about": "Before moving on, take a moment to observe frontage from Plaza 18 de Mayo.",
+        "highlight": "frontage from Plaza 18 de Mayo",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Plaza 18 de Mayo, centro de Punata” as your final waypoint in Punata. Continue on foot from there.",
+        "photo": "From a permitted spot, frame frontage from Plaza 18 de Mayo.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia San Juan Bautista de Punata.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Plaza 18 de Mayo, centro de Punata”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe frontage from Plaza 18 de Mayo."
+        ]
+      },
+      "zh": {
+        "title": "普纳塔圣若翰洗者教堂",
+        "intro": "教堂面向五月十八日广场。开放时可看看祭坛屏，了解当地对奇迹之主的敬礼。",
+        "about": "离开前多留片刻观察五月十八日广场上的教堂立面。",
+        "highlight": "五月十八日广场上的教堂立面",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Plaza 18 de Mayo, centro de Punata」（Punata）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下五月十八日广场上的教堂立面。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia San Juan Bautista de Punata 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Plaza 18 de Mayo, centro de Punata」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察五月十八日广场上的教堂立面。"
+        ]
+      },
+      "qu": {
+        "title": "Punata San Juan Bautista iglesia",
+        "intro": "Iglesiaqa 18 de Mayo plasaman qhawan. Kichasqa kaptin altarta Señor de los Milagrosta ima qhaway.",
+        "about": "Manaraq rispa 18 de Mayo plasamanta ñawpaq qhaway.",
+        "highlight": "18 de Mayo plasamanta ñawpaq",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Plaza 18 de Mayo, centro de Punata» kitita Punata llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta 18 de Mayo plasamanta ñawpaq fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia San Juan Bautista de Punata kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Plaza 18 de Mayo, centro de Punata» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa 18 de Mayo plasamanta ñawpaq qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "san-miguel-toco",
+    "name": "Templo de San Miguel de Toco",
+    "area": "Toco",
+    "address": "Plaza principal de Toco",
+    "kind": "church",
+    "operator": "Parroquia San Miguel de Toco",
+    "source": "https://www.lostiempos.com/tendencias/bienestar/20080320/tributos-fe",
+    "sourceName": "Los Tiempos · Parroquias de Cochabamba",
+    "managementSource": "https://www.lostiempos.com/tendencias/bienestar/20080320/tributos-fe",
+    "visitSource": "https://www.lostiempos.com/tendencias/bienestar/20080320/tributos-fe",
+    "photo": "/nearby/san-miguel-toco.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Toco.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 639,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo de San Miguel de Toco",
+        "intro": "La portada y la cúpula de San Miguel se leen mejor desde dos ángulos distintos. Empieza en la plaza y pasa luego a un lateral del templo.",
+        "about": "Antes de seguir, toma como punto de observación portada y cúpula desde un lateral.",
+        "highlight": "portada y cúpula desde un lateral",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Plaza principal de Toco» como último punto de llegada en Toco. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra portada y cúpula desde un lateral.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia San Miguel de Toco.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Plaza principal de Toco».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación portada y cúpula desde un lateral."
+        ]
+      },
+      "en": {
+        "title": "San Miguel Church, Toco",
+        "intro": "San Miguel’s portal and dome are best seen from two different angles. Start in the square and then walk to the side of the church.",
+        "about": "Before moving on, take a moment to observe portal and dome from the side.",
+        "highlight": "portal and dome from the side",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Plaza principal de Toco” as your final waypoint in Toco. Continue on foot from there.",
+        "photo": "From a permitted spot, frame portal and dome from the side.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia San Miguel de Toco.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Plaza principal de Toco”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe portal and dome from the side."
+        ]
+      },
+      "zh": {
+        "title": "托科圣弥额尔教堂",
+        "intro": "教堂入口和穹顶适合分两处看。先从广场看正门，再绕到教堂侧面找穹顶。",
+        "about": "离开前多留片刻观察从侧面观察入口和穹顶。",
+        "highlight": "从侧面观察入口和穹顶",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Plaza principal de Toco」（Toco）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下从侧面观察入口和穹顶。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia San Miguel de Toco 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Plaza principal de Toco」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察从侧面观察入口和穹顶。"
+        ]
+      },
+      "qu": {
+        "title": "Toco San Miguel iglesia",
+        "intro": "San Miguelpa punkunta cúpulanta iskay kiti manta qhaway. Plasapi qallarispa iglesiapa ladonman puriy.",
+        "about": "Manaraq rispa punku cúpulawan ladomanta qhaway.",
+        "highlight": "punku cúpulawan ladomanta",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Plaza principal de Toco» kitita Toco llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta punku cúpulawan ladomanta fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia San Miguel de Toco kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Plaza principal de Toco» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa punku cúpulawan ladomanta qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "santa-catalina-collpa",
+    "name": "Convento de Santa Catalina de Collpa Ciaco",
+    "area": "Arani",
+    "address": "Collpa Ciaco, acceso al antiguo convento",
+    "kind": "heritage",
+    "operator": "Arquidiócesis de Cochabamba — Vicaría del Valle Alto",
+    "source": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "sourceName": "INFODECOM · Vicaría del Valle Alto",
+    "managementSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "visitSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "photo": "/nearby/santa-catalina-collpa.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Torre_del_Convento_Santa_Catalina_de_Collpa_Ciaco.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 675,
+    "photoHeight": 900,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Convento de Santa Catalina de Collpa Ciaco",
+        "intro": "El antiguo convento de Santa Catalina conserva una torre que sobresale sobre Collpa Ciaco. Observa desde el exterior cómo se relaciona con los muros del conjunto.",
+        "about": "Antes de seguir, toma como punto de observación torre y muros del convento.",
+        "highlight": "torre y muros del convento",
+        "hours": "Planifica una parada exterior durante el día. Consulta el acceso con el responsable antes de recorrer el recinto.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Collpa Ciaco, acceso al antiguo convento» como último punto de llegada en Arani. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra torre y muros del convento.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Arquidiócesis de Cochabamba — Vicaría del Valle Alto.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Collpa Ciaco, acceso al antiguo convento».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación torre y muros del convento."
+        ]
+      },
+      "en": {
+        "title": "Santa Catalina Convent, Collpa Ciaco",
+        "intro": "Santa Catalina’s old convent has a tower that stands above Collpa Ciaco. From outside, look at how it meets the walls of the complex.",
+        "about": "Before moving on, take a moment to observe tower and convent walls.",
+        "highlight": "tower and convent walls",
+        "hours": "Plan a daytime exterior stop. Check access with the steward before entering the site.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Collpa Ciaco, acceso al antiguo convento” as your final waypoint in Arani. Continue on foot from there.",
+        "photo": "From a permitted spot, frame tower and convent walls.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Arquidiócesis de Cochabamba — Vicaría del Valle Alto.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Collpa Ciaco, acceso al antiguo convento”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe tower and convent walls."
+        ]
+      },
+      "zh": {
+        "title": "科尔帕西亚科圣加大利纳修道院",
+        "intro": "老修道院的塔楼高出科尔帕西亚科村落。从外侧看塔楼与院墙的连接，可辨认遗址轮廓。",
+        "about": "离开前多留片刻观察修道院的塔楼和院墙。",
+        "highlight": "修道院的塔楼和院墙",
+        "hours": "可安排白天从外围观看。入内前先向管理方确认通行安排。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Collpa Ciaco, acceso al antiguo convento」（Arani）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下修道院的塔楼和院墙。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Arquidiócesis de Cochabamba — Vicaría del Valle Alto 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Collpa Ciaco, acceso al antiguo convento」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察修道院的塔楼和院墙。"
+        ]
+      },
+      "qu": {
+        "title": "Collpa Ciaco Santa Catalina convento",
+        "intro": "Santa Catalinapa ñawpa conventonpi hatun torre rikukun. Hawamanta torre perqakunawan tinkusqanta qhaway.",
+        "about": "Manaraq rispa torre conventopa perqankunawan qhaway.",
+        "highlight": "torre conventopa perqankunawan",
+        "hours": "P’unchaw hawanmanta qhaway. Ukhuman manaraq yaykuspa kamachiqta tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Collpa Ciaco, acceso al antiguo convento» kitita Arani llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta torre conventopa perqankunawan fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Arquidiócesis de Cochabamba — Vicaría del Valle Alto kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Collpa Ciaco, acceso al antiguo convento» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa torre conventopa perqankunawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "san-antonio-tolata",
+    "name": "Templo de San Antonio de Padua de Tolata",
+    "area": "Tolata",
+    "address": "Plaza principal de Tolata",
+    "kind": "church",
+    "operator": "Parroquia San Antonio de Padua de Tolata",
+    "source": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "sourceName": "INFODECOM · Vicaría del Valle Alto",
+    "managementSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "visitSource": "https://infodecom.net/iglesias-catolicas-valle-alto-de-cochabamba/",
+    "photo": "/nearby/san-antonio-tolata.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_tolata.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 720,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo de San Antonio de Padua de Tolata",
+        "intro": "La parroquia de San Antonio de Padua se visita desde la plaza de Tolata. Compara la vista frontal con el perfil de la iglesia desde el borde de la plaza.",
+        "about": "Antes de seguir, toma como punto de observación fachada y perfil desde la plaza.",
+        "highlight": "fachada y perfil desde la plaza",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Plaza principal de Tolata» como último punto de llegada en Tolata. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra fachada y perfil desde la plaza.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia San Antonio de Padua de Tolata.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Plaza principal de Tolata».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación fachada y perfil desde la plaza."
+        ]
+      },
+      "en": {
+        "title": "San Antonio de Padua Church, Tolata",
+        "intro": "Visit the San Antonio de Padua parish from Tolata’s square. Compare the frontal view with the side profile from the edge of the square.",
+        "about": "Before moving on, take a moment to observe front and profile from the square.",
+        "highlight": "front and profile from the square",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Plaza principal de Tolata” as your final waypoint in Tolata. Continue on foot from there.",
+        "photo": "From a permitted spot, frame front and profile from the square.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia San Antonio de Padua de Tolata.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Plaza principal de Tolata”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe front and profile from the square."
+        ]
+      },
+      "zh": {
+        "title": "托拉塔帕多瓦圣安多尼教堂",
+        "intro": "从托拉塔主广场到达教堂，可在广场边分别看正立面和侧面轮廓。",
+        "about": "离开前多留片刻观察从广场看正面与侧面。",
+        "highlight": "从广场看正面与侧面",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Plaza principal de Tolata」（Tolata）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下从广场看正面与侧面。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia San Antonio de Padua de Tolata 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Plaza principal de Tolata」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察从广场看正面与侧面。"
+        ]
+      },
+      "qu": {
+        "title": "Tolata San Antonio de Padua iglesia",
+        "intro": "Tolata plasamanta San Antonio de Padua iglesiaman chayay. Ñawpaqta ladonwan tupachiy.",
+        "about": "Manaraq rispa ñawpaq lado plasamanta qhaway.",
+        "highlight": "ñawpaq lado plasamanta",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Plaza principal de Tolata» kitita Tolata llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta ñawpaq lado plasamanta fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia San Antonio de Padua de Tolata kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Plaza principal de Tolata» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa ñawpaq lado plasamanta qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "rosario-vinto",
+    "name": "Templo de Nuestra Señora del Rosario de Vinto",
+    "area": "Vinto",
+    "address": "Plaza 5 de Septiembre, Vinto",
+    "kind": "church",
+    "operator": "Parroquia Nuestra Señora del Rosario de Vinto",
+    "source": "https://infodecom.net/iglesia-de-cochabamba-en-el-valle-bajo/",
+    "sourceName": "INFODECOM · Vicaría del Valle Bajo",
+    "managementSource": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=52419",
+    "visitSource": "https://infodecom.net/iglesia-de-cochabamba-en-el-valle-bajo/",
+    "photo": "/nearby/rosario-vinto.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parroquia_Nuestra_Se%C3%B1ora_Del_Rosario_Vinto1.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 675,
+    "photoHeight": 900,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo de Nuestra Señora del Rosario de Vinto",
+        "intro": "La iglesia del Rosario es una parada en el centro de Vinto antes de desviarse a Pairumani. Empieza por apreciar la escala de la fachada respecto de las calles cercanas.",
+        "about": "Antes de seguir, toma como punto de observación fachada del Rosario desde la calle.",
+        "highlight": "fachada del Rosario desde la calle",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Centro de Vinto, junto a la plaza principal» como último punto de llegada en Vinto. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra fachada del Rosario desde la calle.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia Nuestra Señora del Rosario de Vinto.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Centro de Vinto, junto a la plaza principal».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación fachada del Rosario desde la calle."
+        ]
+      },
+      "en": {
+        "title": "Our Lady of the Rosary Church, Vinto",
+        "intro": "The Rosary church makes a stop in central Vinto before turning off towards Pairumani. Start by taking in the frontage and its scale against the nearby streets.",
+        "about": "Before moving on, take a moment to observe Rosary church frontage from the street.",
+        "highlight": "Rosary church frontage from the street",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Centro de Vinto, junto a la plaza principal” as your final waypoint in Vinto. Continue on foot from there.",
+        "photo": "From a permitted spot, frame Rosary church frontage from the street.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia Nuestra Señora del Rosario de Vinto.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Centro de Vinto, junto a la plaza principal”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe Rosary church frontage from the street."
+        ]
+      },
+      "zh": {
+        "title": "温托玫瑰圣母教堂",
+        "intro": "转往派鲁马尼之前，可在温托镇中心停留。先在街边观察玫瑰圣母教堂的立面与周围街道的关系。",
+        "about": "离开前多留片刻观察临街的玫瑰圣母教堂立面。",
+        "highlight": "临街的玫瑰圣母教堂立面",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Centro de Vinto, junto a la plaza principal」（Vinto）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下临街的玫瑰圣母教堂立面。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia Nuestra Señora del Rosario de Vinto 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Centro de Vinto, junto a la plaza principal」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察临街的玫瑰圣母教堂立面。"
+        ]
+      },
+      "qu": {
+        "title": "Vinto Nuestra Señora del Rosario iglesia",
+        "intro": "Pairumaniman manaraq rispa Vinto chawpipi sayay. Rosario iglesiapa ñawpaqta qaylla kallikunawan tupachiy.",
+        "about": "Manaraq rispa Rosario iglesia ñawpaqin kallimanta qhaway.",
+        "highlight": "Rosario iglesia ñawpaqin kallimanta",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Centro de Vinto, junto a la plaza principal» kitita Vinto llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta Rosario iglesia ñawpaqin kallimanta fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia Nuestra Señora del Rosario de Vinto kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Centro de Vinto, junto a la plaza principal» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa Rosario iglesia ñawpaqin kallimanta qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "san-salvador-totora",
+    "name": "Templo del Niño San Salvador de Totora",
+    "area": "Totora",
+    "address": "Plaza Ladislao Cabrera, casco histórico",
+    "kind": "church",
+    "operator": "Parroquia de Totora",
+    "source": "https://www.radioesperanza.net/noticias/post/totora-renueva-su-fe-y-su-tradicion-cultural-en-la-gran-fiesta-del-santo-nino-san-salvador-69",
+    "sourceName": "Radio Esperanza · Parroquia de Totora",
+    "managementSource": "https://www.radioesperanza.net/noticias/post/totora-renueva-su-fe-y-su-tradicion-cultural-en-la-gran-fiesta-del-santo-nino-san-salvador-69",
+    "visitSource": "https://www.radioesperanza.net/noticias/post/totora-renueva-su-fe-y-su-tradicion-cultural-en-la-gran-fiesta-del-santo-nino-san-salvador-69",
+    "photo": "/nearby/san-salvador-totora.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Totora_Church.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 960,
+    "photoHeight": 720,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo del Niño San Salvador de Totora",
+        "intro": "El templo del Niño San Salvador es una referencia de la plaza histórica. Su fiesta patronal reúne a la parroquia y a las familias de Totora.",
+        "about": "Antes de seguir, toma como punto de observación templo y plaza Ladislao Cabrera.",
+        "highlight": "templo y plaza Ladislao Cabrera",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Plaza Ladislao Cabrera, casco histórico» como último punto de llegada en Totora. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra templo y plaza Ladislao Cabrera.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia de Totora.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Plaza Ladislao Cabrera, casco histórico».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación templo y plaza Ladislao Cabrera."
+        ]
+      },
+      "en": {
+        "title": "Niño San Salvador Church, Totora",
+        "intro": "The Niño San Salvador church anchors the historic square. Its patronal festival brings the parish and Totora families together.",
+        "about": "Before moving on, take a moment to observe church and Ladislao Cabrera Square.",
+        "highlight": "church and Ladislao Cabrera Square",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Plaza Ladislao Cabrera, casco histórico” as your final waypoint in Totora. Continue on foot from there.",
+        "photo": "From a permitted spot, frame church and Ladislao Cabrera Square.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia de Totora.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Plaza Ladislao Cabrera, casco histórico”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe church and Ladislao Cabrera Square."
+        ]
+      },
+      "zh": {
+        "title": "托托拉圣婴救世主教堂",
+        "intro": "圣婴救世主教堂是托托拉老广场的地标，主保庆典会把堂区和当地家庭聚在一起。",
+        "about": "离开前多留片刻观察教堂与拉迪斯劳·卡夫雷拉广场。",
+        "highlight": "教堂与拉迪斯劳·卡夫雷拉广场",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Plaza Ladislao Cabrera, casco histórico」（Totora）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下教堂与拉迪斯劳·卡夫雷拉广场。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia de Totora 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Plaza Ladislao Cabrera, casco histórico」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察教堂与拉迪斯劳·卡夫雷拉广场。"
+        ]
+      },
+      "qu": {
+        "title": "Totora Niño San Salvador iglesia",
+        "intro": "Niño San Salvador iglesia Totora ñawpa plasapi rikukun. Santop rayminpi ayllukuna huñunakunku.",
+        "about": "Manaraq rispa iglesia Ladislao Cabrera plasawan qhaway.",
+        "highlight": "iglesia Ladislao Cabrera plasawan",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Plaza Ladislao Cabrera, casco histórico» kitita Totora llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta iglesia Ladislao Cabrera plasawan fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia de Totora kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Plaza Ladislao Cabrera, casco histórico» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa iglesia Ladislao Cabrera plasawan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "santa-barbara-vacas",
+    "name": "Templo de Santa Bárbara de Vacas",
+    "area": "Vacas",
+    "address": "Plaza principal de Vacas",
+    "kind": "church",
+    "operator": "Parroquia Santa Bárbara de Vacas",
+    "source": "https://www.lostiempos.com/tendencias/bienestar/20080320/tributos-fe",
+    "sourceName": "Los Tiempos · Parroquias de Cochabamba",
+    "managementSource": "https://www.lostiempos.com/tendencias/bienestar/20080320/tributos-fe",
+    "visitSource": "https://www.lostiempos.com/tendencias/bienestar/20080320/tributos-fe",
+    "photo": "/nearby/santa-barbara-vacas.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vacas%2C_Templo_de_Santa_B%C3%A1rbara.JPG",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 1000,
+    "photoHeight": 750,
+    "stayArea": "daytrip",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo de Santa Bárbara de Vacas",
+        "intro": "Santa Bárbara es la parroquia del núcleo de Vacas. Antes de continuar hacia las lagunas del municipio, observa el templo desde su plaza y localiza el acceso de culto.",
+        "about": "Antes de seguir, toma como punto de observación fachada de Santa Bárbara.",
+        "highlight": "fachada de Santa Bárbara",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Plaza principal de Vacas» como último punto de llegada en Vacas. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra fachada de Santa Bárbara.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia Santa Bárbara de Vacas.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Plaza principal de Vacas».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación fachada de Santa Bárbara."
+        ]
+      },
+      "en": {
+        "title": "Santa Bárbara Church, Vacas",
+        "intro": "Santa Bárbara is the parish church of Vacas. Before continuing towards the municipality’s lakes, look at the church from the square and find the entrance used for services.",
+        "about": "Before moving on, take a moment to observe Santa Bárbara’s façade.",
+        "highlight": "Santa Bárbara’s façade",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Plaza principal de Vacas” as your final waypoint in Vacas. Continue on foot from there.",
+        "photo": "From a permitted spot, frame Santa Bárbara’s façade.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia Santa Bárbara de Vacas.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Plaza principal de Vacas”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe Santa Bárbara’s façade."
+        ]
+      },
+      "zh": {
+        "title": "瓦卡斯圣巴尔巴拉教堂",
+        "intro": "圣巴尔巴拉教堂位于瓦卡斯镇中心。去当地湖区前，可先从广场看教堂并留意礼拜入口。",
+        "about": "离开前多留片刻观察圣巴尔巴拉教堂立面。",
+        "highlight": "圣巴尔巴拉教堂立面",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Plaza principal de Vacas」（Vacas）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下圣巴尔巴拉教堂立面。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia Santa Bárbara de Vacas 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Plaza principal de Vacas」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察圣巴尔巴拉教堂立面。"
+        ]
+      },
+      "qu": {
+        "title": "Vacas Santa Bárbara iglesia",
+        "intro": "Santa Bárbaraqa Vacas chawpip iglesian. Quchakunaman manaraq rispa plasamanta iglesiata qhaway.",
+        "about": "Manaraq rispa Santa Bárbara ñawpaqin qhaway.",
+        "highlight": "Santa Bárbara ñawpaqin",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Plaza principal de Vacas» kitita Vacas llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta Santa Bárbara ñawpaqin fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia Santa Bárbara de Vacas kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Plaza principal de Vacas» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa Santa Bárbara ñawpaqin qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "cementerio-general",
+    "name": "Cementerio General de Cochabamba",
+    "area": "Cochabamba",
+    "address": "Ingreso principal, avenida Sajama",
+    "kind": "heritage",
+    "operator": "Gobierno Autónomo Municipal de Cochabamba — Cementerio General",
+    "source": "https://fach.umss.edu.bo/wp-content/uploads/2023/12/MEMORIA-ETERNA_compressed.pdf#page=46",
+    "sourceName": "Universidad Mayor de San Simón",
+    "managementSource": "https://fach.umss.edu.bo/wp-content/uploads/2023/12/MEMORIA-ETERNA_compressed.pdf#page=46",
+    "visitSource": "https://fach.umss.edu.bo/wp-content/uploads/2023/12/MEMORIA-ETERNA_compressed.pdf#page=46",
+    "photo": "/nearby/cementerio-general.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Cementerio_General_de_Cochabamba_Portada_002.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 500,
+    "photoHeight": 375,
+    "stayArea": "centre",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Cementerio General de Cochabamba",
+        "intro": "El arco de ingreso enmarca un cementerio municipal con mausoleos y calles interiores. En Todos Santos prima la visita de las familias a sus difuntos.",
+        "about": "Antes de seguir, toma como punto de observación arco de entrada desde la calle.",
+        "highlight": "arco de entrada desde la calle",
+        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "duration": "45–90 min",
+        "travel": "Desde Cochabamba, guarda «Ingreso principal, avenida Sajama» como último punto de llegada en Cochabamba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra arco de entrada desde la calle.",
+        "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
+        "management": "Responsable de la visita o del lugar: Gobierno Autónomo Municipal de Cochabamba — Cementerio General.",
+        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
+        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "route": [
+          "Empieza por el acceso en «Ingreso principal, avenida Sajama».",
+          "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
+          "Antes de seguir, toma como punto de observación arco de entrada desde la calle."
+        ]
+      },
+      "en": {
+        "title": "Cochabamba General Cemetery",
+        "intro": "The entrance arch frames a municipal cemetery of mausoleums and inner lanes. During Todos Santos, families come first to honour their dead.",
+        "about": "Before moving on, take a moment to observe entrance arch from the street.",
+        "highlight": "entrance arch from the street",
+        "hours": "Plan a daytime visit and check access before leaving.",
+        "tickets": "Check admission rates at the entrance for organised visits.",
+        "duration": "45–90 min",
+        "travel": "From Cochabamba, save “Ingreso principal, avenida Sajama” as your final waypoint in Cochabamba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame entrance arch from the street.",
+        "advice": "Allow time for a walk before continuing to the next stop.",
+        "management": "Site or visitor contact: Gobierno Autónomo Municipal de Cochabamba — Cementerio General.",
+        "localQuestion": "What if I arrive outside visiting hours?",
+        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "route": [
+          "Start at the access near “Ingreso principal, avenida Sajama”.",
+          "Find the visitor route at the entrance and leave room for other people to pass.",
+          "Before moving on, take a moment to observe entrance arch from the street."
+        ]
+      },
+      "zh": {
+        "title": "科恰班巴市立公墓",
+        "intro": "入口拱门后是市立公墓的步行小径和家族墓室。诸圣节期间应优先给前来祭扫的家属让路。",
+        "about": "离开前多留片刻观察临街的入口拱门。",
+        "highlight": "临街的入口拱门",
+        "hours": "安排白天参观，出发前查当天入口。",
+        "tickets": "如有组织参观，在入口查收费。",
+        "duration": "45–90 分钟",
+        "travel": "从科恰班巴出发，先标记 「Ingreso principal, avenida Sajama」（Cochabamba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下临街的入口拱门。",
+        "advice": "留出步行观察的时间，再前往下一站。",
+        "management": "景点或参观事务由 Gobierno Autónomo Municipal de Cochabamba — Cementerio General 负责。",
+        "localQuestion": "错过开放时间怎么办？",
+        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "route": [
+          "从 「Ingreso principal, avenida Sajama」 一带的入口开始。",
+          "在入口找到游客动线，并给其他人留出通道。",
+          "离开前多留片刻观察临街的入口拱门。"
+        ]
+      },
+      "qu": {
+        "title": "Quchapampa hatun aya p’ampana",
+        "intro": "Yaykuna muyu punku ukhupi aya p’ampana ñankuna kanku. Todos Santospi familianman ñanta saqiy.",
+        "about": "Manaraq rispa muyu yaykuna punku kallimanta qhaway.",
+        "highlight": "muyu yaykuna punku kallimanta",
+        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "duration": "45–90 chinin",
+        "travel": "Quchapampamanta riy, «Ingreso principal, avenida Sajama» kitita Cochabamba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta muyu yaykuna punku kallimanta fotota hurquy.",
+        "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
+        "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba — Cementerio General kamachin.",
+        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
+        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "route": [
+          "«Ingreso principal, avenida Sajama» kitipa punkunpi qallariy.",
+          "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
+          "Manaraq rispa muyu yaykuna punku kallimanta qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "santa-clara-cochabamba",
+    "name": "Templo de Santa Clara de Cochabamba",
+    "area": "Cochabamba",
+    "address": "Calle 25 de Mayo entre Colombia y Av. Heroínas",
+    "kind": "church",
+    "operator": "Hermanas Pobres de Santa Clara",
+    "source": "https://es.wikipedia.org/wiki/Templo_de_Santa_Clara",
+    "sourceName": "Templo de Santa Clara",
+    "managementSource": "https://es.wikipedia.org/wiki/Templo_de_Santa_Clara",
+    "visitSource": "https://es.wikipedia.org/wiki/Templo_de_Santa_Clara",
+    "photo": "/nearby/santa-clara-cochabamba.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:05_TEMPLO_SANTA_CLARA.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 671,
+    "photoHeight": 900,
+    "stayArea": "centre",
+    "rating": null,
+    "coordinates": {
+      "latitude": -17.392334,
+      "longitude": -66.155056
+    },
+    "content": {
+      "es": {
+        "title": "Templo de Santa Clara de Cochabamba",
+        "intro": "El templo actual, levantado entre 1912 y 1918, se distingue por sus arcos apuntados y su torre con aguja. La comunidad de clarisas mantiene el convento.",
+        "about": "Antes de seguir, toma como punto de observación arcos apuntados y torre.",
+        "highlight": "arcos apuntados y torre",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Calle 25 de Mayo entre Colombia y Av. Heroínas» como último punto de llegada en Cochabamba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra arcos apuntados y torre.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Hermanas Pobres de Santa Clara.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Calle 25 de Mayo entre Colombia y Av. Heroínas».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación arcos apuntados y torre."
+        ]
+      },
+      "en": {
+        "title": "Santa Clara Church, Cochabamba",
+        "intro": "The current church was built from 1912 to 1918. Pointed arches and a spired tower distinguish it, and the Poor Clares maintain the convent.",
+        "about": "Before moving on, take a moment to observe pointed arches and tower.",
+        "highlight": "pointed arches and tower",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Calle 25 de Mayo entre Colombia y Av. Heroínas” as your final waypoint in Cochabamba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame pointed arches and tower.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Hermanas Pobres de Santa Clara.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Calle 25 de Mayo entre Colombia y Av. Heroínas”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe pointed arches and tower."
+        ]
+      },
+      "zh": {
+        "title": "科恰班巴圣加辣教堂",
+        "intro": "现存教堂建于 1912 至 1918 年，尖拱和尖顶钟楼辨识度很高，修道院由贫穷修女会照管。",
+        "about": "离开前多留片刻观察尖拱与钟楼。",
+        "highlight": "尖拱与钟楼",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Calle 25 de Mayo entre Colombia y Av. Heroínas」（Cochabamba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下尖拱与钟楼。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Hermanas Pobres de Santa Clara 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Calle 25 de Mayo entre Colombia y Av. Heroínas」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察尖拱与钟楼。"
+        ]
+      },
+      "qu": {
+        "title": "Quchapampa Santa Clara iglesia",
+        "intro": "Kunan iglesiaqa 1912–1918 watakunapi ruwasqa. T’usuq arconkunata torrewan qhaway. Clarisas ñañakuna conventota kamachinku.",
+        "about": "Manaraq rispa t’usuq arconkuna torrewan qhaway.",
+        "highlight": "t’usuq arconkuna torrewan",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Calle 25 de Mayo entre Colombia y Av. Heroínas» kitita Cochabamba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta t’usuq arconkuna torrewan fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Hermanas Pobres de Santa Clara kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Calle 25 de Mayo entre Colombia y Av. Heroínas» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa t’usuq arconkuna torrewan qhaway."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "san-juan-de-dios",
+    "name": "Templo de San Juan de Dios",
+    "area": "Cochabamba",
+    "address": "Calle Esteban Arze, centro histórico",
+    "kind": "church",
+    "operator": "Parroquia San Juan de Dios",
+    "source": "https://puntofe.com/iglesias-catolicas/bolivia/cochabamba/cochabamba/",
+    "sourceName": "PuntoFe · Parroquia San Juan de Dios",
+    "managementSource": "https://puntofe.com/iglesias-catolicas/bolivia/cochabamba/cochabamba/",
+    "visitSource": "https://puntofe.com/iglesias-catolicas/bolivia/cochabamba/cochabamba/",
+    "photo": "/nearby/san-juan-de-dios.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Juan_de_Dios_fachada_principal.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 675,
+    "photoHeight": 900,
+    "stayArea": "centre",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Templo de San Juan de Dios",
+        "intro": "El templo se vincula con el hospital de San Salvador de la antigua Villa de Oropeza. Busca la placa histórica y los detalles de la portada en la calle Esteban Arze.",
+        "about": "Antes de seguir, toma como punto de observación placa histórica y portada.",
+        "highlight": "placa histórica y portada",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Calle Esteban Arze, centro histórico» como último punto de llegada en Cochabamba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra placa histórica y portada.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia San Juan de Dios.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Calle Esteban Arze, centro histórico».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación placa histórica y portada."
+        ]
+      },
+      "en": {
+        "title": "San Juan de Dios Church",
+        "intro": "The church is linked to the San Salvador hospital of old Villa de Oropeza. On Calle Esteban Arze, look for the historical plaque and the portal details.",
+        "about": "Before moving on, take a moment to observe historical plaque and portal.",
+        "highlight": "historical plaque and portal",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Calle Esteban Arze, centro histórico” as your final waypoint in Cochabamba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame historical plaque and portal.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia San Juan de Dios.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Calle Esteban Arze, centro histórico”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe historical plaque and portal."
+        ]
+      },
+      "zh": {
+        "title": "天主圣若望教堂",
+        "intro": "这座教堂与旧奥罗佩萨镇的圣萨尔瓦多医院有关。到埃斯特万·阿尔塞街找历史铭牌和入口石饰。",
+        "about": "离开前多留片刻观察历史铭牌与入口。",
+        "highlight": "历史铭牌与入口",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Calle Esteban Arze, centro histórico」（Cochabamba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下历史铭牌与入口。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia San Juan de Dios 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Calle Esteban Arze, centro histórico」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察历史铭牌与入口。"
+        ]
+      },
+      "qu": {
+        "title": "San Juan de Dios iglesia",
+        "intro": "Kay iglesia ñawpa Villa de Oropeza San Salvador hampina wasinwan tinkun. Esteban Arze kallipi ñawpa qillqata punkutawan maskay.",
+        "about": "Manaraq rispa ñawpa qillqa punkuwan qhaway.",
+        "highlight": "ñawpa qillqa punkuwan",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Calle Esteban Arze, centro histórico» kitita Cochabamba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta ñawpa qillqa punkuwan fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia San Juan de Dios kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Calle Esteban Arze, centro histórico» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa ñawpa qillqa punkuwan qhaway."
+        ]
+      }
+    },
+    "coordinates": {
+      "latitude": -17.396715,
+      "longitude": -66.155786
+    }
+  },
+  {
+    "slug": "recoleta",
+    "name": "Iglesia de la Recoleta",
+    "area": "Cochabamba",
+    "address": "Plaza Ubaldo Anze, La Recoleta",
+    "kind": "church",
+    "operator": "Parroquia Nuestro Señor de Exaltación de la Recoleta",
+    "source": "https://infodecom.net/iglesias-zona-norte-de-cochabamba/",
+    "sourceName": "INFODECOM · Vicaría de la Zona Norte",
+    "managementSource": "https://infodecom.net/iglesias-zona-norte-de-cochabamba/",
+    "visitSource": "https://infodecom.net/iglesias-zona-norte-de-cochabamba/",
+    "photo": "/nearby/recoleta.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_recoleta_destaca_fachada.jpg",
+    "photoProvider": "Wikimedia Commons",
+    "photoWidth": 599,
+    "photoHeight": 900,
+    "stayArea": "centre",
+    "rating": null,
+    "content": {
+      "es": {
+        "title": "Iglesia de la Recoleta",
+        "intro": "El templo de la Recoleta, remodelado en 1934, abre hacia la plaza Ubaldo Anze. El espacio de la plaza permite ver la fachada completa antes de acercarse al atrio.",
+        "about": "Antes de seguir, toma como punto de observación fachada desde Ubaldo Anze.",
+        "highlight": "fachada desde Ubaldo Anze",
+        "hours": "Exterior de día. Consulta a la parroquia antes de planificar una visita interior.",
+        "tickets": "Paseo exterior gratuito. Pregunta a la parroquia por visitas organizadas.",
+        "duration": "20–35 min",
+        "travel": "Desde Cochabamba, guarda «Plaza Ubaldo Anze, La Recoleta» como último punto de llegada en Cochabamba. Desde allí empieza el recorrido a pie.",
+        "photo": "Desde un espacio habilitado, encuadra fachada desde Ubaldo Anze.",
+        "advice": "Deja libre el atrio durante los oficios.",
+        "management": "Responsable de la visita o del lugar: Parroquia Nuestro Señor de Exaltación de la Recoleta.",
+        "localQuestion": "¿Puedo entrar si hay un oficio?",
+        "localAnswer": "Espera a que termine el oficio y sigue las indicaciones de la parroquia.",
+        "route": [
+          "Empieza por el acceso en «Plaza Ubaldo Anze, La Recoleta».",
+          "Recorre el borde del atrio desde la vía pública.",
+          "Antes de seguir, toma como punto de observación fachada desde Ubaldo Anze."
+        ]
+      },
+      "en": {
+        "title": "La Recoleta Church",
+        "intro": "La Recoleta church, remodelled in 1934, faces Ubaldo Anze Square. Take in the full frontage from the square before walking over to the forecourt.",
+        "about": "Before moving on, take a moment to observe frontage from Ubaldo Anze Square.",
+        "highlight": "frontage from Ubaldo Anze Square",
+        "hours": "Daylight for the exterior. Ask the parish before planning an interior visit.",
+        "tickets": "Free to view from outside. Ask the parish about organised visits.",
+        "duration": "20–35 min",
+        "travel": "From Cochabamba, save “Plaza Ubaldo Anze, La Recoleta” as your final waypoint in Cochabamba. Continue on foot from there.",
+        "photo": "From a permitted spot, frame frontage from Ubaldo Anze Square.",
+        "advice": "Keep the forecourt clear during services.",
+        "management": "Site or visitor contact: Parroquia Nuestro Señor de Exaltación de la Recoleta.",
+        "localQuestion": "Can I enter during a service?",
+        "localAnswer": "Wait until the service ends and follow the parish’s directions.",
+        "route": [
+          "Start at the access near “Plaza Ubaldo Anze, La Recoleta”.",
+          "Walk along the edge of the forecourt from the public street.",
+          "Before moving on, take a moment to observe frontage from Ubaldo Anze Square."
+        ]
+      },
+      "zh": {
+        "title": "雷科莱塔教堂",
+        "intro": "雷科莱塔教堂于 1934 年改建，面向乌瓦尔多·安塞广场。先在广场上看完整立面，再走近前庭。",
+        "about": "离开前多留片刻观察乌瓦尔多·安塞广场上的教堂立面。",
+        "highlight": "乌瓦尔多·安塞广场上的教堂立面",
+        "hours": "建议白天看外观。想进堂参观，可先问堂区。",
+        "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
+        "duration": "20–35 分钟",
+        "travel": "从科恰班巴出发，先标记 「Plaza Ubaldo Anze, La Recoleta」（Cochabamba）作为最后一段到达点。到达后步行游览。",
+        "photo": "在允许停留的位置取景，拍下乌瓦尔多·安塞广场上的教堂立面。",
+        "advice": "礼拜期间给进出教堂的人留出通道。",
+        "management": "景点或参观事务由 Parroquia Nuestro Señor de Exaltación de la Recoleta 负责。",
+        "localQuestion": "礼拜时可以参观内部吗？",
+        "localAnswer": "等礼拜结束，按堂区的指引进入。",
+        "route": [
+          "从 「Plaza Ubaldo Anze, La Recoleta」 一带的入口开始。",
+          "从公共街道走到前庭边缘。",
+          "离开前多留片刻观察乌瓦尔多·安塞广场上的教堂立面。"
+        ]
+      },
+      "qu": {
+        "title": "Recoleta iglesia",
+        "intro": "Recoleta iglesia 1934 watapi musuqchasqa. Ubaldo Anze plasamanta llapan ñawpaqta qhaway, chaymanta kanchaman qayllaykuy.",
+        "about": "Manaraq rispa Ubaldo Anze plasamanta ñawpaq qhaway.",
+        "highlight": "Ubaldo Anze plasamanta ñawpaq",
+        "hours": "Hawata p’unchaw qhaway. Ukhuman yaykunapaq parroquiata tapuy.",
+        "tickets": "Hawamanta mana qullqita qunchu. Huñuwan rinapaq parroquiata tapuy.",
+        "duration": "20–35 chinin",
+        "travel": "Quchapampamanta riy, «Plaza Ubaldo Anze, La Recoleta» kitita Cochabamba llaqtapi maskay. Chaymanta chakilla puriy.",
+        "photo": "Saqisqa kitimanta Ubaldo Anze plasamanta ñawpaq fotota hurquy.",
+        "advice": "Misa kaptin kanchapi ñanta saqiy.",
+        "management": "Kay kitita Parroquia Nuestro Señor de Exaltación de la Recoleta kamachin.",
+        "localQuestion": "Misa kaptin yaykuyta atinichu?",
+        "localAnswer": "Misa tukukama suyay, parroquiapa nisqanta ruray.",
+        "route": [
+          "«Plaza Ubaldo Anze, La Recoleta» kitipa punkunpi qallariy.",
+          "Kallimanta kanchapa patanta puriy.",
+          "Manaraq rispa Ubaldo Anze plasamanta ñawpaq qhaway."
+        ]
+      }
+    },
+    "coordinates": {
+      "latitude": -17.377702,
+      "longitude": -66.152095
+    }
   }
 ]

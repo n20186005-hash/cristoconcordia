@@ -40,5 +40,104 @@
     "count": 8646,
     "placeId": "ChIJM3H2nAt045MR1vEU9w8qe2M",
     "checked": "2026-12-10"
+  },
+  "museo-alcide-dorbigny": {
+    "score": 4.3,
+    "count": 315,
+    "placeId": "ChIJW0Mu_hl045MRBHCtSKtJS-8",
+    "checked": "2026-12-10"
+  },
+  "casona-santivanez": {
+    "score": 4.3,
+    "count": 327,
+    "placeId": "ChIJA_yEnPZz45MRwYhpX0kmSV4",
+    "checked": "2026-12-10"
+  },
+  "teatro-acha": {
+    "score": 4.5,
+    "count": 346,
+    "placeId": "ChIJIV4TTPZz45MRGnwduT9ZKCg",
+    "checked": "2026-12-10"
+  },
+  "jardin-botanico": {
+    "score": 4.2,
+    "count": 2512,
+    "placeId": "ChIJRwnn4ad245MRxzJpvDuSX04",
+    "checked": "2026-12-10"
+  },
+  "plaza-colon": {
+    "score": 4.2,
+    "count": 9704,
+    "placeId": "ChIJw2E8Vwh045MR7TLwkZ_WN1s",
+    "checked": "2026-12-10"
+  },
+  "el-prado": {
+    "score": 4.3,
+    "count": 4379,
+    "placeId": "ChIJXeOeuQ5045MRLDLuAFAbnMI",
+    "checked": "2026-12-10"
+  },
+  "san-francisco": {
+    "score": 4.2,
+    "count": 130,
+    "placeId": "ChIJg0CYvfdz45MRlQyqh-a1eO4",
+    "checked": "2026-12-10"
+  },
+  "templo-hospicio": {
+    "score": 4.4,
+    "count": 122,
+    "placeId": "ChIJmR1WTwh045MRcRvs42DAfd0",
+    "checked": "2026-12-10"
+  },
+  "parque-lincoln": {
+    "score": 4.3,
+    "count": 6252,
+    "placeId": "ChIJxwdT5EF045MR3851KRL1Ym8",
+    "checked": "2026-12-10"
+  },
+  "san-pedro-sacaba": {
+    "score": 4.3,
+    "count": 64,
+    "placeId": "ChIJxyWMWnF645MRtKy2M8GsmcM",
+    "checked": "2026-12-10"
+  },
+  "urkupina": {
+    "score": 4.5,
+    "count": 730,
+    "placeId": "ChIJwXIx_3gL45MRyTfrdQbQ5FM",
+    "checked": "2026-12-10"
+  },
+  "incachaca": {
+    "score": 4.4,
+    "count": 476,
+    "placeId": "ChIJtanHK7Z_5JMRHL6zJk1Bx5U",
+    "checked": "2026-12-10"
+  },
+  "santo-domingo": {
+    "score": 4.3,
+    "count": 254,
+    "mapUrl": "https://www.google.com/maps?cid=13774135316426873451",
+    "checked": "2026-12-10",
+    "sourceUrl": "https://wanderlog.com/place/details/588851/santo-domingo"
+  },
+  "sacaba-san-isidro": {
+    "score": 4.2,
+    "count": 20,
+    "placeId": "ChIJ7afXPK5945MRxO_oAa9nZJA",
+    "checked": "2026-12-10"
+  },
+  "martadero": {
+    "score": 4.2,
+    "count": 1072,
+    "mapUrl": "https://www.google.com/maps?cid=14846453466306578245",
+    "checked": "2026-12-10",
+    "sourceUrl": "https://wanderlog.com/es/place/details/5955118/proyecto-martadero"
+  },
+  "estadio-felix-capriles": {
+    "score": 4.1,
+    "count": 5763,
+    "mapUrl": "https://www.google.com/maps?cid=2651156013914571684",
+    "checked": "2026-12-10",
+    "sourceUrl": "https://wanderlog.com/es/place/details/287520"
   }
 }

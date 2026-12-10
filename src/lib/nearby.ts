@@ -13,11 +13,24 @@ export function nearbyAlternates(slug?: string) {
   ]));
 }
 
-export const googleMapsRatings: Readonly<Partial<Record<string, (typeof googleMaps)[keyof typeof googleMaps]>>> = googleMaps;
+type GoogleMapsRating = {
+  score: number;
+  count: number;
+  checked: string;
+  placeId?: string;
+  mapUrl?: string;
+  sourceUrl?: string;
+};
+
+export const googleMapsRatings: Readonly<Partial<Record<string, GoogleMapsRating>>> = googleMaps;
 
 export function placeMap(place: NearbyPlace) {
-  const query = encodeURIComponent([place.name, place.address, place.area, "Cochabamba", "Bolivia"].join(", "));
-  const placeId = googleMapsRatings[place.slug]?.placeId;
+  const placeName = [place.name, place.address, place.area, "Cochabamba", "Bolivia"].join(", ");
+  const coordinates = place.coordinates;
+  const query = encodeURIComponent(coordinates ? `${coordinates.latitude},${coordinates.longitude}` : placeName);
+  const rating = googleMapsRatings[place.slug];
+  if (rating?.mapUrl) return rating.mapUrl;
+  const placeId = rating?.placeId;
   const url = `https://www.google.com/maps/search/?api=1&query=${query}`;
   return placeId ? `${url}&query_place_id=${encodeURIComponent(placeId)}` : url;
 }
