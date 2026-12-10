@@ -1,0 +1,182 @@
+{
+  "square": {
+    "es": {
+      "question": "¿Puedo incluirla en un paseo a pie?",
+      "answer": "Empieza por el cruce más cercano al punto del mapa. Recorre los bordes primero y deja el centro para la última vista."
+    },
+    "en": {
+      "question": "Can I include it in a walking route?",
+      "answer": "Start at the crossing nearest the map pin. Walk the edges first and save the central view for last."
+    },
+    "zh": {
+      "question": "可以把这里排进步行路线吗？",
+      "answer": "从地图所示入口附近的人行横道过街，先沿广场边缘走一圈，最后再到中央看全景。"
+    },
+    "qu": {
+      "question": "Chakillachu kayman risaq?",
+      "answer": "Mapapi aswan qaylla chimpanata qatiy. Ñawpaqta patankunata puriy, qhipata chawpinta qhaway."
+    }
+  },
+  "church": {
+    "es": {
+      "question": "¿Cómo distingo una visita del horario de culto?",
+      "answer": "Empieza por el atrio. Si hay un oficio, deja paso en la puerta y guarda la visita interior para después de la celebración."
+    },
+    "en": {
+      "question": "How do I fit a visit around services?",
+      "answer": "Start in the forecourt. During a service keep the doorway clear and save an interior visit until the service has ended."
+    },
+    "zh": {
+      "question": "遇上礼拜，还能参观吗？",
+      "answer": "可以先从前庭看外观。礼拜期间让出门口通道，结束后再向堂区人员询问入内安排。"
+    },
+    "qu": {
+      "question": "Misa kaptin imaynataq watukusaq?",
+      "answer": "Ñawpaqta kanchapi qallariy. Misa kachkaptin punkuta kachariy, tukukuptin ukhuman yaykuyta tapuy."
+    }
+  },
+  "museum": {
+    "es": {
+      "question": "¿Qué conviene pedir al entrar?",
+      "answer": "En recepción pregunta por el orden de las salas, el último ingreso y las normas de fotografía. Si llegas cerca del cierre, elige las salas que más te interesan."
+    },
+    "en": {
+      "question": "What should I ask when I arrive?",
+      "answer": "Ask reception about gallery order, last admission and photography. If you arrive near closing, choose the galleries you most want to see."
+    },
+    "zh": {
+      "question": "到馆后先问什么？",
+      "answer": "在接待处询问展厅顺序、最晚入场时间和拍摄规定。临近闭馆时，先选最想看的展厅。"
+    },
+    "qu": {
+      "question": "Yaykuspa imatataq ñawpaqta tapusaq?",
+      "answer": "Chaskina punkupi salakunapa ñanninta, qhipa yaykuna pachata, rikch’a hurquytapas tapuy. Wichqana qayllapi chayaspa munasqayki salakunata akllay."
+    }
+  },
+  "house": {
+    "es": {
+      "question": "¿Cómo combino el exterior y la visita interior?",
+      "answer": "Llega con margen para ver la fachada desde el acceso público. En la entrada pregunta qué espacios recorre el siguiente turno."
+    },
+    "en": {
+      "question": "How can I see both the outside and the interior?",
+      "answer": "Arrive with time to see the façade from the public approach. Ask at the entrance which rooms the next tour covers."
+    },
+    "zh": {
+      "question": "外观和室内怎么安排？",
+      "answer": "提前一点到，从公共入口一侧看立面。到接待处问清下一场导览有哪些开放空间。"
+    },
+    "qu": {
+      "question": "Hawata ukhutawan imaynataq qhawasaq?",
+      "answer": "Pachawan chayamuy, runakunap punkunmanta wasi ñawpaqta qhaway. Qatiq watukuypi mayqin salakunata qhawasqankuta tapuy."
+    }
+  },
+  "park": {
+    "es": {
+      "question": "¿Qué punto guardo para el regreso?",
+      "answer": "Guarda la entrada que utilizaste, especialmente si quedaste con un vehículo. Antes de alejarte de ella, elige un circuito que puedas completar dentro del horario de visita."
+    },
+    "en": {
+      "question": "Which point should I save for the return?",
+      "answer": "Save the gate you actually used, especially for a vehicle pickup. Choose a circuit you can finish within the visiting hours before setting off."
+    },
+    "zh": {
+      "question": "回程应该保存哪个位置？",
+      "answer": "保存你实际进园的入口，约车时尤其有用。出发走步道前，选一条能在开放时段内走完的环线。"
+    },
+    "qu": {
+      "question": "Kutimunaypaq mayqin kititaq waqaychasaq?",
+      "answer": "Yaykusqayki punkuta waqaychay, aswanta carruta suyaspa. Watukuy pacha ukhupi tukuna ñanta akllay."
+    }
+  },
+  "water": {
+    "es": {
+      "question": "¿Dónde hago una pausa junto al agua?",
+      "answer": "Elige un tramo firme del camino público. Para una actividad en el agua, pregunta al prestador por su punto de embarque y por el regreso antes de empezar."
+    },
+    "en": {
+      "question": "Where can I pause by the water?",
+      "answer": "Use a firm spot on the public path. For an activity on the water, ask the operator where to board and how you will return before setting out."
+    },
+    "zh": {
+      "question": "怎样安排岸边停留或水上活动？",
+      "answer": "岸边停留时选公共步道上地面稳固的位置。参加水上活动前，先向经营方问清登船点和返回方式。"
+    },
+    "qu": {
+      "question": "Yaku patapi maypitaq samasaq?",
+      "answer": "Runakunap ñan takyasqanpi samay. Yakupi purinaykipaq maymanta wichachisqankuta imayna kutimunaykitapas tapuy."
+    }
+  },
+  "events": {
+    "es": {
+      "question": "¿A qué hora debo llegar si tengo entrada?",
+      "answer": "Comprueba en tu entrada la hora de apertura de puertas y el acceso asignado. Deja tiempo para llegar a esa puerta antes de que empiece el programa."
+    },
+    "en": {
+      "question": "When should I arrive if I have a ticket?",
+      "answer": "Check your ticket for the door-opening time and assigned entrance. Allow time to reach that door before the programme starts."
+    },
+    "zh": {
+      "question": "买到票后什么时候到？",
+      "answer": "看票面上的开放入场时间和指定入口，按开场时间往前留出安检、验票和找座位的时间。"
+    },
+    "qu": {
+      "question": "Yaykuna qillqayuq kaptini hayk’ap chayasaq?",
+      "answer": "Qillqapi punku kichana pachata, yaykunayki punkutapas qhaway. Rikuchiy qallarinanmanta ñawpaqta chayay."
+    }
+  },
+  "market": {
+    "es": {
+      "question": "¿Cómo encuentro el camino de vuelta entre los puestos?",
+      "answer": "Guarda el cruce por el que entraste. Antes de pasar de un sector a otro, acuerda con tu grupo un punto de encuentro en una calle principal."
+    },
+    "en": {
+      "question": "How do I find my way back through the stalls?",
+      "answer": "Save the junction where you entered. Before moving between sections, agree on a meeting point on a main street."
+    },
+    "zh": {
+      "question": "逛摊时怎么找回入口？",
+      "answer": "记下进市场时经过的路口。转到另一个区域前，和同行人在主街约一个好找的集合点。"
+    },
+    "qu": {
+      "question": "Qhatukunamanta imaynataq kutisaq?",
+      "answer": "Yaykusqayki kallikuna tinkusqanta waqaychay. Huk t’aqaman manaraq rispa hatun kallipi tinkina kitita rimay."
+    }
+  },
+  "heritage": {
+    "es": {
+      "question": "¿Desde dónde se aprecia mejor el conjunto?",
+      "answer": "Empieza en el espacio público de acceso. Toma distancia para ver cómo se relacionan las estructuras antes de acercarte a los detalles por el recorrido habilitado."
+    },
+    "en": {
+      "question": "Where is the best first view of the site?",
+      "answer": "Start from the public approach. Step back to see how the structures fit together before using the open route to look more closely."
+    },
+    "zh": {
+      "question": "从哪里能先看清整体？",
+      "answer": "先在入口附近的公共空间停下，从稍远的位置看各部分怎样排列，再沿开放路线靠近看细节。"
+    },
+    "qu": {
+      "question": "Maymantataq llapanta sumaqta qhawasaq?",
+      "answer": "Runakunap yaykuna kitinpi qallariy. Karullamanta imayna wasikuna tinkusqanta qhaway, chaymanta kichasqa ñanmanta qayllaykuy."
+    }
+  },
+  "mountain": {
+    "es": {
+      "question": "¿Cómo preparo la ida y la vuelta?",
+      "answer": "Guarda el acceso de inicio y acuerda el punto de regreso antes de salir del camino principal. Si el tramo final lleva más tiempo del previsto, mantén la hora de retorno."
+    },
+    "en": {
+      "question": "How should I plan the outward and return legs?",
+      "answer": "Save the trail entrance and agree on a return point before leaving the main road. Keep your turnaround time if the final approach takes longer than planned."
+    },
+    "zh": {
+      "question": "山地路线怎么安排往返？",
+      "answer": "离开主路前先保存步道入口，并约好回程集合点。最后一段用时比计划长时，仍按原定时间折返。"
+    },
+    "qu": {
+      "question": "Imaynataq riyta kutimuynintawan wakichisaq?",
+      "answer": "Hatun ñanmanta manaraq lluqsispa qallariy punkuta waqaychay, kutimuna kitita rimay. Unayta tardaptinpas kutimuna pachata waqaychay."
+    }
+  }
+}

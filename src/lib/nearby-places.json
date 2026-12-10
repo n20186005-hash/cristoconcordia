@@ -232,7 +232,9 @@
         "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
         "management": "El convento pertenece a las Carmelitas Descalzas. El equipo del museo atiende las visitas.",
         "localQuestion": "¿Dónde espero la visita guiada?",
-        "localAnswer": "Dirígete a la recepción de calle Baptista, entre Ecuador y Mayor Rocha. Separa tiempo para el claustro y las salas, además del templo."
+        "localAnswer": "Dirígete a la recepción de calle Baptista, entre Ecuador y Mayor Rocha. Separa tiempo para el claustro y las salas, además del templo.",
+        "visitQuestion": "¿Dónde me incorporo a la visita guiada?",
+        "visitAnswer": "Ve a la recepción del museo en Baptista para elegir turno. Antes de entrar puedes pasar por la plazuela del Granado, junto al convento."
       },
       "en": {
         "title": "Santa Teresa Convent Museum",
@@ -252,7 +254,9 @@
         "advice": "Find reception and ask which spaces are open to visitors.",
         "management": "The convent belongs to the Carmelitas Descalzas. The museum team handles visits.",
         "localQuestion": "Where do I wait for the guided visit?",
-        "localAnswer": "Go to the reception on Baptista between Ecuador and Mayor Rocha. Allow time for the cloister and galleries as well as the church."
+        "localAnswer": "Go to the reception on Baptista between Ecuador and Mayor Rocha. Allow time for the cloister and galleries as well as the church.",
+        "visitQuestion": "Where do I join the guided visit?",
+        "visitAnswer": "Go to the museum reception on Baptista to choose a tour. Before entering, stop at Granado Square beside the convent."
       },
       "zh": {
         "title": "圣特雷莎修道院博物馆",
@@ -272,7 +276,9 @@
         "advice": "到现场先找接待处，了解哪些空间开放。",
         "management": "修道院归 Carmelitas Descalzas（赤足加尔默罗会修女团）所有，参观由博物馆团队接待。",
         "localQuestion": "导览从哪里集合？",
-        "localAnswer": "到 Baptista 街、Ecuador 街与 Mayor Rocha 街之间的博物馆接待处。留时间走回廊、看展厅和教堂。"
+        "localAnswer": "到 Baptista 街、Ecuador 街与 Mayor Rocha 街之间的博物馆接待处。留时间走回廊、看展厅和教堂。",
+        "visitQuestion": "在哪里集合参加导览？",
+        "visitAnswer": "请到巴蒂斯塔街的博物馆接待处选择导览场次。入场前可先在修道院旁的格拉纳多小广场停留。"
       },
       "qu": {
         "title": "Santa Teresa museo",
@@ -292,7 +298,9 @@
         "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
         "management": "Kunbintuqa Carmelitas Descalzas warmikunapa. Museopi llamk’aqkuna watukuqkunata chaskinku.",
         "localQuestion": "Maypitaq pusarisqa watukuyta suyayman?",
-        "localAnswer": "Baptista kallipi Ecuador, Mayor Rocha chawpinpi chaskina punkuman riy. Kunbintupa muyun salonkunapas qhaway."
+        "localAnswer": "Baptista kallipi Ecuador, Mayor Rocha chawpinpi chaskina punkuman riy. Kunbintupa muyun salonkunapas qhaway.",
+        "visitQuestion": "Maypitaq pusariqwan puriyman huñukusaq?",
+        "visitAnswer": "Baptista kallipi museopa chaskina punkunman riy, watukuy pachata akllanaykipaq. Mana yaykuspa convento qayllapi Granado plasachata puriy."
       }
     },
     "managementSource": "https://www.findglocal.com/XX/Unknown/348316411687902/Convento-Museo-Santa-Teresa-Cbba",
@@ -334,7 +342,9 @@
         "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
         "management": "La gestión del lugar está a cargo de Fundación Simón I. Patiño.",
         "localQuestion": "¿Cómo combino el jardín con la visita interior?",
-        "localAnswer": "Usa la entrada de avenida Potosí. Deja un margen antes del turno guiado para mirar desde el jardín la fachada y la torre."
+        "localAnswer": "Usa la entrada de avenida Potosí. Deja un margen antes del turno guiado para mirar desde el jardín la fachada y la torre.",
+        "visitQuestion": "¿El recorrido incluye jardines e interiores?",
+        "visitAnswer": "La Fundación Patiño anuncia visitas guiadas que presentan ambos. Llega al acceso de la avenida Potosí dentro de la franja de visitas y pregunta por el siguiente turno."
       },
       "en": {
         "title": "Portales Palace",
@@ -354,7 +364,9 @@
         "advice": "Find reception and ask which spaces are open to visitors.",
         "management": "Fundación Simón I. Patiño manages this site.",
         "localQuestion": "How do I combine the garden with the interior tour?",
-        "localAnswer": "Use the Avenida Potosí entrance. Leave time before the guided tour to see the façade and tower from the garden."
+        "localAnswer": "Use the Avenida Potosí entrance. Leave time before the guided tour to see the façade and tower from the garden.",
+        "visitQuestion": "Does the tour cover the gardens and interiors?",
+        "visitAnswer": "The Patiño Foundation advertises guided visits covering both. Arrive at the Avenida Potosí entrance during the visiting window and ask for the next tour."
       },
       "zh": {
         "title": "波塔莱斯宫",
@@ -374,7 +386,9 @@
         "advice": "到现场先找接待处，了解哪些空间开放。",
         "management": "这里由 西蒙·帕蒂尼奥基金会 管理。",
         "localQuestion": "怎么把花园和室内导览排在一起？",
-        "localAnswer": "从波托西大道入口抵达，把花园安排在导览前，先从花园看完整立面和塔楼。"
+        "localAnswer": "从波托西大道入口抵达，把花园安排在导览前，先从花园看完整立面和塔楼。",
+        "visitQuestion": "导览包括花园和室内吗？",
+        "visitAnswer": "帕蒂尼奥基金会的导览包括花园和室内。请在导览时段内到达波托西大道入口，询问下一场导览。"
       },
       "qu": {
         "title": "Portales palacio",
@@ -394,7 +408,9 @@
         "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
         "management": "Kay kitita Fundación Simón I. Patiño kamachin.",
         "localQuestion": "Imaynataq muyuta wasi ukhunta kuska watukuyta atini?",
-        "localAnswer": "Potosí hatun kallimanta yaykuy. Pusarisqa watukuy manaraq qallariqtin muyumanta wasi ñawpaqta torretawan qhaway."
+        "localAnswer": "Potosí hatun kallimanta yaykuy. Pusarisqa watukuy manaraq qallariqtin muyumanta wasi ñawpaqta torretawan qhaway.",
+        "visitQuestion": "Pusariqwan puriyqa muytata wasi ukhutawan rikuchinchu?",
+        "visitAnswer": "Fundación Patiño iskayninta pusariqwan rikuchin. Watukuy pachapi avenida Potosí punkuman chayamuy, qatiq puriymanta tapuy."
       }
     },
     "managementSource": "https://patino.org/es/lugares/palacio-portales/",
@@ -636,7 +652,9 @@
         "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
         "management": "La gestión del lugar está a cargo de Universidad Mayor de San Simón.",
         "localQuestion": "¿Qué salas elijo si tengo poco tiempo?",
-        "localAnswer": "Empieza en arqueología y lee una ficha de procedencia; sigue a etnografía para comparar los objetos con los de uso cotidiano."
+        "localAnswer": "Empieza en arqueología y lee una ficha de procedencia; sigue a etnografía para comparar los objetos con los de uso cotidiano.",
+        "visitQuestion": "¿Cuál es el último ingreso?",
+        "visitAnswer": "De lunes a viernes entra hasta las 15:30. El sábado el último ingreso es al mediodía. Si vas al final de la jornada, elige una sala antes de pasar a la siguiente."
       },
       "en": {
         "title": "UMSS Archaeology Museum",
@@ -656,7 +674,9 @@
         "advice": "Find reception and ask which spaces are open to visitors.",
         "management": "Universidad Mayor de San Simón manages this site.",
         "localQuestion": "Which galleries should I prioritize on a short visit?",
-        "localAnswer": "Begin in archaeology and read one provenance label, then visit ethnography to compare the finds with everyday objects."
+        "localAnswer": "Begin in archaeology and read one provenance label, then visit ethnography to compare the finds with everyday objects.",
+        "visitQuestion": "When is last admission?",
+        "visitAnswer": "Enter by 15:30 on weekdays or by noon on Saturday. Late in the day, choose the gallery you most want to see before moving on."
       },
       "zh": {
         "title": "圣西蒙大学考古博物馆",
@@ -669,14 +689,16 @@
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
           "先读年代导览，对比两件陶器的造型与纹饰，再去下一间展厅。",
-          ""
+          "再到民族志展厅，对照出土器物和日常用品的用途。"
         ],
-        "photo": "",
+        "photo": "按展厅拍摄规定取景。若允许拍照，试着从展柜正面记录同一组器物，把形制和出土地的展签一起拍入。",
         "highlight": "常设展中，挑一件出土器物，先看它的形状，再读展签上的出土地，最后到民族志展区对照日常用品。",
         "advice": "到现场先找接待处，了解哪些空间开放。",
         "management": "这里由 圣西蒙大学 管理。",
         "localQuestion": "时间紧，先看哪两个展厅？",
-        "localAnswer": "先看考古厅，细读一件出土器物的展签，再去民族志厅看看日常器物。"
+        "localAnswer": "先看考古厅，细读一件出土器物的展签，再去民族志厅看看日常器物。",
+        "visitQuestion": "最晚几点入场？",
+        "visitAnswer": "周一至周五最晚 15:30 入场，周六最晚 12:00 入场。当天时间较紧时，先去最想看的展厅。"
       },
       "qu": {
         "title": "UMSS ñawpa kausay museo",
@@ -691,12 +713,14 @@
           "Ñawpa pachakunapa qillqanta ñawiriy, iskay mankata qhawarispa huk salonman riy.",
           "Chaymanta runakunapa kawsaynin salonman riy."
         ],
-        "photo": "Chaymanta runakunapa kawsaynin salonman riy.",
+        "photo": "Rikch’ata hurquyta saqiptinku, huk t’aqapi kaq ñawpa imakunata qillqankunawan kuska hurquy.",
         "highlight": "Ñawpa imata akllay, imayna kasqanta qhaway, maymanta apamusqanta ñawiriy.",
         "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
         "management": "Kay kitita Universidad Mayor de San Simón kamachin.",
         "localQuestion": "Pisi pacha kaptin mayqin salonkunata ñawpaq rikusaq?",
-        "localAnswer": "Ñawpa imakunapa salonmanta qallariy, huk imapa qillqanta ñawiriy. Chaymanta sapa p’unchaw imakunata qhaway."
+        "localAnswer": "Ñawpa imakunapa salonmanta qallariy, huk imapa qillqanta ñawiriy. Chaymanta sapa p’unchaw imakunata qhaway.",
+        "visitQuestion": "Qhipa yaykuna hayk’aptaq?",
+        "visitAnswer": "Lunesmantapacha vierneskama 15:30 pachakama yaykuy. Sábadoqa chawpi p’unchawkama yaykuy. Qhipa chayaspa munasqayki salata ñawpaqta akllay."
       }
     },
     "managementSource": "https://museo.umss.edu.bo/",
@@ -738,7 +762,9 @@
         "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
         "management": "La gestión del museo se organiza mediante un convenio entre Gobierno Autónomo Municipal de Cochabamba · Universidad Mayor de San Simón · Fundación para las Ciencias.",
         "localQuestion": "¿Es buena visita para niños que disfrutan los fósiles?",
-        "localAnswer": "Elige una vitrina de fósiles y compara tamaño, forma y procedencia antes de pasar a los ejemplares de fauna boliviana."
+        "localAnswer": "Elige una vitrina de fósiles y compara tamaño, forma y procedencia antes de pasar a los ejemplares de fauna boliviana.",
+        "visitQuestion": "¿Cómo aprovecho la sala de fósiles?",
+        "visitAnswer": "Empieza con las cartelas de fósiles y minerales para ubicar los hallazgos en el tiempo geológico. Después compara con los ejemplares de flora y fauna actuales."
       },
       "en": {
         "title": "Alcide d’Orbigny Natural History Museum",
@@ -758,7 +784,9 @@
         "advice": "Find reception and ask which spaces are open to visitors.",
         "management": "The museum is run under an agreement between Gobierno Autónomo Municipal de Cochabamba · Universidad Mayor de San Simón · Fundación para las Ciencias.",
         "localQuestion": "Is this a good stop for children who like fossils?",
-        "localAnswer": "Choose one fossil case and compare size, shape, and origin before moving to the Bolivian wildlife specimens."
+        "localAnswer": "Choose one fossil case and compare size, shape, and origin before moving to the Bolivian wildlife specimens.",
+        "visitQuestion": "How should I approach the fossil displays?",
+        "visitAnswer": "Start with the fossil and mineral labels to place the finds in geological time. Then compare them with specimens of present-day flora and fauna."
       },
       "zh": {
         "title": "多尔比尼自然历史博物馆",
@@ -778,7 +806,9 @@
         "advice": "到现场先找接待处，了解哪些空间开放。",
         "management": "博物馆由以下三方按协议共同管理：科恰班巴市政府、圣西蒙大学和科学基金会。",
         "localQuestion": "带喜欢化石的孩子看什么？",
-        "localAnswer": "挑一个化石展柜，比较大小、形状和出土地，再转到玻利维亚动物标本区。"
+        "localAnswer": "挑一个化石展柜，比较大小、形状和出土地，再转到玻利维亚动物标本区。",
+        "visitQuestion": "化石展区从哪里看起？",
+        "visitAnswer": "先读化石和矿物的展签，弄清标本在地质时间中的位置，再和现代动植物标本对照。"
       },
       "qu": {
         "title": "Alcide d’Orbigny kausay museo",
@@ -798,7 +828,9 @@
         "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
         "management": "Kay museota Gobierno Autónomo Municipal de Cochabamba · Universidad Mayor de San Simón · Fundación para las Ciencias rimanakuspa kamachinku.",
         "localQuestion": "Ñawpa tulluta munakuq wawakuna imata qhawankuman?",
-        "localAnswer": "Huk ñawpa tullu rikuchinata akllay, sayayta maymanta kasqanta tupachiy. Chaymanta Bolivia uywankunata qhaway."
+        "localAnswer": "Huk ñawpa tullu rikuchinata akllay, sayayta maymanta kasqanta tupachiy. Chaymanta Bolivia uywankunata qhaway.",
+        "visitQuestion": "Fósil rikuchinata imaynataq qhawasaq?",
+        "visitAnswer": "Ñawpaqta fósil mineral qillqakunata ñawiriy, mayqin ñawpa pachamanta kasqanta riqsiy. Chaymanta kunan sach’akunawan uywakunawan tupachiy."
       }
     },
     "managementSource": "https://www.umss.edu.bo/wp-content/uploads/2023/03/Bionautas-2023.pdf#page=10",
@@ -1962,7 +1994,7 @@
         "advice": "礼拜时留出门口通道。",
         "management": "科恰班巴方济各会中心在这里举行礼拜和活动，参观时间可向中心查询。",
         "localQuestion": "可以和9月14日广场一起逛吗？",
-        "localAnswer": "可以。从广场步行到 25 de Mayo 街与 Bolívar 街一带，遇到礼拜也可留在街角看外观。"
+        "localAnswer": "可以。从九月十四日广场步行到五月二十五日街与玻利瓦尔街交汇处。遇到礼拜，可在街角看教堂外观。"
       },
       "qu": {
         "title": "San Francisco iglesia",
@@ -2020,7 +2052,7 @@
         "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
         "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba.",
         "localQuestion": "¿La casa museo y el jardín botánico quedan juntos?",
-        "localAnswer": "Son dos paradas. Busca la casa en avenida Heroínas y guarda el destino del jardín por separado para continuar la visita."
+        "localAnswer": "Son dos paradas. Busca la casa en avenida Heroínas 266 y guarda el destino del jardín por separado para continuar la visita."
       },
       "en": {
         "title": "Martín Cárdenas House Museum",
@@ -2040,7 +2072,7 @@
         "advice": "Find reception and ask which spaces are open to visitors.",
         "management": "Gobierno Autónomo Municipal de Cochabamba manages this site.",
         "localQuestion": "Are the house museum and botanical garden together?",
-        "localAnswer": "They are two stops. Find the house on Av. Heroínas and save the garden separately for the second part of your visit."
+        "localAnswer": "They are two stops. Find the house on Av. Heroínas 266 and save the garden separately for the second part of your visit."
       },
       "zh": {
         "title": "马丁·卡德纳斯故居博物馆",
@@ -2060,7 +2092,7 @@
         "advice": "到现场先找接待处，了解哪些空间开放。",
         "management": "这里由 科恰班巴市政府 管理。",
         "localQuestion": "故居和植物园在同一处吗？",
-        "localAnswer": "是两个景点。故居在 英雄大道 266 号，下一站去植物园时请单独打开植物园地图。"
+        "localAnswer": "这是两个景点。故居在英雄大道 266 号，下一站去植物园时请单独打开植物园地图。"
       },
       "qu": {
         "title": "Martín Cárdenaspa wasin",
@@ -2080,7 +2112,7 @@
         "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
         "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin.",
         "localQuestion": "Museo wasi sach’a muyuwan huk kitillapichu kachkan?",
-        "localAnswer": "Iskay kiti kanku. Heroínas kallipi wasita maskay, sach’a muyupa mapanta hukmanta kichariy."
+        "localAnswer": "Iskay kiti kanku. Heroínas kalli 266 nisqapi wasita maskay, sach’a muyupa mapanta hukmanta kichariy."
       }
     },
     "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
@@ -3301,7 +3333,7 @@
     "source": "https://sacaba.gob.bo/que-visitar/",
     "sourceName": "Gobierno Autónomo Municipal de Sacaba",
     "managementSource": "https://sacaba.gob.bo/que-visitar/",
-    "visitSource": "https://sacaba.gob.bo/que-visitar/",
+    "visitSource": "https://sacaba.gob.bo/parque-cretacico/",
     "photo": "/nearby/sacaba-cretacico.jpg",
     "photoSource": "https://sacaba.gob.bo/que-visitar/",
     "photoProvider": "Gobierno Autónomo Municipal de Sacaba",
@@ -3319,8 +3351,8 @@
         "intro": "Las esculturas a tamaño real permiten comparar el tricerátops con el mamut y explicar a los niños que vivieron en épocas distintas.",
         "about": "Antes de seguir, toma como punto de observación Tricerátops y mamut.",
         "highlight": "Tricerátops y mamut",
-        "hours": "Mar–dom 09:00–17:00. Lunes cerrado.",
-        "tickets": "Adultos Bs 5, niños Bs 2. Personas mayores gratis.",
+        "hours": "La ficha del parque publica 08:00–18:00. Consulta los avisos del municipio antes de salir si vas al abrir o al cierre.",
+        "tickets": "Bs 5 general y Bs 2 para niños. Pregunta en taquilla por descuentos para personas mayores.",
         "duration": "45–60 min",
         "travel": "Desde Huayllani haz primero una vuelta entre las réplicas grandes. Usa «Av. Villazón km 10,5, rotonda de Huayllani» como referencia para el tramo final.",
         "photo": "Al fotografiar el tricerátops de lado, deja espacio delante de los cuernos para mostrar su perfil.",
@@ -3341,8 +3373,8 @@
         "intro": "Life-size models let children compare a Triceratops with a mammoth and see that they lived in different periods.",
         "about": "Before moving on, take a moment to observe Triceratops and mammoth.",
         "highlight": "Triceratops and mammoth",
-        "hours": "Tue–Sun 09:00–17:00. Closed Monday.",
-        "tickets": "Adults Bs 5, children Bs 2. Free for older adults.",
+        "hours": "The park’s visitor page lists 08:00–18:00. Check municipal notices if you plan to arrive at opening or closing time.",
+        "tickets": "Bs 5 standard admission and Bs 2 for children. Ask at the ticket desk about senior discounts.",
         "duration": "45–60 min",
         "travel": "From Huayllani, make a first loop among the large models. Use “Av. Villazón km 10,5, rotonda de Huayllani” as the waypoint for the last leg.",
         "photo": "Photograph the Triceratops side on, leaving room in front of the horns to show its profile.",
@@ -3363,8 +3395,8 @@
         "intro": "沿园路对比等比例的三角龙和猛犸象，给孩子讲讲它们为什么生活在不同时期。",
         "about": "离开前多留片刻观察三角龙和猛犸象。",
         "highlight": "三角龙和猛犸象",
-        "hours": "周二至周日 09:00–17:00，周一关闭。",
-        "tickets": "成人 5 玻利维亚诺，儿童 2 玻利维亚诺，老年人免费。",
+        "hours": "园区介绍页列出 08:00–18:00。准备赶开门或闭园时段时，出发前查看市政府公告。",
+        "tickets": "普通票 5 玻利维亚诺，儿童票 2 玻利维亚诺。老年优惠请在售票处询问。",
         "duration": "45–60 分钟",
         "travel": "从瓦伊利亚尼入口进园，先沿大模型走一圈。 最后一段可用地图里的「Av. Villazón km 10,5, rotonda de Huayllani」核对入口。",
         "photo": "拍三角龙时从侧面取景，在角的前方留一点画面，方便看清轮廓。",
@@ -3385,8 +3417,8 @@
         "intro": "Hatun rikuchina uywakunapi tricerátopsta mamutwan tupachiy. Iskay huk pachakunapi kawsarqanku.",
         "about": "Manaraq rispa Tricerátops mamutwan qhaway.",
         "highlight": "Tricerátops mamutwan",
-        "hours": "Martes–domingo 09:00–17:00. Lunes wichqasqa.",
-        "tickets": "Hatun runa Bs 5, wawa Bs 2. Machu payakunapaq mana chaninchu.",
+        "hours": "Parquepa qillqan 08:00–18:00 nispa willan. Kichay utaq wichqay pachapi rispa, municipiopa willayninta qhaway.",
+        "tickets": "Yaykuy Bs 5, wawakunapaq Bs 2. Machu payakunapaq chanita punkupi tapuy.",
         "duration": "45–60 chinin",
         "travel": "Huayllanimanta hatun uywa rikch’anakunata muyuy. Qhipa puriypaq «Av. Villazón km 10,5, rotonda de Huayllani» kitita mapapi qhaway.",
         "photo": "Tricerátopsta ladomanta hurquy, waqrakunap ñawpaqninpi kiti saqiy.",
@@ -3432,15 +3464,15 @@
         "intro": "La laguna de altura y el galeón de la ribera dan dos perspectivas del mismo paisaje: primero desde tierra y después desde el agua si hay servicio de botes.",
         "about": "Antes de seguir, toma como punto de observación galeón junto a la laguna.",
         "highlight": "galeón junto a la laguna",
-        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
-        "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
+        "hours": "Fines de semana y feriados, según la ficha municipal.",
+        "tickets": "Consulta el precio de entrada en el parque y pregunta por separado por el bote o kayak.",
         "duration": "45–90 min",
         "travel": "Desde el desvío del kilómetro 35, ve primero a la ribera. Usa «Desvío norte en el km 35 de la carretera nueva a Santa Cruz» como referencia para el tramo final.",
         "photo": "Elige un punto firme donde entren en el mismo cuadro el galeón y el bosque de la orilla opuesta.",
         "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
         "management": "Gobierno Autónomo Municipal de Sacaba es la entidad responsable de este lugar.",
-        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
-        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "localQuestion": "¿Se puede ver el galeón desde tierra?",
+        "localAnswer": "Sí. La réplica del Galeón Morgan está en la ribera. Puedes empezar por la orilla y preguntar después por los paseos en bote.",
         "route": [
           "Desde el desvío del kilómetro 35, ve primero a la ribera.",
           "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
@@ -3454,15 +3486,15 @@
         "intro": "The highland lake and its shore-side galleon offer two views of the same landscape: start on land, then take a boat if the service is running.",
         "about": "Before moving on, take a moment to observe galleon by the lake.",
         "highlight": "galleon by the lake",
-        "hours": "Plan a daytime visit and check access before leaving.",
-        "tickets": "Check admission rates at the entrance for organised visits.",
+        "hours": "Weekends and public holidays, according to the municipal guide.",
+        "tickets": "Ask at the park about admission and the separate boat or kayak charges.",
         "duration": "45–90 min",
         "travel": "From the kilometre 35 turn-off, head to the shore first. Use “Desvío norte en el km 35 de la carretera nueva a Santa Cruz” as the waypoint for the last leg.",
         "photo": "Find firm ground where the galleon and the woodland across the water fit in one frame.",
         "advice": "Allow time for a walk before continuing to the next stop.",
         "management": "Gobierno Autónomo Municipal de Sacaba is responsible for this site.",
-        "localQuestion": "What if I arrive outside visiting hours?",
-        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "localQuestion": "Can I see the galleon from land?",
+        "localAnswer": "Yes. The replica of the Morgan galleon sits on the shore. Start on the bank, then ask about boat trips.",
         "route": [
           "From the kilometre 35 turn-off, head to the shore first.",
           "Find the visitor route at the entrance and leave room for other people to pass.",
@@ -3476,15 +3508,15 @@
         "intro": "先从岸上看高地湖面与仿古帆船，有游船服务时再从水上回望湖岸。",
         "about": "离开前多留片刻观察湖边的仿古帆船。",
         "highlight": "湖边的仿古帆船",
-        "hours": "安排白天参观，出发前查当天入口。",
-        "tickets": "如有组织参观，在入口查收费。",
+        "hours": "市政府游览指南安排在周末和公共假日开放。",
+        "tickets": "门票在园区入口查询，乘船和皮划艇费用单独询问。",
         "duration": "45–90 分钟",
         "travel": "从 35 公里处的岔路进入后，先走到湖岸。 最后一段可用地图里的「Desvío norte en el km 35 de la carretera nueva a Santa Cruz」核对入口。",
         "photo": "在坚实地面找一个能同时拍到仿古帆船和对岸树林的位置。",
         "advice": "留出步行观察的时间，再前往下一站。",
         "management": "这里由 Gobierno Autónomo Municipal de Sacaba 负责管理。",
-        "localQuestion": "错过开放时间怎么办？",
-        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "localQuestion": "在岸上能看到仿古帆船吗？",
+        "localAnswer": "可以。摩根号仿古帆船就在岸边。先沿岸看船和湖，再去询问游船安排。",
         "route": [
           "从 35 公里处的岔路进入后，先走到湖岸。",
           "在入口找到游客动线，并给其他人留出通道。",
@@ -3498,15 +3530,15 @@
         "intro": "Hanaq quchata ñawpaq ñankunamanta qhaway. Bote kaptinqa, yakumanta qucha patata qhaway.",
         "about": "Manaraq rispa qucha qayllapi galeón qhaway.",
         "highlight": "qucha qayllapi galeón",
-        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
-        "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
+        "hours": "Municipiopa qillqanman hina, semana tukukuypi raymi p’unchawkunapipas.",
+        "tickets": "Parquepi yaykunap chaninta tapuy. Bote kayakpa chaninta sapanmanta tapuy.",
         "duration": "45–90 chinin",
         "travel": "35 kilómetro t’aqa ñanmanta ñawpaqta qucha pataman riy. Qhipa puriypaq «Desvío norte en el km 35 de la carretera nueva a Santa Cruz» kitita mapapi qhaway.",
         "photo": "Takyasqa pampamanta galeónta chimpapi sach’akunawan hunt’achiy.",
         "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
         "management": "Gobierno Autónomo Municipal de Sacaba kay kitita kamachin.",
-        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
-        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "localQuestion": "Qucha patamantachu galeónta qhawasaq?",
+        "localAnswer": "Arí. Galeón Morganpa rikch’aynin qucha patapi kachkan. Patamanta qhaway, chaymanta bote puriymanta tapuy.",
         "route": [
           "35 kilómetro t’aqa ñanmanta ñawpaqta qucha pataman riy.",
           "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
@@ -3880,15 +3912,15 @@
         "intro": "El antiguo ayuntamiento de 1902 conserva balcones de hierro y arcos de medio punto. Las salas acercan al visitante a la arqueología y las tradiciones de Sacaba.",
         "about": "Antes de seguir, toma como punto de observación balcones de hierro y arcos.",
         "highlight": "balcones de hierro y arcos",
-        "hours": "Organiza la visita de día y consulta el acceso antes de salir.",
+        "hours": "Visita de lunes a viernes. Empieza en la acera este de la plaza principal, donde se atiende al público del museo.",
         "tickets": "Infórmate de las tarifas en el acceso si hay visita organizada.",
         "duration": "45–90 min",
         "travel": "Cruza la plaza 6 de Agosto hacia su acera este. Usa «Acera este de Plaza 6 de Agosto» como referencia para el tramo final.",
         "photo": "Antes de entrar, para en la plaza y encuadra los balcones sobre los arcos para ver cómo se ordenan los dos niveles.",
         "advice": "Deja tiempo para una parada a pie antes de seguir al siguiente destino.",
         "management": "Gobierno Autónomo Municipal de Sacaba es la entidad responsable de este lugar.",
-        "localQuestion": "¿Qué hago si llego fuera del horario de visita?",
-        "localAnswer": "Aprovecha la vista desde el espacio público y deja el acceso interior para el turno indicado.",
+        "localQuestion": "¿Qué parte del antiguo ayuntamiento se visita?",
+        "localAnswer": "El museo ocupa el antiguo edificio municipal y abre salas de exposición permanente y temporal. Empieza por la fachada de la plaza y pregunta en el acceso qué muestra temporal está abierta.",
         "route": [
           "Cruza la plaza 6 de Agosto hacia su acera este.",
           "En el acceso, localiza el recorrido de visitantes y deja espacio a quienes pasan.",
@@ -3902,15 +3934,15 @@
         "intro": "The 1902 town hall retains iron balconies and rounded arches. Its galleries introduce Sacaba’s archaeology and traditions.",
         "about": "Before moving on, take a moment to observe iron balconies and arches.",
         "highlight": "iron balconies and arches",
-        "hours": "Plan a daytime visit and check access before leaving.",
+        "hours": "Visit Monday to Friday. Start on the east side of the main square at the museum’s visitor entrance.",
         "tickets": "Check admission rates at the entrance for organised visits.",
         "duration": "45–90 min",
         "travel": "Cross Plaza 6 de Agosto to its east side. Use “Acera este de Plaza 6 de Agosto” as the waypoint for the last leg.",
         "photo": "Before entering, frame the balconies above the arches from the square to see how the two storeys line up.",
         "advice": "Allow time for a walk before continuing to the next stop.",
         "management": "Gobierno Autónomo Municipal de Sacaba is responsible for this site.",
-        "localQuestion": "What if I arrive outside visiting hours?",
-        "localAnswer": "Take in the view from public space and return at the published time for indoor access.",
+        "localQuestion": "Which part of the former town hall can I visit?",
+        "localAnswer": "The museum occupies the former municipal building and has permanent and temporary exhibitions. Start at the façade on the square and ask at the entrance which temporary exhibition is on.",
         "route": [
           "Cross Plaza 6 de Agosto to its east side.",
           "Find the visitor route at the entrance and leave room for other people to pass.",
@@ -3924,15 +3956,15 @@
         "intro": "1902 年兴建的老市政厅保留着铁艺阳台和半圆拱。走进展厅，可了解萨卡瓦的考古发现与地方传统。",
         "about": "离开前多留片刻观察铁艺阳台与拱门。",
         "highlight": "铁艺阳台与拱门",
-        "hours": "安排白天参观，出发前查当天入口。",
+        "hours": "周一至周五安排参观，从主广场东侧的博物馆入口进入。",
         "tickets": "如有组织参观，在入口查收费。",
         "duration": "45–90 分钟",
         "travel": "穿过八月六日广场到东侧。 最后一段可用地图里的「Acera este de Plaza 6 de Agosto」核对入口。",
         "photo": "入馆前先从广场取景，把上层铁艺阳台和下层半圆拱一起拍进去，观察两层怎样排列。",
         "advice": "留出步行观察的时间，再前往下一站。",
         "management": "这里由 Gobierno Autónomo Municipal de Sacaba 负责管理。",
-        "localQuestion": "错过开放时间怎么办？",
-        "localAnswer": "先在公共区域看外观，按公布的开放时间再入内。",
+        "localQuestion": "老市政厅能参观哪些部分？",
+        "localAnswer": "博物馆利用老市政厅设置常设展与临时展。先从广场看建筑立面，再在入口看当天有哪些临展开放。",
         "route": [
           "穿过八月六日广场到东侧。",
           "在入口找到游客动线，并给其他人留出通道。",
@@ -3946,15 +3978,15 @@
         "intro": "1902 watapi ruwasqa kamachina wasipi q’illay balkonkuna muyu punkukunawan kanku. Ukhupi Sacabapa ñawpa kawsayninta riqsiy.",
         "about": "Manaraq rispa q’illay balkonkuna muyu punkukunawan qhaway.",
         "highlight": "q’illay balkonkuna muyu punkukunawan",
-        "hours": "P’unchaw watukuy, manaraq rispa yaykunata tapuy.",
+        "hours": "Lunesmantapacha vierneskama watukuy. Hatun plasapa inti lluqsimuna ladunpi museopa punkunmanta qallariy.",
         "tickets": "Pusariqwan purinapaq chaninta punkupi tapuy.",
         "duration": "45–90 chinin",
         "travel": "6 de Agosto plasapa inti lluqsimunanman chimpay. Qhipa puriypaq «Acera este de Plaza 6 de Agosto» kitita mapapi qhaway.",
         "photo": "Manaraq yaykuspa balkonkuna muyu punkukunawan iskay patapi imayna kasqanta hurquy.",
         "advice": "Huk kitiman manaraq rispa kaypi purinapaq pachata saqiy.",
         "management": "Gobierno Autónomo Municipal de Sacaba kay kitita kamachin.",
-        "localQuestion": "Yaykuna pacha tukuruptin imataq ruwasaq?",
-        "localAnswer": "Kallimanta qhaway. Kichana pachapi ukhuman yaykuy.",
+        "localQuestion": "Ñawpa kamachina wasipa mayqin t’aqantaq watukusaq?",
+        "localAnswer": "Museoqa ñawpa municipiopa wasinpi kachkan. Sapa pacha rikuchiykuna huk pachallapaq rikuchiykunapas tiyan. Plasamanta wasipa ñawpaqta qhaway, punkupi kunan rikuchiymanta tapuy.",
         "route": [
           "6 de Agosto plasapa inti lluqsimunanman chimpay.",
           "Punkupi watukuqkunap ñanta maskay, hukkunaman ñanta saqiy.",
@@ -4222,7 +4254,9 @@
           "Desde un punto estable de la ribera, coloca el agua en primer plano y la ladera opuesta al fondo para mostrar la forma de la cuenca."
         ],
         "tagline": "orilla y laderas de la cuenca",
-        "background": "Corani almacena agua para la generación hidroeléctrica. Desde la orilla se distinguen la lámina de agua, las laderas de la cuenca y la escala del embalse."
+        "background": "Corani almacena agua para la generación hidroeléctrica. Desde la orilla se distinguen la lámina de agua, las laderas de la cuenca y la escala del embalse.",
+        "visitQuestion": "¿El punto de presa es también un acceso turístico?",
+        "visitAnswer": "Para pasear, elige un acceso público a la orilla antes de dejar la carretera. Sigue las indicaciones de ENDE Corani en los sectores de infraestructura."
       },
       "en": {
         "title": "Corani Reservoir",
@@ -4244,7 +4278,9 @@
           "From a stable spot on the shore, use the water in the foreground and the opposite slope behind it to show the basin’s shape."
         ],
         "tagline": "shoreline and the basin slopes",
-        "background": "Corani stores water for hydroelectric generation. The public shore gives a view of the water, the surrounding slopes and the scale of the reservoir."
+        "background": "Corani stores water for hydroelectric generation. The public shore gives a view of the water, the surrounding slopes and the scale of the reservoir.",
+        "visitQuestion": "Is the dam pin also the visitor entrance?",
+        "visitAnswer": "For a shore walk, choose public access before leaving the highway. Follow ENDE Corani signs near the infrastructure."
       },
       "zh": {
         "title": "科拉尼水库",
@@ -4266,7 +4302,9 @@
           "从稳固岸边取景，以水面作前景、对岸山坡作背景，展示库区的轮廓。"
         ],
         "tagline": "湖岸与流域山坡",
-        "background": "科拉尼水库为水力发电蓄水。从可公开到达的岸边看湖面和周围山坡，最容易感受水库的尺度。"
+        "background": "科拉尼水库为水力发电蓄水。从可公开到达的岸边看湖面和周围山坡，最容易感受水库的尺度。",
+        "visitQuestion": "水坝坐标可以当游览入口吗？",
+        "visitAnswer": "岸边散步前，先在公路上确定可供公众通行的岸边入口。经过水电设施周边时，按 ENDE Corani 的现场指示行走。"
       },
       "qu": {
         "title": "Corani qucha",
@@ -4288,7 +4326,9 @@
           "Takyasqa patamanta yakuta ñawpaqpi, chimpa urquta qhipapi churay."
         ],
         "tagline": "qucha pata urqukunawan",
-        "background": "Corani quchapi kallpa ruwanapaq yakuta waqaychanku. Qucha patamanta yakuta urqukunatawan qhaway."
+        "background": "Corani quchapi kallpa ruwanapaq yakuta waqaychanku. Qucha patamanta yakuta urqukunatawan qhaway.",
+        "visitQuestion": "Presa mapapi rikuchisqa yaykuna punkunchu?",
+        "visitAnswer": "Qucha patapi purinapaq hatun ñanmanta manaraq lluqsispa runakunap yaykunanta akllay. Llamk’ana kitipi ENDE Coranipa unanchanta qatiy."
       }
     }
   },
@@ -4440,7 +4480,9 @@
           "Si el personal lo permite, fotografía la boca de la cueva desde el sendero, sin flash y sin detener al grupo."
         ],
         "tagline": "entrada de la cueva sin flash",
-        "background": "Las cuevas protegen al guácharo, un ave nocturna que se alimenta de frutos. La visita guiada permite acercarse al hábitat siguiendo el recorrido autorizado del parque."
+        "background": "Las cuevas protegen al guácharo, un ave nocturna que se alimenta de frutos. La visita guiada permite acercarse al hábitat siguiendo el recorrido autorizado del parque.",
+        "visitQuestion": "¿Dónde empieza la visita a las cavernas?",
+        "visitAnswer": "Acude primero al puesto de control Guácharos para incorporarte al recorrido del parque. Dentro del circuito sigue las indicaciones del acompañante sobre fotografía."
       },
       "en": {
         "title": "Repechón Caves",
@@ -4462,7 +4504,9 @@
           "If staff allow it, photograph the cave mouth from the trail without flash and without holding up the group."
         ],
         "tagline": "cave entrance without flash",
-        "background": "The caves protect the oilbird, a nocturnal fruit eater. A guided visit brings you near its habitat along the park’s authorised route."
+        "background": "The caves protect the oilbird, a nocturnal fruit eater. A guided visit brings you near its habitat along the park’s authorised route.",
+        "visitQuestion": "Where does the cave visit start?",
+        "visitAnswer": "Go first to the Guácharos control post to join the park route. Follow your guide’s photography instructions along the circuit."
       },
       "zh": {
         "title": "雷佩琼洞穴",
@@ -4484,7 +4528,9 @@
           "工作人员允许时，从步道拍摄洞口，关闭闪光灯并跟上队伍。"
         ],
         "tagline": "关闭闪光灯拍摄洞口",
-        "background": "洞穴保护夜间活动、以果实为食的油鸱。跟随向导从公园批准的路线接近栖息地。"
+        "background": "洞穴保护夜间活动、以果实为食的油鸱。跟随向导从公园批准的路线接近栖息地。",
+        "visitQuestion": "洞穴游览从哪里开始？",
+        "visitAnswer": "先到油鸱管理站报到，再参加公园安排的游线。途中按陪同人员的拍摄指引行动。"
       },
       "qu": {
         "title": "Repechón mach’aykuna",
@@ -4506,7 +4552,9 @@
           "Saqiptinku, ñanmanta mach’ay punkuta mana flashwan hurquy, huñuta ama suyaychiychu."
         ],
         "tagline": "mach’ay punku mana flashwan",
-        "background": "Kay mach’aykunapi tuta ruri mikhuq guácharo pisqu kawsan. Pusariqwan saqisqa ñanta puriy."
+        "background": "Kay mach’aykunapi tuta ruri mikhuq guácharo pisqu kawsan. Pusariqwan saqisqa ñanta puriy.",
+        "visitQuestion": "Mach’aykunapa watukuynin maypitaq qallarin?",
+        "visitAnswer": "Ñawpaqta Guácharos qhawana wasiman riy, parquepa puriyninman huñunaykipaq. Ñanpi rikch’ata hurquymanta pusariqpa nisqanta qatiy."
       }
     }
   },
@@ -4880,7 +4928,9 @@
           "Empieza por el acceso de la visita y, desde el exterior habilitado, encuadra la fachada completa antes de pasar a las salas."
         ],
         "tagline": "casa de campo y jardín",
-        "background": "Simón I. Patiño encargó esta casa de campo en honor de Albina Rodríguez. Recorre la residencia para conocer la vida familiar detrás de la hacienda."
+        "background": "Simón I. Patiño encargó esta casa de campo en honor de Albina Rodríguez. Recorre la residencia para conocer la vida familiar detrás de la hacienda.",
+        "visitQuestion": "¿Villa Albina y Palacio Portales se visitan en el mismo lugar?",
+        "visitAnswer": "Reserva un traslado independiente para Villa Albina, la casa de campo de Pairumani. Para Palacio Portales usa la entrada de la avenida Potosí en Cochabamba."
       },
       "en": {
         "title": "Villa Albina at Pairumani",
@@ -4902,7 +4952,9 @@
           "Start at the visitor entrance and frame the full façade from the permitted outdoor area before moving to the rooms."
         ],
         "tagline": "country house and garden",
-        "background": "Simón I. Patiño commissioned this country house in honour of Albina Rodríguez. Tour the residence to learn about the family behind the estate."
+        "background": "Simón I. Patiño commissioned this country house in honour of Albina Rodríguez. Tour the residence to learn about the family behind the estate.",
+        "visitQuestion": "Are Villa Albina and Palacio Portales at the same address?",
+        "visitAnswer": "Plan a separate trip to Villa Albina, the rural house in Pairumani. For Palacio Portales, use the Avenida Potosí entrance in Cochabamba."
       },
       "zh": {
         "title": "派鲁马尼阿尔比娜别墅",
@@ -4924,7 +4976,9 @@
           "从参观入口开始，在允许停留的室外区域先拍完整立面，再按导览进入房间。"
         ],
         "tagline": "乡间宅邸与花园",
-        "background": "西蒙·帕蒂尼奥为纪念阿尔比娜·罗德里格斯委建了这座乡间宅邸。参观时可以了解庄园背后的家族生活。"
+        "background": "西蒙·帕蒂尼奥为纪念阿尔比娜·罗德里格斯委建了这座乡间宅邸。参观时可以了解庄园背后的家族生活。",
+        "visitQuestion": "阿尔比娜别墅和波塔莱斯宫在同一个地方吗？",
+        "visitAnswer": "阿尔比娜别墅是派鲁马尼的乡间宅邸，需要另安排一段交通。波塔莱斯宫则从科恰班巴市内的波托西大道入口进入。"
       },
       "qu": {
         "title": "Pairumani Villa Albina wasi",
@@ -4946,7 +5000,9 @@
           "Watukuq punkumanta qallariy, saqisqa hawamanta hunt’asqa ñawpaqta hurquy, chaymanta ukhuman yaykuy."
         ],
         "tagline": "chakra wasi muyrantinwan",
-        "background": "Simón I. Patiño kay chakra wasita Albina Rodríguezrayku ruwachirqan. Wasipi familianpa kawsayninta riqsiy."
+        "background": "Simón I. Patiño kay chakra wasita Albina Rodríguezrayku ruwachirqan. Wasipi familianpa kawsayninta riqsiy.",
+        "visitQuestion": "Villa Albina Portales palaciowan huk kitillapichu kachkanku?",
+        "visitAnswer": "Pairumanipi Villa Albina chakra wasiman sapanta wakichiy. Portales palaciopaq Quchapampapi avenida Potosí punkuta qatiy."
       }
     }
   },
@@ -5131,15 +5187,15 @@
         "tickets": "在外看建筑免费。团体参观安排请询问堂区。",
         "duration": "20–35 分钟",
         "travel": "从阿拉尼镇中心走到前庭边，先看正立面，再移到一侧，把钟楼和前庭入口拍进同一画面。 最后一段可用地图里的「Atrio del templo, centro de Arani」核对入口。",
-        "photo": "",
+        "photo": "再移到前庭的一侧，让钟楼和前庭入口进入同一画面。",
         "advice": "礼拜期间给进出教堂的人留出通道。",
         "management": "这里由 Parroquia San Bartolomé de Arani 负责管理。",
         "localQuestion": "礼拜时可以参观内部吗？",
         "localAnswer": "等礼拜结束，按堂区的指引进入。",
         "route": [
-          "从阿拉尼镇中心走到前庭边，先看正立面，再移到一侧，把钟楼和前庭入口拍进同一画面。",
+          "从阿拉尼镇中心走到教堂前庭，先看正立面。",
           "从公共街道走到前庭边缘。",
-          ""
+          "再移到前庭的一侧，让钟楼和前庭入口进入同一画面。"
         ],
         "tagline": "前庭与钟楼",
         "background": "从庭院、正立面到钟楼，三者共同构成拉贝娅圣母朝圣堂的外部格局。先看清布局，再进入礼拜空间。"

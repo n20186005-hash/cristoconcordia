@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import NearbyFrame from "@/components/NearbyFrame";
 import { pairedAttractions } from "@/lib/nearby-pairings";
+import practicalCopy from "@/lib/nearby-practical.json";
 import { visitCopy } from "@/lib/nearby-visit";
 import { googleMapsRatings, nearbyAlternates, nearbyCopy, nearbyLocale, nearbyPath, nearbyPlaces, placeEntrance, placeMap, siteOrigin } from "@/lib/nearby";
 
@@ -37,6 +38,7 @@ export default async function NearbyDetail({ params }: Props) {
   const v = visitCopy[locale];
   const entrance = copy.background ? placeEntrance(place) : undefined;
   const kind = place.kind as keyof typeof v.types;
+  const practical = practicalCopy[kind][locale];
   const stayArea = place.stayArea as keyof typeof v.stay;
   const score = place.rating;
   const googleScore = googleMapsRatings[place.slug];
@@ -60,6 +62,8 @@ export default async function NearbyDetail({ params }: Props) {
       .map((answer, index) => ({ question: [...t.questions, t.firstVisit][index], answer })),
     { question: copy.localQuestion, answer: copy.localAnswer },
     { question: v.noticeQuestion, answer: v.rules[kind] },
+    practical,
+    ...(copy.visitQuestion && copy.visitAnswer ? [{ question: copy.visitQuestion, answer: copy.visitAnswer }] : []),
   ];
   const formatScore = (rating: number | string, count: number | string) =>
     `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1 }).format(Number(rating))}/5 · ${new Intl.NumberFormat(locale).format(Number(count))} ${v.reviews}`;
@@ -91,14 +95,10 @@ export default async function NearbyDetail({ params }: Props) {
         {score ? <p><a href={score.url}>{ratingLabel} · Tripadvisor</a></p> : !googleLabel && <p><a href={map}>{t.reviews}</a></p>}
         <a className="google-maps-btn" href={map}>{mapLabel}</a>
       </header>
-      {copy.background ? management : (
-        <>
-          <section><h2>{v.explore}</h2><p>{copy.about}</p></section>
-          <section><h2>{t.advice}</h2><p>{copy.advice}</p></section>
-          <section><h2>{v.features}</h2><p>{copy.highlight}</p></section>
-          {management}
-        </>
-      )}
+      <section><h2>{v.explore}</h2><p>{copy.background ? copy.about : copy.intro}</p></section>
+      <section><h2>{t.advice}</h2><p>{copy.advice}</p></section>
+      <section><h2>{v.features}</h2><p>{copy.highlight}</p></section>
+      {management}
       {place.photo && (
         <figure className={copy.background ? "nearby-figure nearby-figure-full" : "nearby-figure"}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -106,7 +106,6 @@ export default async function NearbyDetail({ params }: Props) {
           <figcaption><a href={place.photoSource}>{t.photography} · {place.photoProvider ?? "Wikimedia Commons"}{place.photoCredit && ` · ${place.photoCredit}`}</a></figcaption>
         </figure>
       )}
-      {copy.background && <section><h2>{t.advice}</h2><p>{copy.advice}</p></section>}
       <section>
         <h2>{t.facts}</h2>
         <table className="nearby-facts"><tbody>
@@ -114,9 +113,16 @@ export default async function NearbyDetail({ params }: Props) {
           <tr><th scope="row">{v.kind}</th><td>{v.types[kind]}</td></tr>
           <tr><th scope="row">{v.municipality}</th><td>{place.area}</td></tr>
           <tr><th scope="row">{v.region}</th><td>Cochabamba · {v.country}</td></tr>
-          <tr><th scope="row">{t.location}</th><td>{place.address}</td></tr>
+          <tr><th scope="row">{t.location}</th><td lang="es">{place.address}</td></tr>
           <tr><th scope="row">{t.duration}</th><td>{copy.duration}</td></tr>
-          <tr><th scope="row">{v.management}</th><td>{place.operator}</td></tr>
+          <tr><th scope="row">{v.management}</th><td lang="es">{place.operator}</td></tr>
+          <tr><th scope="row">{t.hours}</th><td>{copy.hours}</td></tr>
+          <tr><th scope="row">{t.tickets}</th><td>{copy.tickets}</td></tr>
+          {(googleLabel || ratingLabel) && <tr><th scope="row">{v.rating}</th><td>
+            {googleLabel ? <a href={map}>{googleLabel} · Google Maps</a>
+              : score && <a href={score.url}>{ratingLabel} · Tripadvisor</a>}
+          </td></tr>}
+          <tr><th scope="row">{v.directions}</th><td><a href={map}>{mapLabel}</a></td></tr>
         </tbody></table>
       </section>
       <section>
@@ -126,7 +132,11 @@ export default async function NearbyDetail({ params }: Props) {
       </section>
       <section><h2>{t.tickets}</h2><p>{copy.tickets}</p></section>
       <section><h2>{t.transport}</h2><p>{copy.travel}</p></section>
-      <section><h2>{t.highlights}</h2><p>{copy.background ? copy.about : copy.localAnswer}</p></section>
+      <section>
+        <h2>{t.highlights}</h2>
+        {copy.about !== copy.intro && <p>{copy.about}</p>}
+        {copy.localAnswer !== copy.about && <p>{copy.localAnswer}</p>}
+      </section>
       <section><h2>{t.route}</h2><ol>{copy.route.map((step) => <li key={step}>{step}</li>)}</ol></section>
       <section><h2>{v.notice}</h2><p>{v.rules[kind]}</p></section>
       <section><h2>{t.photo}</h2><p>{copy.photo}</p></section>
@@ -140,8 +150,8 @@ export default async function NearbyDetail({ params }: Props) {
         <p><a href={map}>{t.reviews}</a></p>
       </section>
       <section>
-        <h2>{t.location}</h2>
-        <p>{place.address}</p>
+        <h2>{v.directions}</h2>
+        <p lang="es">{place.address}</p>
         <p><a href={map}>{mapLabel}</a></p>
         {entrance && <p><a href={entrance}>{t.entrance} · {copy.title}</a></p>}
       </section>

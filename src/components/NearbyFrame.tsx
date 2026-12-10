@@ -1,3 +1,4 @@
+import { visitCopy } from "@/lib/nearby-visit";
 import type { ReactNode } from "react";
 import type { Locale } from "@/i18n/translations";
 import { nearbyCopy, nearbyPath, nearbyLocales } from "@/lib/nearby";
@@ -15,7 +16,7 @@ export default function NearbyFrame({ locale, slug, children }: {
       <header className="nearby-header">
         <div className="nearby-bar">
           <a href={`/${locale}`}>{t.home}</a>
-          <nav className="lang-switcher" aria-label={t.location}>
+          <nav className="lang-switcher" aria-label={visitCopy[locale].language}>
             {nearbyLocales.map((language) => (
               <a key={language} className={`lang-btn${language === locale ? " active" : ""}`}
                 href={nearbyPath(language, slug)} lang={language} hrefLang={language}

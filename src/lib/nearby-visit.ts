@@ -1,10 +1,11 @@
 export const visitCopy = {
   es: {
+    rating: "Valoración", directions: "Dirección y mapa", language: "Cambiar idioma",
     explore: "Primer vistazo", features: "Qué distingue este lugar", notice: "Antes de la visita", noticeQuestion: "¿Qué debo tener en cuenta durante la visita?",
     name: "Nombre local", kind: "Tipo de lugar", municipality: "Municipio", region: "Departamento y país",
     country: "Bolivia", management: "Responsable del lugar", reviews: "opiniones", snapshot: "4 dic 2026",
     ratingSource: "Leer en Tripadvisor", visitSource: "Consultar el horario y el acceso",
-    types: { square: "Plaza o paseo urbano", church: "Templo", museum: "Museo", house: "Casa o palacio histórico", park: "Parque o jardín", water: "Laguna o embalse", events: "Recinto de espectáculos o actividades", market: "Mercado", heritage: "Conjunto patrimonial", mountain: "Parque de montaña" },
+    types: { square: "Plaza o paseo urbano", church: "Templo", museum: "Museo", house: "Casa o palacio histórico", park: "Parque o jardín", water: "Laguna o embalse", events: "Recinto de espectáculos o actividades", market: "Mercado", heritage: "Conjunto patrimonial", mountain: "Área natural de montaña" },
     stay: {
       centre: "Busca alojamiento cerca de la plaza 14 de Septiembre para enlazar a pie las calles del casco histórico. Guarda la calle del alojamiento para tu regreso.",
       prado: "El entorno de Plaza Colón y El Prado sirve de base para este paseo. Si visitas también el casco antiguo, puedes unir los dos tramos a pie.",
@@ -25,11 +26,12 @@ export const visitCopy = {
     },
   },
   en: {
+    rating: "Rating", directions: "Address and map", language: "Change language",
     explore: "First look", features: "What makes this place distinctive", notice: "Before you visit", noticeQuestion: "What should I keep in mind while visiting?",
     name: "Local name", kind: "Attraction type", municipality: "Municipality", region: "Department and country",
     country: "Bolivia", management: "Site contact", reviews: "reviews", snapshot: "4 Dec 2026",
     ratingSource: "Read on Tripadvisor", visitSource: "Check hours and access",
-    types: { square: "Town square or promenade", church: "Church", museum: "Museum", house: "Historic house or palace", park: "Park or garden", water: "Lagoon or reservoir", events: "Performance or event venue", market: "Market", heritage: "Heritage site", mountain: "Mountain park" },
+    types: { square: "Town square or promenade", church: "Church", museum: "Museum", house: "Historic house or palace", park: "Park or garden", water: "Lagoon or reservoir", events: "Performance or event venue", market: "Market", heritage: "Heritage site", mountain: "Mountain nature area" },
     stay: {
       centre: "Stay near September 14 Square to link the old-town streets on foot. Save your accommodation’s street for the return walk.",
       prado: "Plaza Colón and El Prado make a convenient base for this walk. If you are also seeing the old town, you can connect the two on foot.",
@@ -50,11 +52,12 @@ export const visitCopy = {
     },
   },
   zh: {
+    rating: "景点评分", directions: "地址与地图", language: "切换语言",
     explore: "走进景点", features: "景区特色", notice: "游览须知", noticeQuestion: "游览时需要留意什么？",
     name: "当地名称", kind: "景点类型", municipality: "所在城市或市镇", region: "省份和国家",
     country: "玻利维亚", management: "管理或参观联络", reviews: "条评价", snapshot: "2026年12月4日",
     ratingSource: "查看 Tripadvisor 评价", visitSource: "查看开放与参观安排",
-    types: { square: "城市广场或步行大道", church: "教堂", museum: "博物馆", house: "历史宅邸或宫殿", park: "公园或花园", water: "湖泊或水库", events: "演出或活动场地", market: "市场", heritage: "历史街区或遗址", mountain: "山地国家公园" },
+    types: { square: "城市广场或步行大道", church: "教堂", museum: "博物馆", house: "历史宅邸或宫殿", park: "公园或花园", water: "湖泊或水库", events: "演出或活动场地", market: "市场", heritage: "历史街区或遗址", mountain: "山地自然景区" },
     stay: {
       centre: "住在9月14日广场附近，可步行串联老城街道和景点。回程用住宿所在街道定位。",
       prado: "住在哥伦布广场或普拉多大道一带，方便把散步和附近景点排在一起。还想逛老城时，两段可步行串联。",
@@ -75,6 +78,7 @@ export const visitCopy = {
     },
   },
   qu: {
+    rating: "Chaninchay", directions: "Maypi, mapawan", language: "Simita tikray",
     explore: "Kiti riqsiy", features: "Kay kitipa rikuna imankuna", notice: "Manaraq watukuspa", noticeQuestion: "Watukuspa imatataq yuyarina?",
     name: "Llaqtapi sutin", kind: "Kiti rikch’aynin", municipality: "Llaqta", region: "Suyu",
     country: "Bolivia", management: "Kiti kamachiq", reviews: "watukuq qillqasqan", snapshot: "4 diciembre 2026",
