@@ -1,4 +1,5 @@
 import data from "./nearby-places.json";
+import googleMaps from "./nearby-google-maps.json";
 
 import { nearbyLocales, nearbyPath } from "./nearby-navigation";
 export * from "./nearby-navigation";
@@ -12,6 +13,11 @@ export function nearbyAlternates(slug?: string) {
   ]));
 }
 
+export const googleMapsRatings: Readonly<Partial<Record<string, (typeof googleMaps)[keyof typeof googleMaps]>>> = googleMaps;
+
 export function placeMap(place: NearbyPlace) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([place.name, place.address, place.area, "Cochabamba", "Bolivia"].join(", "))}`;
+  const query = encodeURIComponent([place.name, place.address, place.area, "Cochabamba", "Bolivia"].join(", "));
+  const placeId = googleMapsRatings[place.slug]?.placeId;
+  const url = `https://www.google.com/maps/search/?api=1&query=${query}`;
+  return placeId ? `${url}&query_place_id=${encodeURIComponent(placeId)}` : url;
 }

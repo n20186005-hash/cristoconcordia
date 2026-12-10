@@ -1207,7 +1207,7 @@
     "slug": "casona-mayorazgo",
     "name": "Casona de Mayorazgo",
     "area": "Cochabamba",
-    "address": "Avenida Blanco Galindo",
+    "address": "Av. Simón López esq. Av. Melchor Pérez de Holguín",
     "operator": "Gobierno Autónomo Municipal de Cochabamba",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
@@ -1221,10 +1221,10 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Usa «Avenida Blanco Galindo» como referencia para el tramo final.",
+        "travel": "Usa «Av. Simón López» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
-          "Empieza por el acceso desde Blanco Galindo y pregunta qué patio o sala está disponible antes de recorrer la casa.",
+          "Empieza por el acceso desde Simón López y pregunta qué patio o sala está disponible antes de recorrer la casa.",
           "Desde el patio fíjate en la sombra que proyectan los aleros."
         ],
         "photo": "Desde el patio fíjate en la sombra que proyectan los aleros.",
@@ -1232,7 +1232,7 @@
         "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
         "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba.",
         "localQuestion": "¿En qué parte se nota más la casa de hacienda?",
-        "localAnswer": "En el patio puedes comparar el ancho de los corredores con el vuelo de los aleros. Llega por avenida Blanco Galindo."
+        "localAnswer": "En el patio puedes comparar el ancho de los corredores con el vuelo de los aleros. Llega por avenida Simón López."
       },
       "en": {
         "title": "Mayorazgo House",
@@ -1241,10 +1241,10 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "Use “Avenida Blanco Galindo” as your waypoint for the final stretch.",
+        "travel": "Use “Av. Simón López” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
-          "Start at the Blanco Galindo entrance and ask which courtyard or room is open before exploring the house.",
+          "Start at the Simón López entrance and ask which courtyard or room is open before exploring the house.",
           "In the courtyard, look for the shade cast by the projecting eaves."
         ],
         "photo": "In the courtyard, look for the shade cast by the projecting eaves.",
@@ -1252,7 +1252,7 @@
         "advice": "Find reception and ask which spaces are open to visitors.",
         "management": "Gobierno Autónomo Municipal de Cochabamba manages this site.",
         "localQuestion": "Where is the estate-house layout easiest to see?",
-        "localAnswer": "In the courtyard, compare the width of the walkways with the overhanging eaves. Approach from Avenida Blanco Galindo."
+        "localAnswer": "In the courtyard, compare the width of the walkways with the overhanging eaves. Approach from Av. Simón López."
       },
       "zh": {
         "title": "马约拉斯戈宅邸",
@@ -1261,10 +1261,10 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段以「Avenida Blanco Galindo」为到达参照。",
+        "travel": "最后一段以「Av. Simón López」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
-          "从布兰科加林多大道找入口，问清当天开放的庭院和展室，再进去参观。",
+          "从西蒙·洛佩斯大道找入口，问清当天开放的庭院和展室，再进去参观。",
           "进庭院后观察伸出的屋檐怎样给回廊遮阳。"
         ],
         "photo": "进庭院后观察伸出的屋檐怎样给回廊遮阳。",
@@ -1272,7 +1272,7 @@
         "advice": "到现场先找接待处，了解哪些空间开放。",
         "management": "这里由 科恰班巴市政府 管理。",
         "localQuestion": "宅院格局在哪里看最清楚？",
-        "localAnswer": "进庭院后沿回廊观察，可对比回廊宽度和伸出的屋檐。到达时走布兰科加林多大道一侧。"
+        "localAnswer": "进庭院后沿回廊观察，可对比回廊宽度和伸出的屋檐。到达时走西蒙·洛佩斯大道一侧。"
       },
       "qu": {
         "title": "Mayorazgo wasi",
@@ -1281,10 +1281,10 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq «Avenida Blanco Galindo» kitita maskay.",
+        "travel": "Qhipa puriypaq «Av. Simón López» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
-          "Blanco Galindo kallimanta punkuta maskay, mayqin patio utaq salon kichasqata tapuy.",
+          "Simón López kallimanta punkuta maskay, mayqin patio utaq salon kichasqata tapuy.",
           "Patiopi wasi patapa llanthunta qhaway."
         ],
         "photo": "Patiopi wasi patapa llanthunta qhaway.",
@@ -1292,7 +1292,7 @@
         "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
         "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin.",
         "localQuestion": "Maypitaq ñawpa chakra wasipa ruwaynin aswan rikukun?",
-        "localAnswer": "Patiopi muyuriq ñanta wasi patatawan tupachiy. Blanco Galindo kallimanta chayay."
+        "localAnswer": "Patiopi muyuriq ñanta wasi patatawan tupachiy. Simón López kallimanta chayay."
       }
     },
     "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
@@ -1995,7 +1995,7 @@
     "slug": "casa-martin-cardenas",
     "name": "Casa Museo Martín Cárdenas",
     "area": "Cochabamba",
-    "address": "Calle Ecuador",
+    "address": "Av. Heroínas 266",
     "operator": "Gobierno Autónomo Municipal de Cochabamba",
     "sourceName": "Alcaldía de Cochabamba",
     "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
@@ -2009,7 +2009,7 @@
         "hours": "Consulta el horario de visitas en el enlace de información.",
         "tickets": "Consulta las tarifas vigentes antes de iniciar la visita.",
         "duration": "45–75 min",
-        "travel": "Usa «Calle Ecuador» como referencia para el tramo final.",
+        "travel": "Usa «Av. Heroínas» como referencia para el tramo final.",
         "route": [
           "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
           "Pregunta por la visita al llegar y busca los objetos que conectan la historia doméstica con el trabajo científico.",
@@ -2020,7 +2020,7 @@
         "advice": "Al llegar, identifica la recepción y pregunta por los espacios visitables.",
         "management": "La gestión del lugar está a cargo de Gobierno Autónomo Municipal de Cochabamba.",
         "localQuestion": "¿La casa museo y el jardín botánico quedan juntos?",
-        "localAnswer": "Son dos paradas. Busca la casa en calle Ecuador y guarda el destino del jardín por separado para continuar la visita."
+        "localAnswer": "Son dos paradas. Busca la casa en avenida Heroínas y guarda el destino del jardín por separado para continuar la visita."
       },
       "en": {
         "title": "Martín Cárdenas House Museum",
@@ -2029,7 +2029,7 @@
         "hours": "Check visiting hours using the visitor resource link.",
         "tickets": "Check current admission rates before starting the visit.",
         "duration": "45–75 min",
-        "travel": "Use “Calle Ecuador” as your waypoint for the final stretch.",
+        "travel": "Use “Av. Heroínas” as your waypoint for the final stretch.",
         "route": [
           "Find reception and ask which spaces are open to visitors.",
           "Ask about visiting at the entrance and look for objects that connect the home to his scientific work.",
@@ -2040,7 +2040,7 @@
         "advice": "Find reception and ask which spaces are open to visitors.",
         "management": "Gobierno Autónomo Municipal de Cochabamba manages this site.",
         "localQuestion": "Are the house museum and botanical garden together?",
-        "localAnswer": "They are two stops. Find the house on Calle Ecuador and save the garden separately for the second part of your visit."
+        "localAnswer": "They are two stops. Find the house on Av. Heroínas and save the garden separately for the second part of your visit."
       },
       "zh": {
         "title": "马丁·卡德纳斯故居博物馆",
@@ -2049,7 +2049,7 @@
         "hours": "出发前可从游览资讯链接查看开放安排。",
         "tickets": "参观前查看当天的入场收费。",
         "duration": "45–75 分钟",
-        "travel": "最后一段以「Calle Ecuador」为到达参照。",
+        "travel": "最后一段以「Av. Heroínas」为到达参照。",
         "route": [
           "到现场先找接待处，了解哪些空间开放。",
           "到门口询问参观方式，留意哪些展品把家庭生活和科研工作联系起来。",
@@ -2060,7 +2060,7 @@
         "advice": "到现场先找接待处，了解哪些空间开放。",
         "management": "这里由 科恰班巴市政府 管理。",
         "localQuestion": "故居和植物园在同一处吗？",
-        "localAnswer": "是两个景点。故居在 Ecuador 街，下一站去植物园时请单独打开植物园地图。"
+        "localAnswer": "是两个景点。故居在 英雄大道 266 号，下一站去植物园时请单独打开植物园地图。"
       },
       "qu": {
         "title": "Martín Cárdenaspa wasin",
@@ -2069,7 +2069,7 @@
         "hours": "Watukuqpa willayninpi yaykuna pachata qhaway.",
         "tickets": "Yaykunayki ñawpaq chaninta tapuy.",
         "duration": "45–75 chinin",
-        "travel": "Qhipa puriypaq «Calle Ecuador» kitita maskay.",
+        "travel": "Qhipa puriypaq «Av. Heroínas» kitita maskay.",
         "route": [
           "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
           "Punkupi watukuymanta tapuy. Wasi kawsayta yachay llamk’aywan tinkichiq imakunata maskay.",
@@ -2080,7 +2080,7 @@
         "advice": "Chayaspa mayqin salonkuna kichasqata punkupi tapuy.",
         "management": "Kay kitita Gobierno Autónomo Municipal de Cochabamba kamachin.",
         "localQuestion": "Museo wasi sach’a muyuwan huk kitillapichu kachkan?",
-        "localAnswer": "Iskay kiti kanku. Ecuador kallipi wasita maskay, sach’a muyupa mapanta hukmanta kichariy."
+        "localAnswer": "Iskay kiti kanku. Heroínas kallipi wasita maskay, sach’a muyupa mapanta hukmanta kichariy."
       }
     },
     "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
@@ -3076,5 +3076,203 @@
     "stayArea": "daytrip",
     "rating": null,
     "visitSource": ""
+  },
+  {
+    "slug": "teatro-adela-zamudio",
+    "name": "Teatro Adela Zamudio",
+    "area": "Cochabamba",
+    "address": "Av. Heroínas de la Coronilla, esquina 25 de Mayo",
+    "operator": "Gobierno Autónomo Municipal de Cochabamba",
+    "sourceName": "Alcaldía de Cochabamba",
+    "source": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
+    "photo": "/nearby/teatro-adela-zamudio.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Teatro_Adela_Zamudio.jpg",
+    "content": {
+      "es": {
+        "title": "Teatro Adela Zamudio",
+        "intro": "El teatro municipal de la avenida Heroínas es una parada para ver artes escénicas en el centro de Cochabamba.",
+        "about": "La sala forma parte del entorno de la Casa de la Cultura. Una función permite conocer este centro cultural en actividad, después del paseo por la plaza principal.",
+        "hours": "La hora de ingreso figura en la cartelera de cada función.",
+        "tickets": "Consulta la compra o reserva con la organización del espectáculo.",
+        "duration": "20–30 min en el exterior, más la función",
+        "travel": "Desde la plaza 14 de Septiembre, sube por 25 de Mayo hasta la avenida Heroínas. Para llegar desde el Cristo, indica al conductor esa esquina.",
+        "photo": "Encuadra la fachada desde la acera opuesta tras cruzar por la esquina.",
+        "highlight": "El nombre recuerda a la escritora cochabambina Adela Zamudio. Empieza por leer el nombre de la sala en la fachada antes de entrar.",
+        "advice": "Guarda el nombre y la hora de la función antes de desplazarte.",
+        "localQuestion": "¿Se entra por la misma puerta que al Teatro Achá?",
+        "localAnswer": "Usa el acceso indicado para el Teatro Adela Zamudio en avenida Heroínas. El Teatro Achá queda en calle España.",
+        "route": [
+          "Parte de la plaza 14 de Septiembre por 25 de Mayo.",
+          "Localiza la fachada del teatro en Heroínas.",
+          "Presenta la entrada en la puerta indicada y deja margen para encontrar tu asiento."
+        ],
+        "management": "El Gobierno Autónomo Municipal de Cochabamba administra este espacio."
+      },
+      "en": {
+        "title": "Adela Zamudio Theatre",
+        "intro": "This municipal theatre on Avenida Heroínas is a performing arts stop in central Cochabamba.",
+        "about": "The auditorium sits by the Casa de la Cultura. Catch a performance to see the cultural centre in use after walking through the main square.",
+        "hours": "Doors open according to the schedule for each show.",
+        "tickets": "Check purchase or reservation details with the event organiser.",
+        "duration": "20–30 min outside, plus the show",
+        "travel": "From Plaza 14 de Septiembre, walk up Calle 25 de Mayo to Avenida Heroínas. From the Cristo, give your driver that intersection.",
+        "photo": "Cross at the corner and frame the frontage from the opposite pavement.",
+        "highlight": "The venue honours Cochabamba writer Adela Zamudio. Look for the name on the frontage before entering.",
+        "advice": "Save the show name and start time before setting out.",
+        "localQuestion": "Does it share an entrance with the Achá Theatre?",
+        "localAnswer": "Follow the entrance instructions for Adela Zamudio Theatre on Avenida Heroínas. The Achá Theatre is on Calle España.",
+        "route": [
+          "Leave Plaza 14 de Septiembre via Calle 25 de Mayo.",
+          "Find the theatre frontage on Avenida Heroínas.",
+          "Show your ticket at the designated door and allow time to find your seat."
+        ],
+        "management": "The Cochabamba municipal government manages this site."
+      },
+      "zh": {
+        "title": "阿德拉·萨穆迪奥剧院",
+        "intro": "剧院位于科恰班巴市中心的英雄大道，适合安排一场舞台演出。",
+        "about": "演出厅毗邻文化之家。逛完主广场后，可以挑一场演出，看看这处文化场馆在使用中的样子。",
+        "hours": "入场时间见各场演出的节目表。",
+        "tickets": "购票或预约方式向演出主办方查询。",
+        "duration": "外观预留 20–30 分钟，演出另计",
+        "travel": "从九月十四日广场沿五月二十五日街步行到英雄大道。从基督像下山后可坐车到这个路口。",
+        "photo": "从路口过街，在对面人行道拍临街立面。",
+        "highlight": "剧院以科恰班巴作家阿德拉·萨穆迪奥命名，进门前可先找立面上的剧院名称。",
+        "advice": "出发前保存演出名称和开场时间。",
+        "localQuestion": "剧院和阿查剧院共用入口吗？",
+        "localAnswer": "按节目表前往英雄大道上的阿德拉·萨穆迪奥剧院入口。阿查剧院位于西班牙街。",
+        "route": [
+          "从九月十四日广场沿五月二十五日街出发。",
+          "到英雄大道找到剧院立面。",
+          "从指定入口验票，留出找座位的时间。"
+        ],
+        "management": "此处由科恰班巴市政府管理。"
+      },
+      "qu": {
+        "title": "Adela Zamudio teatro",
+        "intro": "Heroínas hatun kallipi, Quchapampa chawpipi, kay teatro municipalpi rikuchiykunata qhawanki.",
+        "about": "Rikuchina wasiqa Casa de la Cultura qayllanpi kachkan. Hatun plasata purispa huk rikuchiyta akllay.",
+        "hours": "Sapa rikuchiypa qillqanpi yaykuna pachata qhaway.",
+        "tickets": "Rikuchiyta wakichiqkunata rantinapaq utaq waqaychanapaq tapuy.",
+        "duration": "Hawapi 20–30 chinin, rikuchiywan aswan",
+        "travel": "14 de Septiembre plasamanta 25 de Mayo kallita Heroínas kallikama puriy. Cristomanta hamuspa chay iskina sutita niy.",
+        "photo": "Iskinamanta chimpay, chaymanta wasi ñawpaqpa fotonta hurquy.",
+        "highlight": "Kay wasiqa Quchapampamanta qillqaq Adela Zamudiopa sutinta apakun. Manaraq yaykuspa ñawpaqpi sutinta qhaway.",
+        "advice": "Manaraq rispa rikuchiypa sutinta qallariy pachantawan waqaychay.",
+        "localQuestion": "Achá teatrowan huk punkullayuqchu?",
+        "localAnswer": "Heroínas kallipi Adela Zamudio teatropa punkunta maskay. Achá teatroqa España kallipi kachkan.",
+        "route": [
+          "14 de Septiembre plasamanta 25 de Mayo kallita puriy.",
+          "Heroínas kallipi teatropa ñawpaqta maskay.",
+          "Qillqaykita punkupi rikuchiy, tiyay kitiykita maskanaykipaq pachata saqiy."
+        ],
+        "management": "Kay kitita Quchapampa llaqtapa kamachiqnin kamachin."
+      }
+    },
+    "managementSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
+    "kind": "events",
+    "stayArea": "centre",
+    "rating": null,
+    "visitSource": "https://www.cochabamba.bo/unidad/secretaria-desarrollo-productivo-turismo-cultura",
+    "photoCredit": "Yudith Catari Arias · CC BY-SA 4.0"
+  },
+  {
+    "slug": "plaza-del-granado",
+    "name": "Plaza del Granado",
+    "area": "Cochabamba",
+    "address": "Calles Baptista y Ecuador",
+    "operator": "Gobierno Autónomo Municipal de Cochabamba",
+    "sourceName": "Investigación & Desarrollo · Plazuela del Granado",
+    "source": "https://www.scielo.org.bo/scielo.php?pid=S2518-44312021000200063&script=sci_arttext",
+    "photo": "/nearby/plaza-del-granado.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:El_poeta_en_la_plaza_del_Granado.jpg",
+    "content": {
+      "es": {
+        "title": "Plazuela del Granado",
+        "intro": "Esta plazoleta del casco histórico se abre frente a Santa Teresa, en la esquina de Baptista y Ecuador.",
+        "about": "Detente junto a las esculturas para comparar el espacio abierto de la plaza con las fachadas que cierran el cruce.",
+        "hours": "Visita exterior. La luz de día facilita leer los pedestales.",
+        "tickets": "El paseo por la plaza es gratuito.",
+        "duration": "15–25 min",
+        "travel": "Desde la plaza 14 de Septiembre, toma Baptista hacia la calle Ecuador. Desde el Cristo, pide bajar en Baptista y Ecuador si llegas en taxi.",
+        "photo": "Fotografía la estatua del poeta con el pedestal completo y deja libre el paso peatonal.",
+        "highlight": "Busca las figuras del poeta Javier del Granado y del obispo Francisco María del Granado. Los pedestales ayudan a distinguirlas.",
+        "advice": "Recorre primero el borde de Baptista antes de cruzar la plaza.",
+        "localQuestion": "¿Se puede visitar antes de entrar al convento?",
+        "localAnswer": "Sí. Recorre la plazoleta primero y consulta el horario del museo si quieres continuar dentro del convento.",
+        "route": [
+          "Llega por la esquina de Baptista y Ecuador.",
+          "Lee los pedestales de las dos esculturas.",
+          "Acércate a la fachada de Santa Teresa desde el lado de la plaza."
+        ],
+        "management": "El Gobierno Autónomo Municipal de Cochabamba administra este espacio."
+      },
+      "en": {
+        "title": "Granado Square",
+        "intro": "This small square in the historic centre opens onto Santa Teresa at the corner of Baptista and Ecuador.",
+        "about": "Pause by the sculptures to compare the open square with the façades enclosing the junction.",
+        "hours": "Outdoor visit. Daylight makes the inscriptions easier to read.",
+        "tickets": "The square is free to walk through.",
+        "duration": "15–25 min",
+        "travel": "From Plaza 14 de Septiembre, walk along Baptista towards Calle Ecuador. From the Cristo, ask your taxi to drop you at Baptista and Ecuador.",
+        "photo": "Frame the poet’s statue and its full pedestal while keeping the walkway clear.",
+        "highlight": "Find the figures of poet Javier del Granado and Bishop Francisco María del Granado. The pedestals help identify each figure.",
+        "advice": "Follow the Baptista edge before crossing the square.",
+        "localQuestion": "Can I visit before going into the convent?",
+        "localAnswer": "Yes. Explore the square first and check the museum hours if you want to continue inside the convent.",
+        "route": [
+          "Arrive at the corner of Baptista and Ecuador.",
+          "Read the pedestals of the two sculptures.",
+          "Approach the Santa Teresa façade from the square."
+        ],
+        "management": "The Cochabamba municipal government manages this site."
+      },
+      "zh": {
+        "title": "格拉纳多小广场",
+        "intro": "老城小广场在巴蒂斯塔街和厄瓜多尔街交汇处，面向圣特雷莎修道院。",
+        "about": "在雕像旁停一下，从开敞的广场观察围合街角的几处建筑立面。",
+        "hours": "户外参观，白天更容易看清雕像底座的铭文。",
+        "tickets": "步行游览广场免费。",
+        "duration": "15–25 分钟",
+        "travel": "从九月十四日广场沿巴蒂斯塔街步行到厄瓜多尔街。从基督像一带坐出租车，可直接报这个路口。",
+        "photo": "拍诗人雕像时把完整底座纳入画面，给行人留出通道。",
+        "highlight": "找出诗人哈维尔·德尔·格拉纳多与主教弗朗西斯科·玛丽亚·德尔·格拉纳多的雕像，底座可以帮助辨认。",
+        "advice": "先沿巴蒂斯塔街一侧走，再穿过广场。",
+        "localQuestion": "能先逛广场，再进修道院吗？",
+        "localAnswer": "可以。先走一圈广场，想进修道院再查博物馆的开放安排。",
+        "route": [
+          "走到巴蒂斯塔街与厄瓜多尔街交汇处。",
+          "看看两座雕像底座上的铭文。",
+          "从广场一侧走近圣特雷莎修道院立面。"
+        ],
+        "management": "此处由科恰班巴市政府管理。"
+      },
+      "qu": {
+        "title": "Granado plasacha",
+        "intro": "Ñawpa llaqtapi, Baptista Ecuador kallikunapa iskina patanpi, kay plasacha Santa Teresapa chimpampi kachkan.",
+        "about": "Rumi runakunapa qayllanpi sayay, plasapa kichasqa kitinta muyuriq wasikunawan tupachiy.",
+        "hours": "Hawapi puriy. P’unchaw qanchaypi tiyachina rumikunapa qillqanta aswan ñawinchanki.",
+        "tickets": "Plasapi purinapaq mana qullqita qunchu.",
+        "duration": "15–25 chinin",
+        "travel": "14 de Septiembre plasamanta Baptista kallita Ecuador kallikama puriy. Cristomanta taksipi hamuspa chay iskinapi uraykuy.",
+        "photo": "Qillqaqpa rumi runanta tiyachina ruminwantin fotografiy, purina ñanta kichasqata saqiy.",
+        "highlight": "Javier del Granado qillqaqpa, Francisco María del Granado obispopa rumi runankunata maskay. Urampi qillqankunata ñawinchay.",
+        "advice": "Plasata manaraq chimpaspa Baptista kallipa patanta puriy.",
+        "localQuestion": "Conventoman manaraq yaykuspa plasata puriyta atini?",
+        "localAnswer": "Arí. Ñawpaqta plasapi puriy. Conventoman yaykunaykipaq museopa pachanta qhaway.",
+        "route": [
+          "Baptista Ecuador kallikunapa iskinanman chayay.",
+          "Iskay rumi runapa uranpi qillqakunata ñawinchay.",
+          "Plasamanta Santa Teresapa ñawpaqman qayllaykuy."
+        ],
+        "management": "Kay kitita Quchapampa llaqtapa kamachiqnin kamachin."
+      }
+    },
+    "managementSource": "https://www.scielo.org.bo/scielo.php?pid=S2518-44312021000200063&script=sci_arttext",
+    "kind": "square",
+    "stayArea": "centre",
+    "rating": null,
+    "visitSource": "",
+    "photoCredit": "Tarapecosi · CC BY-SA 3.0"
   }
 ]

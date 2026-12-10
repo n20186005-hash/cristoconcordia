@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import NearbyFrame from "@/components/NearbyFrame";
 import { visitCopy } from "@/lib/nearby-visit";
-import { nearbyAlternates, nearbyCopy, nearbyLocale, nearbyPath, nearbyPlaces, placeMap, siteOrigin } from "@/lib/nearby";
+import { googleMapsRatings, nearbyAlternates, nearbyCopy, nearbyLocale, nearbyPath, nearbyPlaces, placeMap, siteOrigin } from "@/lib/nearby";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -37,6 +37,7 @@ export default async function NearbyDetail({ params }: Props) {
   const kind = place.kind as keyof typeof v.types;
   const stayArea = place.stayArea as keyof typeof v.stay;
   const score = place.rating;
+  const googleScore = googleMapsRatings[place.slug];
   const url = siteOrigin + nearbyPath(locale, place.slug);
   const schema = {
     "@context": "https://schema.org", "@type": "TouristAttraction", "@id": `${url}#attraction`,
@@ -53,7 +54,13 @@ export default async function NearbyDetail({ params }: Props) {
     { question: copy.localQuestion, answer: copy.localAnswer },
     { question: v.noticeQuestion, answer: v.rules[kind] },
   ];
-  const ratingLabel = score && `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1 }).format(Number(score.score))}/5 · ${score.count} ${v.reviews}`;
+  const formatScore = (rating: number | string, count: number | string) =>
+    `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1 }).format(Number(rating))}/5 · ${new Intl.NumberFormat(locale).format(Number(count))} ${v.reviews}`;
+  const ratingLabel = score && formatScore(score.score, score.count);
+  const googleLabel = googleScore && formatScore(googleScore.score, googleScore.count);
+  const googleDate = googleScore && new Intl.DateTimeFormat(locale, {
+    dateStyle: "medium", timeZone: "UTC",
+  }).format(new Date(googleScore.checked));
   const mapLabel = locale === "zh" ? `${t.directions}${copy.title}` : `${t.directions} ${copy.title}`;
   return (
     <NearbyFrame locale={locale} slug={place.slug}>
@@ -65,7 +72,8 @@ export default async function NearbyDetail({ params }: Props) {
         <h1 className="section-title">{copy.title}</h1>
         <p className="about-text">{copy.intro}</p>
         <p>{copy.hours} · {place.area}</p>
-        {score ? <p><a href={score.url}>{ratingLabel} · Tripadvisor</a></p> : <p><a href={map}>{t.reviews}</a></p>}
+        {googleLabel && <p><a href={map}>{googleLabel} · Google Maps</a></p>}
+        {score ? <p><a href={score.url}>{ratingLabel} · Tripadvisor</a></p> : !googleLabel && <p><a href={map}>{t.reviews}</a></p>}
         <a className="google-maps-btn" href={map}>{mapLabel}</a>
       </header>
       <section>
@@ -83,7 +91,7 @@ export default async function NearbyDetail({ params }: Props) {
         <figure className="nearby-figure">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={place.photo} alt={`${copy.title} · ${place.area}`} width="960" height="540" />
-          <figcaption><a href={place.photoSource}>{t.photography} · Wikimedia Commons</a></figcaption>
+          <figcaption><a href={place.photoSource}>{t.photography} · Wikimedia Commons{place.photoCredit && ` · ${place.photoCredit}`}</a></figcaption>
         </figure>
       )}
       <section>
@@ -113,6 +121,7 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2>{t.reviewHeading}</h2>
         {score && <p><strong>{ratingLabel}</strong> · <a href={score.url}>{v.ratingSource}</a> · <time dateTime="2026-12-04">{v.snapshot}</time></p>}
+        {googleScore && <p><strong>{googleLabel}</strong> · <a href={map}>Google Maps</a> · <time dateTime={googleScore.checked}>{googleDate}</time></p>}
         <p><a href={map}>{t.reviews}</a></p>
       </section>
       <section><h2>{t.location}</h2><p>{place.address}</p><a href={map}>{mapLabel}</a></section>

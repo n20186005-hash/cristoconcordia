@@ -1,0 +1,44 @@
+{
+  "coronilla": {
+    "score": 4.6,
+    "count": 5,
+    "placeId": "ChIJBxpkNOxz45MReWjCul9oqu8",
+    "checked": "2026-12-10"
+  },
+  "casona-mayorazgo": {
+    "score": 4.1,
+    "count": 271,
+    "placeId": "ChIJmYk5gkR045MRuxjVT_2JI90",
+    "checked": "2026-12-10"
+  },
+  "santa-ana-cala-cala": {
+    "score": 4.4,
+    "count": 311,
+    "placeId": "ChIJcdoWlj9045MRHG7p7RSjMxU",
+    "checked": "2026-12-10"
+  },
+  "plaza-cliza": {
+    "score": 4.1,
+    "count": 1087,
+    "placeId": "ChIJwYUfeNtg45MRdRw9RCnsVMw",
+    "checked": "2026-12-10"
+  },
+  "casa-martin-cardenas": {
+    "score": 4.2,
+    "count": 64,
+    "placeId": "ChIJgVXrwfVz45MRIyJuCZNJN1U",
+    "checked": "2026-12-10"
+  },
+  "palacio-portales": {
+    "score": 4.7,
+    "count": 2224,
+    "placeId": "ChIJwSztphB045MR8_vF9BpzUqk",
+    "checked": "2026-12-10"
+  },
+  "parque-de-la-familia": {
+    "score": 4.3,
+    "count": 8646,
+    "placeId": "ChIJM3H2nAt045MR1vEU9w8qe2M",
+    "checked": "2026-12-10"
+  }
+}
